@@ -61,8 +61,8 @@ def check():
         'Bottled Bug':'r04','Lenses of Truth':'r16','Lens of Truth':'r16',
         'Megaton Hammer':'r18','Silver Gauntlets':'r29','Golden Gauntlets':'r37',
         'Hover Boots':'r25','Shadow Medallion':'r25',
-        'Iron Boots':'r20','Goron Tunic':'r18','Golden Scale':'r22',
-        'Bolero of Fire':'r18','Requiem of Spirit':'r28',
+        'Iron Boots':'r20','Goron Tunic':'r42','Golden Scale':'r43',
+        'Bolero of Fire':'r42','Requiem of Spirit':'r28',
         'Song of Storms':'r14','Din\'s Fire':'r08',
         'Planted Graveyard bean':'r12','Planted Lake Hylia bean':'r12',
         'Planted Lost Woods bean':'r12','Planted River bean':'r10',
@@ -79,11 +79,19 @@ def check():
         for shared in o.get('sharedObjectiveIds',[]):
             assert shared in ids,(o['id'],'Unknown shared reward',shared)
         if 'Bolero of Fire' in o.get('requires',[]) and o.get('age')=='Child':
-            assert pos[o['section']]>pos['r18'],f"Child crater too early: {o['id']}"
+            assert pos[o['section']]>pos['r42'],f"Child crater too early: {o['id']}"
         if 'Silver Gauntlets' in o.get('requires',[]) and o['type']=='gs':
             assert pos[o['section']]>=pos['r30'],f"Silver Gauntlets too early: {o['id']}"
         if 'Planted Crater bean' in o.get('requires',[]):
             assert pos[o['section']]>pos['r29'],f"Crater bean too early: {o['id']}"
+    # Sidequest-first milestones must remain ahead of their next main temple.
+    objective_section={o['id']:o['section'] for o in os}
+    for oid in ('goron-tunic','zora-tunic','biggoron-sword','golden-scale','iron-boots','hp-007','hp-022','hp-023','hp-024','hp-027'):
+        assert pos[objective_section[oid]] < pos['r15'], f'Pre-Forest reward delayed: {oid}'
+    assert pos['r18'] < pos['r19'] < pos['r21'], 'Hammer sweep must precede Water'
+    assert pos['r21'] < pos['r26'] < pos['r29'], 'Longshot sweep must precede Spirit'
+    assert pos['r27'] < pos['r32'] < pos['r29'], 'Archery must precede Spirit'
+    assert pos['r15'] < pos['r16'], 'Child return needs Forest clear'
     config=tomllib.loads((ROOT/'netlify.toml').read_text(encoding='utf-8'))
     assert config['build']['publish']=='site'
     assert not config['build'].get('command'), 'Unexpected build command'

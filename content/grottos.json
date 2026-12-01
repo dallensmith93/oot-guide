@@ -135,7 +135,7 @@
       "Song of Storms",
       "Iron Boots"
     ],
-    "section": "r26",
+    "section": "r43",
     "instructions": "West of Castle Town, cross the little river to the grass along the north moat bank. Play Storms at its leafy marker. Defeat the Blue Tektite; sink with Iron Boots to break the rupee crates.",
     "sourceIds": [
       "g-nexzy-07"
@@ -499,7 +499,7 @@
     "requires": [
       "Song of Storms"
     ],
-    "section": "r18",
+    "section": "r42",
     "instructions": "Exit Goron City onto the trail, move ahead-left toward the cliff edge and play Storms at the leafy plant. Below, avoid the dying Baby Dodongos' explosions while gathering rupees.",
     "sourceIds": [
       "g-nexzy-24"
@@ -519,7 +519,7 @@
     "requires": [
       "Hookshot"
     ],
-    "section": "r18",
+    "section": "r42",
     "instructions": "Check the city's side tunnel toward a lava gap; the reported route crosses with Hookshot. Read every sign before cutting any. The reported reward is a purple-rupee chest; exact sign sequence is unverified.",
     "sourceIds": [
       "g-quest-list"
@@ -540,7 +540,7 @@
       "Bombs",
       "Goron Tunic"
     ],
-    "section": "r19",
+    "section": "r42",
     "instructions": "From the summit entrance go straight, then left to the rock-covered hole. Break the cracked rock, descend, inspect the Gossip Stone and open the chest reported to contain a Business Scrub Seed.",
     "sourceIds": [
       "g-quest-mountain"

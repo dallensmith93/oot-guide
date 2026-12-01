@@ -2,9 +2,11 @@
 
 A responsive Ocarina of Time playthrough companion targeting the **native Nintendo Switch 2 remake**, released November 5, 2026. Research snapshot: **November 23, 2026**, targeting Nintendo's latest listed **version 1.1.1**.
 
-The site presents a 25-episode chronological playthrough, with the 41 detailed route parts retained inside those episodes. It includes dungeon notes, shared collectible and inventory checklists, expected route totals, search/filter tools, local progress, JSON transfer, light/dark themes and print styling. Remake research conflicts are shown alongside affected records and in the validation report; this project's checklist is not an official game completion percentage.
+The site presents a 25-episode chronological playthrough, with the 45 detailed route parts retained inside those episodes. It includes dungeon notes, shared collectible and inventory checklists, expected route totals, search/filter tools, local progress, JSON transfer, light/dark themes and print styling. Remake research conflicts are shown alongside affected records and in the validation report; this project's checklist is not an official game completion percentage.
 
 Edit `content/episodes.json` to change episode titles and boundaries. Every route part must appear once, in order. The generator derives episode-ending totals; `guide/episodes.md` provides the episode guide. Existing route and objective IDs remain unchanged, preserving old deep links and saved checkmarks. Episodes are natural playthrough divisions, not promises of equal recording length.
+
+The route prioritizes available sidequests before each main dungeon. Before Forest Temple it schedules all three tunics, Biggoron Sword, Iron Boots, Golden Scale, 27 Pieces of Heart and 57 Gold Skulltulas (12 full hearts plus 3 pieces). Ice Cavern is deliberately completed before Forest. Bow, Hammer and Longshot rewards follow their equipment unlocks; Shadow remains the final main temple. Existing objective and original route IDs are preserved.
 
 ## Local preview
 

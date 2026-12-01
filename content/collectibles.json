@@ -35,7 +35,8 @@
     "sourceIds": [
       "c-vgc-kokiri"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "gs-003",
@@ -167,7 +168,8 @@
     "sourceIds": [
       "c-vgc-field"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "gs-010",
@@ -348,7 +350,7 @@
       "c-nl-gs"
     ],
     "verification": "remake-source",
-    "section": "r26"
+    "section": "r42"
   },
   {
     "id": "gs-020",
@@ -442,7 +444,8 @@
     "sourceIds": [
       "c-vgc-ranch"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r45"
   },
   {
     "id": "gs-025",
@@ -462,7 +465,8 @@
     "sourceIds": [
       "c-vgc-gerudo"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r45"
   },
   {
     "id": "gs-026",
@@ -651,7 +655,7 @@
       "c-vgc-kokiri"
     ],
     "verification": "remake-source",
-    "section": "r26"
+    "section": "r42"
   },
   {
     "id": "gs-036",
@@ -822,7 +826,7 @@
       "c-vgc-dodongo"
     ],
     "verification": "remake-source",
-    "section": "r26"
+    "section": "r42"
   },
   {
     "id": "gs-045",
@@ -860,7 +864,8 @@
     "sourceIds": [
       "c-vgc-mountain"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r42"
   },
   {
     "id": "gs-047",
@@ -956,7 +961,8 @@
       "c-rpg-gs"
     ],
     "verification": "source-conflict",
-    "note": "VGC requires the planted bean; Nintendo Life only lists Hookshot. This route uses the confirmed bean approach."
+    "note": "VGC requires the planted bean; Nintendo Life only lists Hookshot. This route uses the confirmed bean approach.",
+    "section": "r20"
   },
   {
     "id": "gs-052",
@@ -975,7 +981,8 @@
     "sourceIds": [
       "c-vgc-zora"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r20"
   },
   {
     "id": "gs-053",
@@ -1147,7 +1154,8 @@
     "sourceIds": [
       "c-vgc-castle"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "gs-062",
@@ -1166,7 +1174,8 @@
     "sourceIds": [
       "c-vgc-kokiri"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "gs-063",
@@ -1442,7 +1451,8 @@
     "sourceIds": [
       "c-vgc-lake"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "gs-077",
@@ -1940,7 +1950,8 @@
     "sourceIds": [
       "c-keen-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r45"
   },
   {
     "id": "hp-002",
@@ -2055,7 +2066,8 @@
     "sourceIds": [
       "c-quest-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "hp-008",
@@ -2112,7 +2124,7 @@
       "c-quest-hp"
     ],
     "verification": "remake-source",
-    "section": "r26"
+    "section": "r42"
   },
   {
     "id": "hp-011",
@@ -2287,7 +2299,8 @@
     "sourceIds": [
       "c-vgc-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r45"
   },
   {
     "id": "hp-020",
@@ -2306,7 +2319,8 @@
     "sourceIds": [
       "c-vgc-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r45"
   },
   {
     "id": "hp-021",
@@ -2327,7 +2341,7 @@
     ],
     "verification": "source-conflict",
     "note": "Published thresholds conflict: VGC says over 50 cm; RPG Site says at least 55 cm; Nintendo Life obtained its prize with 59 cm. A 60 cm target clears all reported figures.",
-    "section": "r12"
+    "section": "r45"
   },
   {
     "id": "hp-022",
@@ -2346,7 +2360,8 @@
     "sourceIds": [
       "c-vgc-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "hp-023",
@@ -2365,7 +2380,8 @@
     "sourceIds": [
       "c-vgc-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r43"
   },
   {
     "id": "hp-024",
@@ -2384,7 +2400,8 @@
     "sourceIds": [
       "c-vgc-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r42"
   },
   {
     "id": "hp-025",
@@ -2445,7 +2462,8 @@
     "sourceIds": [
       "c-link-hp"
     ],
-    "verification": "remake-source"
+    "verification": "remake-source",
+    "section": "r42"
   },
   {
     "id": "hp-028",

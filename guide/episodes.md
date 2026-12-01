@@ -2,9 +2,9 @@
 
 Episodes preserve the existing chronological route and all stable objective IDs. Length varies with dungeon and minigame retries.
 
-## Episode 01: One Sword, One Shield... Let's Save Hyrule
+## Episode 01: One Sword, One Shield... Let’s Save Hyrule
 
-Estimated playtime: 20-30 minutes. Includes starting equipment, the full Deku Tree sweep and Gohma. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 20-30 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Kokiri Forest: sword, shield and supplies](walkthrough.md#r01)
 
@@ -108,9 +108,9 @@ Estimated playtime: 20-30 minutes. Includes starting equipment, the full Deku Tr
 
 Expected finish: 4/100 tokens, 0/36 heart pieces, 1/8 boss containers, 4 hearts.
 
-## Episode 02: Sneaking Into Hyrule Castle Changes Everything
+## Episode 02: Castle Secrets and Lost Woods Rewards
 
-Estimated playtime: 20-35 minutes. Castle stealth, story dialogue, Lost Woods games and soil tokens; memory-game retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 25-40 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Castle Town and Zelda: the new bottle errand](walkthrough.md#r03)
 
@@ -122,7 +122,7 @@ Estimated playtime: 20-35 minutes. Castle stealth, story dialogue, Lost Woods ga
 
 4. Move the milk crates to reach the crawlspace. Cross the garden using hedges and moving guards as cover. Speak to Zelda, accept her Letter, then follow Impa to learn Zelda’s Lullaby.
 
-5. Before departing at night, bring the white dog near the market stalls to its owner in the back alley for the associated Heart Piece. Do the daytime shooting game in r09 with the ranch visit.
+5. Before departing at night, bring the white dog near the market stalls to its owner in the back alley for the associated Heart Piece. Do the daytime shooting game in r45 with the ranch visit.
 
 - [ ] **fairy-ocarina — Fairy Ocarina** (Hyrule Castle; Child; Day, then night errands)
   - Where: Hyrule Castle - Fairy Ocarina.
@@ -180,7 +180,7 @@ Estimated playtime: 20-35 minutes. Castle stealth, story dialogue, Lost Woods ga
 
 4. Return to the Lost Woods entrance and take the first left. Play Saria’s Song for the lone Skull Kid’s Heart Piece. Continue left to the bridge overlook and defeat the Business Scrub by reflecting its seed; buy the stick-capacity upgrade for 40 rupees.
 
-5. Keep a bottled bug for the soil patches listed with this visit. The Forest Stage mask rewards wait until r12, when the mask circuit and Boomerang pickups can be combined.
+5. Keep a bottled bug for the soil patches listed with this visit. The Forest Stage mask rewards follow in the post-bomb circuit once the mask chain is available.
 
 - [ ] **saria-song — Saria’s Song** (Lost Woods; Child; Any; night for forest token)
   - Where: Lost Woods - Saria’s Song.
@@ -235,9 +235,9 @@ Estimated playtime: 20-35 minutes. Castle stealth, story dialogue, Lost Woods ga
 
 Expected finish: 11/100 tokens, 3/36 heart pieces, 1/8 boss containers, 4 hearts.
 
-## Episode 03: Kakariko Is Hiding More Than You Think
+## Episode 03: Before Dodongo: Ranch, Fishing and Every Open Heart
 
-Estimated playtime: 25-40 minutes. Cucco gathering, village night tokens, grave digging and the Goron City visit; digging luck varies. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 60-100 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Kakariko and Graveyard: Cuccos, Sun’s Song and digging](walkthrough.md#r05)
 
@@ -374,11 +374,72 @@ Estimated playtime: 25-40 minutes. Cucco gathering, village night tokens, grave 
   - Requires: Goron Bracelet, Deku Stick. Light the lowest-floor torches from Darunia's flame. With the Goron Bracelet, pick up a Bomb Flower and throw it into the spinning pot from above; collect the Heart Piece from its smiling result below.
   - [Route r06](walkthrough.md#r06). [Nintendo Life: all remake Heart Pieces](https://www.nintendolife.com/guides/zelda-ocarina-of-time-heart-piece-locations-switch-2)
 
-Expected finish: 17/100 tokens, 7/36 heart pieces, 1/8 boss containers, 5 hearts.
+### [Before Dodongo: ranch, masks, fishing and valley hearts](walkthrough.md#r45)
 
-## Episode 04: Bombs, Dodongos and a Trip Up Death Mountain
+1. Before entering Dodongo Cavern, visit Lon Lon Ranch: learn Epona’s Song from Malon and win Talon’s Super Cucco game for the milk bottle. Take the storage-building crawlspace Heart Piece and roll into the ranch tree for its token.
 
-Estimated playtime: 25-40 minutes. Full Dodongo Cavern route, boss, summit fountain and mountain pickups. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+2. Win Castle Town’s daytime Shooting Gallery for the next seed bag. Start the mask chain: sell Keaton Mask to Kakariko’s mountain gate guard, repay the shop and borrow Skull Mask. Keep it for the Forest Stage after the bomb route.
+
+3. Walk through Hyrule Field to Lake Hylia and win the child fishing Heart Piece. In Gerudo Valley carry a Cucco down to both canyon Heart Pieces and release bugs into the cow-bank soil for its token. Plant that bean once the river seller becomes accessible after bombs.
+
+4. Return to the already-open Dodongo Cavern entrance with these rewards checked. Bombchu Bowling, the bomb-grotto nut upgrade and bomb-blocked Great Fairies follow immediately after obtaining bombs.
+
+- [ ] **Bottle #3 of 5 - bottle-talon — Talon’s milk bottle** (Hyrule; Child; Day for games; night for ranch tree if needed)
+  - Where: Hyrule - Talon’s milk bottle.
+  - Requires: No additional item. At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.
+  - [Route r45](walkthrough.md#r45). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
+
+- [ ] **epona-song — Epona’s Song** (Hyrule; Child; Day for games; night for ranch tree if needed)
+  - Where: Hyrule - Epona’s Song.
+  - Requires: No additional item. At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.
+  - [Route r45](walkthrough.md#r45). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
+
+- [ ] **seed-bag-2 — Second Deku Seed Bag upgrade: 50** (Hyrule; Child; Day for games; night for ranch tree if needed)
+  - Where: Hyrule - Second Deku Seed Bag upgrade: 50.
+  - Requires: No additional item. In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.
+  - [Route r45](walkthrough.md#r45). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
+
+- [ ] **mask-keaton — Keaton Mask traded** (Hyrule; Child; Day for games; night for ranch tree if needed)
+  - Where: Hyrule - Keaton Mask traded.
+  - Requires: No additional item. Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r09.
+  - [Route r45](walkthrough.md#r45). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
+
+- [ ] **Piece of Heart #8 of 36 - hp-001 — Storage crawlspace** (Lon Lon Ranch; Child; Any)
+  - Where: Lon Lon Ranch - Storage crawlspace.
+  - Requires: No additional item. Enter the rear ruined storage building. Move the blocking crates, crawl through the low rear opening, and collect the heart piece.
+  - [Route r45](walkthrough.md#r45). [KeenGamer: all remake Heart Pieces](https://www.keengamer.com/articles/guides/zelda-ocarina-of-time-remake-all-36-heart-piece-locations/)
+
+- [ ] **Gold Skulltula #18 of 100 - gs-024 — Garden tree** (Lon Lon Ranch; Child; Any)
+  - Where: Lon Lon Ranch - Garden tree.
+  - Requires: No additional item. From the entrance take the left path behind the buildings; roll into the thin garden tree.
+  - [Route r45](walkthrough.md#r45). [VGC: Lon Lon Ranch Skulltulas](https://www.videogameschronicle.com/guide/lon-lon-ranch-gold-skulltulas/)
+
+- [ ] **Piece of Heart #9 of 36 - hp-019 — Waterfall chamber** (Gerudo Valley; Child; Any)
+  - Where: Gerudo Valley - Waterfall chamber.
+  - Requires: Cucco. Glide to the lower cow-side riverbank with the Cucco. Walk behind the large waterfall and climb the newly added stone steps to the piece.
+  - [Route r45](walkthrough.md#r45). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
+
+- [ ] **Piece of Heart #10 of 36 - hp-020 — Canyon ledge chest** (Gerudo Valley; Child; Any)
+  - Where: Gerudo Valley - Canyon ledge chest.
+  - Requires: Cucco. At the entrance bridge, locate the narrow opposite ledge with a chest. Carry the Cucco across the gap and open the chest.
+  - [Route r45](walkthrough.md#r45). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
+
+- [ ] **Piece of Heart #11 of 36 - hp-021 — Child fishing prize** (Lake Hylia; Child; Any)
+  - Where: Lake Hylia - Child fishing prize.
+  - Requires: Fishing fee. Rent a rod, catch a large fish with the normal lure, keep it, and ask the owner to measure it. Target at least 60 cm.
+  - Verification note: Published thresholds conflict: VGC says over 50 cm; RPG Site says at least 55 cm; Nintendo Life obtained its prize with 59 cm. A 60 cm target clears all reported figures.
+  - [Route r45](walkthrough.md#r45). [Nintendo Life: remake fishing guide](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fishing-guide-rewards-secrets-switch-2)
+
+- [ ] **Gold Skulltula #19 of 100 - gs-025 — Cow-bank soil** (Gerudo Valley; Child; Any)
+  - Where: Gerudo Valley - Cow-bank soil.
+  - Requires: Bottled Bug, Cucco. Glide down with the entrance Cucco to the riverbank beside the Gerudo and cow. Release a bug into its soil.
+  - [Route r45](walkthrough.md#r45). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
+
+Expected finish: 19/100 tokens, 11/36 heart pieces, 1/8 boss containers, 6 hearts.
+
+## Episode 04: Bombs Unlock a Mountain of Side Quests
+
+Estimated playtime: 30-45 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Dodongo Cavern: bombs and the Ruby](walkthrough.md#r07)
 
@@ -430,22 +491,22 @@ Estimated playtime: 25-40 minutes. Full Dodongo Cavern route, boss, summit fount
   - Requires: No additional item. Bomb the entrance and western map alcove; open the other main-room rupee chest. Take the southeast passage, use a Baby Dodongo’s explosion on the side wall for the token, weight the switch with an Armos, and defeat both Lizalfos for the new rupee chest. Light the three torches in the Dodongo corridor and press the switch back in the main room. Enter northwest. Bomb the side chamber and defeat the Armos for the Compass. Place a Bomb Flower in the gap in the long flower row to drop the staircase.
   - [Route r07](walkthrough.md#r07). [Nintendo Life — Dodongo](https://www.nintendolife.com/guides/zelda-ocarina-of-time-dodongo-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Dodongo](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/dodongo-cavern/)
 
-- [ ] **Gold Skulltula #18 of 100 - gs-040 — East corridor hidden chamber** (Dodongo's Cavern; Child; Any)
+- [ ] **Gold Skulltula #20 of 100 - gs-040 — East corridor hidden chamber** (Dodongo's Cavern; Child; Any)
   - Where: Dodongo's Cavern - East corridor hidden chamber.
   - Requires: Bombs or Baby Dodongo. In the southeast Baby Dodongo corridor, explode a bomb or dying Baby Dodongo beside the cracked wall; collect the side-room spider.
   - [Route r07](walkthrough.md#r07). [VGC: Dodongo Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-dodongos-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #19 of 100 - gs-041 — Bomb stairs rear vines** (Dodongo's Cavern; Child; Any)
+- [ ] **Gold Skulltula #21 of 100 - gs-041 — Bomb stairs rear vines** (Dodongo's Cavern; Child; Any)
   - Where: Dodongo's Cavern - Bomb stairs rear vines.
   - Requires: Slingshot. Lower the giant bomb stairs, climb them, and circle behind their top. Shoot the vine spider and climb to its token.
   - [Route r07](walkthrough.md#r07). [VGC: Dodongo Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-dodongos-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #20 of 100 - gs-042 — Two-Dodongo circular room** (Dodongo's Cavern; Child; Any)
+- [ ] **Gold Skulltula #22 of 100 - gs-042 — Two-Dodongo circular room** (Dodongo's Cavern; Child; Any)
   - Where: Dodongo's Cavern - Two-Dodongo circular room.
   - Requires: No additional item. Before bombing the giant skull's eyes, inspect the round room with two Dodongos. Walk behind its central pillar for the spider.
   - [Route r07](walkthrough.md#r07). [VGC: Dodongo Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-dodongos-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #21 of 100 - gs-043 — Skull-mouth block loop** (Dodongo's Cavern; Child; Any)
+- [ ] **Gold Skulltula #23 of 100 - gs-043 — Skull-mouth block loop** (Dodongo's Cavern; Child; Any)
   - Where: Dodongo's Cavern - Skull-mouth block loop.
   - Requires: Bombs. Beyond the opened skull mouth, follow the block-pushing loop. Bomb the optional wall and defeat the Armos to reach the spider.
   - [Route r07](walkthrough.md#r07). [VGC: Dodongo Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-dodongos-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
@@ -456,7 +517,7 @@ Estimated playtime: 25-40 minutes. Full Dodongo Cavern route, boss, summit fount
 
 2. Bomb the summit fountain entrance. Play Zelda’s Lullaby on its Triforce and pay the remake’s 25-rupee offering: receive the magic meter and Din’s Fire.
 
-3. Quickly enter the crater only for its entrance-crate token if you want it now; leave the wall Heart Piece until r29 when the route has more hearts and a planned return. The remake applies heat damage after a grace period rather than the N64 countdown; healing can extend survival, but this route avoids unnecessary early exposure.
+3. Enter the crater for its entrance-crate token, then take the listed Heart Piece rewards in this visit. The crater wall/net Heart Piece is scheduled with the adult tunic and Hookshot before Forest Temple; the remote bean flight waits for the child crater planting.
 
 4. The owl offers transport down to Kakariko. Use it if returning to the village; otherwise descend normally to finish any trail token. Keep the remaining fountain upgrades for their nearby route visits.
 
@@ -482,68 +543,51 @@ Estimated playtime: 25-40 minutes. Full Dodongo Cavern route, boss, summit fount
   - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
   - [Route r08](walkthrough.md#r08). [Nexzy: Climbing-net cow hole](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-dmt-cow)
 
-- [ ] **Gold Skulltula #22 of 100 - gs-045 — Boulder-room crate** (Goron City; Child; Any)
+- [ ] **Gold Skulltula #24 of 100 - gs-045 — Boulder-room crate** (Goron City; Child; Any)
   - Where: Goron City - Boulder-room crate.
   - Requires: Bombs. Bomb through the western boulder room to its two rear chests. Roll through the wooden crate to expose the spider.
   - [Route r08](walkthrough.md#r08). [VGC: Goron City and trail Skulltulas](https://www.videogameschronicle.com/guide/all-goron-city-and-death-mountain-trail-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #23 of 100 - gs-036 — Cavern entrance soil** (Death Mountain Trail; Child; Any)
+- [ ] **Gold Skulltula #25 of 100 - gs-036 — Cavern entrance soil** (Death Mountain Trail; Child; Any)
   - Where: Death Mountain Trail - Cavern entrance soil.
   - Requires: Bottled Bug. Release a bug into the soil immediately outside Dodongo's Cavern; kill the emerging spider.
   - [Route r08](walkthrough.md#r08). [VGC: Goron City and trail Skulltulas](https://www.videogameschronicle.com/guide/all-goron-city-and-death-mountain-trail-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #24 of 100 - gs-037 — Lower cracked wall** (Death Mountain Trail; Either; Any)
+- [ ] **Gold Skulltula #26 of 100 - gs-037 — Lower cracked wall** (Death Mountain Trail; Either; Any)
   - Where: Death Mountain Trail - Lower cracked wall.
   - Requires: Bombs. Bomb the cracked trail wall above Kakariko; kill the revealed spider and climb to its token.
   - [Route r08](walkthrough.md#r08). [VGC: Goron City and trail Skulltulas](https://www.videogameschronicle.com/guide/all-goron-city-and-death-mountain-trail-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #25 of 100 - gs-047 — Summit entrance crates** (Death Mountain Crater; Child; Any)
+- [ ] **Gold Skulltula #27 of 100 - gs-047 — Summit entrance crates** (Death Mountain Crater; Child; Any)
   - Where: Death Mountain Crater - Summit entrance crates.
   - Requires: No additional item. Enter from the summit at full health. Dash left and break the crates for a spider; leave before the heat kills you.
   - [Route r08](walkthrough.md#r08). [VGC: Crater Skulltulas](https://www.videogameschronicle.com/guide/all-death-mountain-crater-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Piece of Heart #8 of 36 - hp-028 — Business Scrub purchase** (Death Mountain Crater; Child; Any)
+- [ ] **Piece of Heart #12 of 36 - hp-028 — Business Scrub purchase** (Death Mountain Crater; Child; Any)
   - Where: Death Mountain Crater - Business Scrub purchase.
   - Requires: Shield, 100 rupees. From the summit entrance go left and drop to the Scrub's lower ledge. Reflect its shot, talk, and buy the piece for 100 rupees; leave promptly.
   - [Route r08](walkthrough.md#r08). [Link Guide: all remake Heart Pieces](https://link-guide.app/en/ocarina-of-time/heart-pieces/)
 
-- [ ] **Piece of Heart #9 of 36 - hp-004 — Roof behind Impa's house** (Kakariko Village; Child; Any)
+- [ ] **Piece of Heart #13 of 36 - hp-004 — Roof behind Impa's house** (Kakariko Village; Child; Any)
   - Where: Kakariko Village - Roof behind Impa's house.
   - Requires: Owl summit ride. Accept the summit owl's ride to Impa's roof. Drop carefully onto the lower roof behind the house beside the cow pen.
   - [Route r08](walkthrough.md#r08). [KeenGamer: all remake Heart Pieces](https://www.keengamer.com/articles/guides/zelda-ocarina-of-time-remake-all-36-heart-piece-locations/)
 
-Expected finish: 25/100 tokens, 9/36 heart pieces, 2/8 boss containers, 7 hearts.
+Expected finish: 27/100 tokens, 13/36 heart pieces, 2/8 boss containers, 8 hearts.
 
-## Episode 05: Hyrule Has a Minigame Problem... and I Need Every Prize
+## Episode 05: Before Jabu: Games, Hearts and Fairy Magic
 
-Estimated playtime: 30-45 minutes. Ranch games, shooting, bowling, river traversal and diving; allow extra time for perfect scores. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 50-85 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
-### [Ranch and Market: Epona’s Song and child games](walkthrough.md#r09)
+### [Before Jabu: Bombchu prizes and bomb-unlocked upgrades](walkthrough.md#r09)
 
-1. At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.
+1. At Castle Town’s red-door Bombchu Bowling Alley pay 10 rupees per round. Clear all three lane targets using your ten Bombchus; steer toward the glowing target and wait for obstructing Cuccos to move before releasing. The remake’s unique prizes follow successive wins: Bombchus, Bomb Bag, then Heart Piece. Budget at least 30 rupees plus retries. Do not use the old random prize-cycle instructions.
 
-2. At the southwest ruined building move the crates to uncover the crawlspace and take its Heart Piece. Roll into the tree behind the ranch house for its token. Defer high exterior night tokens to the Boomerang sweep in r12.
+2. The ranch bottle, song, child fishing prize, valley hearts and shooting-gallery upgrade were obtained before Dodongo. Complete remaining bomb-unlocked side content now.
 
-3. In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.
+3. Before Jabu-Jabu, claim the 50-rupee Castle fountain spin upgrade, the Bomb Bag upgrade from the rolling Goron and the bomb-grotto nut upgrade outside the Sacred Grove. Complete the child fishing prize and both Cucco-access Gerudo Valley Heart Pieces now; bug the valley soil before planting.
 
-4. At Castle Town’s red-door Bombchu Bowling Alley pay 10 rupees per round. Clear all three lane targets using your ten Bombchus; steer toward the glowing target and wait for obstructing Cuccos to move before releasing. The remake’s unique prizes follow successive wins: Bombchus, Bomb Bag, then Heart Piece. Budget at least 30 rupees plus retries. Do not use the old random prize-cycle instructions.
-
-5. Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r12.
-
-- [ ] **Bottle #3 of 5 - bottle-talon — Talon’s milk bottle** (Lon Lon Ranch; Child; Day; night for ranch tokens)
-  - Where: Lon Lon Ranch - Talon’s milk bottle.
-  - Requires: No additional item. At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.
-  - [Route r09](walkthrough.md#r09). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
-
-- [ ] **epona-song — Epona’s Song** (Lon Lon Ranch; Child; Day; night for ranch tokens)
-  - Where: Lon Lon Ranch - Epona’s Song.
-  - Requires: No additional item. At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.
-  - [Route r09](walkthrough.md#r09). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
-
-- [ ] **seed-bag-2 — Second Deku Seed Bag upgrade: 50** (Lon Lon Ranch; Child; Day; night for ranch tokens)
-  - Where: Lon Lon Ranch - Second Deku Seed Bag upgrade: 50.
-  - Requires: No additional item. In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.
-  - [Route r09](walkthrough.md#r09). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
+4. Wear Skull Mask at the Lost Woods Forest Stage for the stick-capacity upgrade, then sell it to the first-left Skull Kid. Repay the shop, borrow Spooky Mask and sell it to the Graveyard child by day. Repay and borrow Bunny Hood; its Running Man sale waits until all three Stones.
 
 - [ ] **bomb-bag-bowling — Bombchu Bowling Bomb Bag upgrade** (Lon Lon Ranch; Child; Day; night for ranch tokens)
   - Where: Lon Lon Ranch - Bombchu Bowling Bomb Bag upgrade.
@@ -555,10 +599,35 @@ Estimated playtime: 30-45 minutes. Ranch games, shooting, bowling, river travers
   - Requires: No additional item. At Castle Town’s red-door Bombchu Bowling Alley pay 10 rupees per round. Clear all three lane targets using your ten Bombchus; steer toward the glowing target and wait for obstructing Cuccos to move before releasing. The remake’s unique prizes follow successive wins: Bombchus, Bomb Bag, then Heart Piece. Budget at least 30 rupees plus retries. Do not use the old random prize-cycle instructions.
   - [Route r09](walkthrough.md#r09). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
 
-- [ ] **mask-keaton — Keaton Mask traded** (Lon Lon Ranch; Child; Day; night for ranch tokens)
-  - Where: Lon Lon Ranch - Keaton Mask traded.
-  - Requires: No additional item. Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r12.
-  - [Route r09](walkthrough.md#r09). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [ZeldaCentral remake — Minigames](https://zeldacentral.com/games/ocarina-of-time-remake/mini-games/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/)
+- [ ] **magic-spin — Enhanced magical spin attack** (Lon Lon Ranch; Child; Day; night for ranch tokens)
+  - Where: Lon Lon Ranch - Enhanced magical spin attack.
+  - Requires: No additional item. Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible.
+  - [Route r09](walkthrough.md#r09). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **nut-bag-1 — Business Scrub nut capacity upgrade** (Lon Lon Ranch; Child; Day; night for ranch tokens)
+  - Where: Lon Lon Ranch - Lost Woods: grotto outside Sacred Grove.
+  - Requires: No additional item. Bring bombs as a child. Bomb the boulder just outside the Sacred Grove entrance and enter the revealed grotto. Deflect the upgrade-selling Business Scrub's shot and buy its nut-capacity upgrade. Claim this before the Mask of Truth reward in this route.
+  - [Route r09](walkthrough.md#r09). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **bomb-bag-goron — Rolling Goron Bomb Bag upgrade: 40 final** (Lon Lon Ranch; Child; Day; night for ranch tokens)
+  - Where: Lon Lon Ranch - Goron City: rolling Goron tunnel.
+  - Requires: No additional item. Return as a child with bombs. Find the large rolling Goron and time a bomb to stop him inside his tunnel; speak to him for the Bomb Bag upgrade. After the Bowling upgrade, this finishes the route's 40-bomb capacity.
+  - [Route r09](walkthrough.md#r09). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **stick-bag-2 — Forest Stage stick capacity upgrade: 30** (Lon Lon Ranch; Child; Day; night for ranch tokens)
+  - Where: Lon Lon Ranch - Lost Woods: Forest Stage.
+  - Requires: No additional item. As a child, enter Lost Woods from Kokiri Forest and take right, left, right, left, left. Drop into the butterfly-marked Forest Stage hole. Wear the Skull Mask before selling it to Skull Kid; approach the leader to claim the stick upgrade to 30. If already sold, borrow the mask again.
+  - [Route r09](walkthrough.md#r09). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **mask-skull — Skull Mask traded** (Lon Lon Ranch; Child; Day; night for ranch tokens)
+  - Where: Lon Lon Ranch - Skull Mask traded.
+  - Requires: No additional item. From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.
+  - [Route r09](walkthrough.md#r09). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **mask-spooky — Spooky Mask traded** (Lon Lon Ranch; Child; Day; night for ranch tokens)
+  - Where: Lon Lon Ranch - Spooky Mask traded.
+  - Requires: No additional item. From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.
+  - [Route r09](walkthrough.md#r09). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
 - [ ] **thought-02 — Field: overturned cart** (Hyrule Field; Child; Any)
   - Where: Hyrule Field - Field: overturned cart.
@@ -572,17 +641,7 @@ Estimated playtime: 30-45 minutes. Ranch games, shooting, bowling, river travers
   - Verification note: Source-listed location; exhaustive Thought total remains disputed.
   - [Route r09](walkthrough.md#r09). [GameClubz: 15 source-listed Fairy Thoughts](https://www.gameclubz.com/zelda-ocarina-of-time-remake-fairy-thoughts/)
 
-- [ ] **Piece of Heart #10 of 36 - hp-001 — Storage crawlspace** (Lon Lon Ranch; Child; Any)
-  - Where: Lon Lon Ranch - Storage crawlspace.
-  - Requires: No additional item. Enter the rear ruined storage building. Move the blocking crates, crawl through the low rear opening, and collect the heart piece.
-  - [Route r09](walkthrough.md#r09). [KeenGamer: all remake Heart Pieces](https://www.keengamer.com/articles/guides/zelda-ocarina-of-time-remake-all-36-heart-piece-locations/)
-
-- [ ] **Gold Skulltula #26 of 100 - gs-024 — Garden tree** (Lon Lon Ranch; Child; Any)
-  - Where: Lon Lon Ranch - Garden tree.
-  - Requires: No additional item. From the entrance take the left path behind the buildings; roll into the thin garden tree.
-  - [Route r09](walkthrough.md#r09). [VGC: Lon Lon Ranch Skulltulas](https://www.videogameschronicle.com/guide/lon-lon-ranch-gold-skulltulas/)
-
-- [ ] **Piece of Heart #11 of 36 - hp-031 — Bombchu Bowling prize** (Market; Child; Any)
+- [ ] **Piece of Heart #14 of 36 - hp-031 — Bombchu Bowling prize** (Market; Child; Any)
   - Where: Market - Bombchu Bowling prize.
   - Requires: King Dodongo defeated, Rupees. Play Bombchu Bowling after Dodongo's Cavern. Win the match offering the heart piece by sending Bombchus into each target past the obstacles.
   - [Route r09](walkthrough.md#r09). [Nintendo Life: all remake Heart Pieces](https://www.nintendolife.com/guides/zelda-ocarina-of-time-heart-piece-locations-switch-2)
@@ -593,11 +652,11 @@ Estimated playtime: 30-45 minutes. Ranch games, shooting, bowling, river travers
 
 2. At the waterfall stand on the Triforce platform and play Zelda’s Lullaby. In the Domain climb to King Zora and pay the diving-game Zora. Jump from the waterfall and gather all marked rupees underwater for the Silver Scale.
 
-3. Dive into the underwater tunnel opposite the Domain waterfall to Lake Hylia. With the scale, collect the submerged bottle containing Ruto’s Letter. Plant a bean outside the Lakeside Laboratory and visit the scarecrows: compose a memorable eight-note tune with Bonooru and record it exactly for the adult return.
+3. Dive into the underwater tunnel opposite the Domain waterfall to Lake Hylia. With the scale, collect the submerged bottle containing Ruto’s Letter. Plant a bean outside the Lakeside Laboratory and visit the scarecrows: compose a memorable eight-note tune with Bonooru and record it exactly for the adult return. Release bugs before planting, and also plant the Zora River soil now for its adult flight.
 
 4. Return through the tunnel, show the letter to King Zora, and keep the emptied bottle. Light the Domain’s torch chain, ending behind the waterfall, for its Heart Piece; put away the stick between torches when necessary.
 
-5. Catch a small fish in a bottle near the Domain shallows. Pass the king into Zora Fountain; offer the fish in front of Jabu-Jabu to enter. The nearby fountain and outdoor tokens are combined with the post-dungeon visit.
+5. Before entering Jabu-Jabu, visit the southeastern fountain wall for Farore’s Wind (bombs, Lullaby and 100 rupees). Finish the attached outdoor Heart Pieces and soil tokens, then bottle a fish in the Domain shallows and offer it at Jabu-Jabu’s mouth.
 
 - [ ] **silver-scale — Silver Scale** (Zora’s Domain; Child; Day; night for outdoor tokens)
   - Where: Zora’s Domain - Silver Scale.
@@ -618,6 +677,11 @@ Estimated playtime: 30-45 minutes. Ranch games, shooting, bowling, river travers
   - Where: Zora’s Domain - Magic Beans.
   - Requires: No additional item. Bomb the river entrance rocks. Buy Magic Beans from the seated seller; prices rise with each purchase, so buy the beans needed for the current soil stops and the coming cleanup instead of emptying the wallet indiscriminately. Use a Cucco to reach the river’s elevated Heart Pieces.
   - [Route r10](walkthrough.md#r10). [Nintendo Life — Zora](https://www.nintendolife.com/guides/zelda-ocarina-of-time-zora-river-zora-domain-switch-2) · [Nintendo Life — Scarecrow](https://www.nintendolife.com/guides/zelda-ocarina-of-time-scarecrows-song-switch-2) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/)
+
+- [ ] **farore-wind — Farore’s Wind** (Zora’s Domain; Child; Day; night for outdoor tokens)
+  - Where: Zora’s Domain - Farore’s Wind.
+  - Requires: No additional item. Before offering the fish to Jabu-Jabu, bomb the southeastern fountain wall, play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind.
+  - [Route r10](walkthrough.md#r10). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
 - [ ] **thought-08 — River: dark alcove** (Zora River; Child; Any)
   - Where: Zora River - River: dark alcove.
@@ -643,46 +707,46 @@ Estimated playtime: 30-45 minutes. Ranch games, shooting, bowling, river travers
   - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
   - [Route r10](walkthrough.md#r10). [Nexzy: North-pool rupee hole](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-zd-rupees)
 
-- [ ] **Gold Skulltula #27 of 100 - gs-049 — Bean-seller soil** (Zora River; Child; Any)
+- [ ] **Gold Skulltula #28 of 100 - gs-049 — Bean-seller soil** (Zora River; Child; Any)
   - Where: Zora River - Bean-seller soil.
   - Requires: Bottled Bug. Release a bug into the soft soil beside the Magic Bean seller; collect the emerging spider.
   - [Route r10](walkthrough.md#r10). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Piece of Heart #12 of 36 - hp-012 — Central pillar via grotto Cucco** (Zora River; Child; Any)
+- [ ] **Piece of Heart #15 of 36 - hp-012 — Central pillar via grotto Cucco** (Zora River; Child; Any)
   - Where: Zora River - Central pillar via grotto Cucco.
   - Requires: Bombs, Cucco. Climb the central island's vines, bomb its grotto, and bring the Cucco out using the exit flower. Glide from the high island to the pillar.
   - [Route r10](walkthrough.md#r10). [Link Guide: all remake Heart Pieces](https://link-guide.app/en/ocarina-of-time/heart-pieces/)
 
-- [ ] **Piece of Heart #13 of 36 - hp-013 — Waterfall ledge** (Zora River; Child; Any)
+- [ ] **Piece of Heart #16 of 36 - hp-013 — Waterfall ledge** (Zora River; Child; Any)
   - Where: Zora River - Waterfall ledge.
   - Requires: Cucco. Carry the entrance Cucco upstream to the highest waterfall approach. Turn toward the isolated ledge and glide to its heart piece.
   - [Route r10](walkthrough.md#r10). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
 
-- [ ] **Gold Skulltula #28 of 100 - gs-029 — Laboratory soil** (Lake Hylia; Child; Any)
+- [ ] **Gold Skulltula #29 of 100 - gs-029 — Laboratory soil** (Lake Hylia; Child; Any)
   - Where: Lake Hylia - Laboratory soil.
   - Requires: Bottled Bug. Release a bottled bug into the soil beside the Lakeside Laboratory; kill the emerging spider.
   - [Route r10](walkthrough.md#r10). [VGC: Lake Hylia Skulltulas](https://www.videogameschronicle.com/guide/all-lake-hylia-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #29 of 100 - gs-030 — Southern crawlspace** (Lake Hylia; Child; Any)
+- [ ] **Gold Skulltula #30 of 100 - gs-030 — Southern crawlspace** (Lake Hylia; Child; Any)
   - Where: Lake Hylia - Southern crawlspace.
   - Requires: No additional item. Swim to the southwest lake shore's tiny land outcrop. Crawl through its cliff tunnel to reach the gold spider.
   - [Route r10](walkthrough.md#r10). [VGC: Lake Hylia Skulltulas](https://www.videogameschronicle.com/guide/all-lake-hylia-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Piece of Heart #14 of 36 - hp-016 — Five-torch chest** (Zora's Domain; Child; Any)
+- [ ] **Piece of Heart #17 of 36 - hp-016 — Five-torch chest** (Zora's Domain; Child; Any)
   - Where: Zora's Domain - Five-torch chest.
   - Requires: Deku Sticks. Light a stick at the throne-room torch. Light the stair torch, then the shop/pool torches and two behind the waterfall; open the spawned chest.
   - [Route r10](walkthrough.md#r10). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
 
-- [ ] **Gold Skulltula #30 of 100 - gs-054 — Southern thin tree** (Zora's Fountain; Child; Any)
+- [ ] **Gold Skulltula #31 of 100 - gs-054 — Southern thin tree** (Zora's Fountain; Child; Any)
   - Where: Zora's Fountain - Southern thin tree.
   - Requires: No additional item. On the southern shore, roll into the thin tree and kill the spider that falls out.
   - [Route r10](walkthrough.md#r10). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-Expected finish: 30/100 tokens, 14/36 heart pieces, 2/8 boss containers, 8 hearts.
+Expected finish: 31/100 tokens, 17/36 heart pieces, 2/8 boss containers, 9 hearts.
 
-## Episode 06: Swallowed by Jabu-Jabu, Stuck With Ruto
+## Episode 06: Jabu-Jabu and the Boomerang
 
-Estimated playtime: 20-30 minutes. Full Jabu-Jabu clear with Ruto, all four tokens and Barinade. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 25-40 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Lord Jabu-Jabu’s Belly: Ruto and Barinade](walkthrough.md#r11)
 
@@ -727,79 +791,49 @@ Estimated playtime: 20-30 minutes. Full Jabu-Jabu clear with Ruto, all four toke
   - Requires: No additional item. Shoot the ceiling tonsil; follow Ruto through the floor hole. Speak until she permits carrying. Carry her south, throw her onto the far ledge of the water recess, press its switch, then collect the Map in the side alcove and vine token. Continue south and ride the moving lift back up. Carry Ruto through the hole room to the five-way corridor. Take the left switch branch, defeat the flying Stingers with the Slingshot and obtain the Boomerang. Back outside, leave Ruto on the east weight switch and defeat the red tentacle. Clear the northwest blue tentacle, northeast bubble room for Compass, then central green tentacle. Drop through the newly clear northwest floor hole; collect both ledge/passage tokens. Throw Ruto onto the stone platform. Stun Bigocto, circle behind and stun its rear again before sword attacks; repeat until the lift rises. Boomerang the wobbling platforms, carry a block to the weight switch, then climb the last vines for the final token and throw the Boomerang around the obstacle into the ceiling switch. Proceed to Barinade. Keep moving while targeting and severing its ceiling attachments with the Boomerang. Destroy the surrounding jellyfish during their unpowered openings. Stun the exposed base with the Boomerang, then close in for sword damage; retreat before it electrifies again. Pick up the Heart Container before the warp.
   - [Route r11](walkthrough.md#r11). [Nintendo Life — Jabu](https://www.nintendolife.com/guides/zelda-ocarina-of-time-lord-jabu-jabu-belly-walkthrough-switch-2) · [ZeldaCentral remake — Jabu](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/lord-jabu-jabus-belly/)
 
-- [ ] **Gold Skulltula #31 of 100 - gs-057 — Water-switch vines** (Jabu-Jabu's Belly; Child; Any)
+- [ ] **Gold Skulltula #32 of 100 - gs-057 — Water-switch vines** (Jabu-Jabu's Belly; Child; Any)
   - Where: Jabu-Jabu's Belly - Water-switch vines.
   - Requires: Slingshot. Raise the water in the switch room. Opposite the Dungeon Map chest, shoot the vine spider and climb to its token.
   - [Route r11](walkthrough.md#r11). [VGC: Jabu-Jabu Skulltulas](https://www.videogameschronicle.com/guide/all-jabu-jabus-belly-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #32 of 100 - gs-058 — Post-tentacle north wall** (Jabu-Jabu's Belly; Child; Any)
+- [ ] **Gold Skulltula #33 of 100 - gs-058 — Post-tentacle north wall** (Jabu-Jabu's Belly; Child; Any)
   - Where: Jabu-Jabu's Belly - Post-tentacle north wall.
   - Requires: Boomerang. After clearing the tentacles, drop through the newly open hole. Boomerang the gold spider on the north wall.
   - [Route r11](walkthrough.md#r11). [VGC: Jabu-Jabu Skulltulas](https://www.videogameschronicle.com/guide/all-jabu-jabus-belly-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #33 of 100 - gs-059 — Northwest tunnel ceiling** (Jabu-Jabu's Belly; Child; Any)
+- [ ] **Gold Skulltula #34 of 100 - gs-059 — Northwest tunnel ceiling** (Jabu-Jabu's Belly; Child; Any)
   - Where: Jabu-Jabu's Belly - Northwest tunnel ceiling.
   - Requires: Boomerang. From that landing, follow the exit path and look up at the northwest tunnel's ceiling. Boomerang its separate spider and token.
   - [Route r11](walkthrough.md#r11). [VGC: Jabu-Jabu Skulltulas](https://www.videogameschronicle.com/guide/all-jabu-jabus-belly-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #34 of 100 - gs-060 — Pre-boss vine platforms** (Jabu-Jabu's Belly; Child; Any)
+- [ ] **Gold Skulltula #35 of 100 - gs-060 — Pre-boss vine platforms** (Jabu-Jabu's Belly; Child; Any)
   - Where: Jabu-Jabu's Belly - Pre-boss vine platforms.
   - Requires: Boomerang. In the final switch room before Barinade, inspect the high vine platforms; Boomerang the gold spider before entering the boss door.
   - [Route r11](walkthrough.md#r11). [VGC: Jabu-Jabu Skulltulas](https://www.videogameschronicle.com/guide/all-jabu-jabus-belly-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-Expected finish: 34/100 tokens, 14/36 heart pieces, 3/8 boss containers, 9 hearts.
+Expected finish: 35/100 tokens, 17/36 heart pieces, 3/8 boss containers, 10 hearts.
 
-## Episode 07: One Last Childhood Adventure Before Everything Changes
+## Episode 07: Finish Childhood Before Drawing the Sword
 
-Estimated playtime: 35-55 minutes. Long child cleanup circuit, mask trades, upgrades, fishing and the Door of Time scenes. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 45-75 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Child circuit: masks, upgrades and Boomerang pickups](walkthrough.md#r12)
 
-1. At Zora Fountain bomb the rear rock wall; play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind. Collect the high night token with the Boomerang before leaving.
+1. Farore’s Wind was acquired before Jabu-Jabu. Return to the fountain for the high Boomerang night token, then sweep every newly reachable Boomerang reward before becoming adult.
 
 2. In the southeastern Hyrule Field marsh, bomb open the cracked-rock grotto and defeat the ordinary Skulltula inside while a child. This sets up an adult crate containing its Gold Skulltula; return in r24. Without the child kill, the adult crate will not appear.
 
 3. Sweep the Boomerang-only night pickups at Lake Hylia, Lon Lon Ranch and behind Dampe’s hut. Plant beans at the laboratory, Graveyard, Dodongo entrance, Kokiri shop soil and both Lost Woods soils after flushing their tokens with bugs.
 
-4. From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.
+4. The Skull and Spooky Mask sales and Forest Stage stick reward were completed before Jabu-Jabu. Carry the borrowed Bunny Hood into the final child mask circuit.
 
 5. After all three Stones the Running Man is in Hyrule Field. Meet him when he stops to rest and sell Bunny Hood for the remake’s 200-rupee reward. Repay the mask shop to unlock Mask of Truth and the three cosmetic race masks. Borrow Mask of Truth, show it at the Forest Stage and speak to the leader for the nut-capacity reward.
 
-6. Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible.
-
-- [ ] **farore-wind — Farore’s Wind** (Hyrule; Child; Day and night as specified per collectible)
-  - Where: Hyrule - Farore’s Wind.
-  - Requires: No additional item. At Zora Fountain bomb the rear rock wall; play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind. Collect the high night token with the Boomerang before leaving.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **stick-bag-2 — Forest Stage stick capacity upgrade: 30** (Hyrule; Child; Day and night as specified per collectible)
-  - Where: Hyrule - Lost Woods: Forest Stage.
-  - Requires: No additional item. As a child, enter Lost Woods from Kokiri Forest and take right, left, right, left, left. Drop into the butterfly-marked Forest Stage hole. Wear the Skull Mask before selling it to Skull Kid; approach the leader to claim the stick upgrade to 30. If already sold, borrow the mask again.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **nut-bag-1 — Business Scrub nut capacity upgrade** (Hyrule; Child; Day and night as specified per collectible)
-  - Where: Hyrule - Lost Woods: grotto outside Sacred Grove.
-  - Requires: No additional item. Bring bombs as a child. Bomb the boulder just outside the Sacred Grove entrance and enter the revealed grotto. Deflect the upgrade-selling Business Scrub's shot and buy its nut-capacity upgrade. Claim this before the Mask of Truth reward in this route.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+6. Confirm the early bomb upgrades, spin magic, child fishing and valley hearts are checked. Claim every earned House of Skulltula reward on this child circuit: 20-token Echo Gem, 30-token Giant’s Wallet and 40-token Bombchus. Finish all eight mainland bean plots now, including Zora River and Gerudo Valley; keep two beans for the later crater and Colossus planting.
 
 - [ ] **nut-bag-2 — Forest Stage nut capacity upgrade: 40** (Hyrule; Child; Day and night as specified per collectible)
   - Where: Hyrule - Lost Woods: Forest Stage.
   - Requires: No additional item. Finish the Happy Mask sales and repay the shop to borrow Mask of Truth. From the Lost Woods entrance take right, left, right, left, left and enter the butterfly-marked hole. Wear Mask of Truth for the audience, then speak to the leader for the nut upgrade to 40. Complete this before the adult trading sequence.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **bomb-bag-goron — Rolling Goron Bomb Bag upgrade: 40 final** (Hyrule; Child; Day and night as specified per collectible)
-  - Where: Hyrule - Goron City: rolling Goron tunnel.
-  - Requires: No additional item. Return as a child with bombs. Find the large rolling Goron and time a bomb to stop him inside his tunnel; speak to him for the Bomb Bag upgrade. After the Bowling upgrade, this finishes the route's 40-bomb capacity.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **mask-skull — Skull Mask traded** (Hyrule; Child; Day and night as specified per collectible)
-  - Where: Hyrule - Skull Mask traded.
-  - Requires: No additional item. From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **mask-spooky — Spooky Mask traded** (Hyrule; Child; Day and night as specified per collectible)
-  - Where: Hyrule - Spooky Mask traded.
-  - Requires: No additional item. From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.
   - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
 - [ ] **mask-bunny — Bunny Hood traded** (Hyrule; Child; Day and night as specified per collectible)
@@ -827,10 +861,20 @@ Estimated playtime: 35-55 minutes. Long child cleanup circuit, mask trades, upgr
   - Requires: No additional item. From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood. After all three Stones the Running Man is in Hyrule Field. Meet him when he stops to rest and sell Bunny Hood for the remake’s 200-rupee reward. Repay the mask shop to unlock Mask of Truth and the three cosmetic race masks. Borrow Mask of Truth, show it at the Forest Stage and speak to the leader for the nut-capacity reward.
   - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
-- [ ] **magic-spin — Enhanced magical spin attack** (Hyrule; Child; Day and night as specified per collectible)
-  - Where: Hyrule - Enhanced magical spin attack.
-  - Requires: No additional item. Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life — Masks](https://www.nintendolife.com/guides/zelda-ocarina-of-time-happy-mask-shop-quest-mask-of-truth-switch-2) · [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+- [ ] **echo-gem — Echo Gem** (Hyrule; Child; Day and night as specified per collectible)
+  - Where: Hyrule - Echo Gem.
+  - Requires: No additional item. Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.
+  - [Route r12](walkthrough.md#r12). [Nintendo Life — Skull Rewards](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2) · [ZeldaCentral remake — Checklist](https://zeldacentral.com/games/ocarina-of-time-remake/100-completion-checklist/)
+
+- [ ] **giant-wallet — Giant’s Wallet: 1,000 rupees** (Hyrule; Child; Day and night as specified per collectible)
+  - Where: Hyrule - Kakariko Village: House of Skulltula.
+  - Requires: No additional item. Enter the House of Skulltula after collecting 30 different Gold Skulltula tokens. Speak to the restored family member for the Giant's Wallet, raising this remake route's capacity to 1,000 rupees. Claim immediately on any visit after reaching 30; do not wait for the final audit if needed sooner.
+  - [Route r12](walkthrough.md#r12). [Nintendo Life — Skull Rewards](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2) · [ZeldaCentral remake — Checklist](https://zeldacentral.com/games/ocarina-of-time-remake/100-completion-checklist/)
+
+- [ ] **skulltula-bombchus — 40-token Bombchu reward** (Hyrule; Child; Day and night as specified per collectible)
+  - Where: Hyrule - 40-token Bombchu reward.
+  - Requires: No additional item. Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. After all 100 distinct tokens are collected, speak to the restored father for the final rupee reward. Leave 200 rupees of wallet space before taking a Gold Rupee; spending excess money before the reward avoids wasting it. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.
+  - [Route r12](walkthrough.md#r12). [Nintendo Life — Skull Rewards](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2) · [ZeldaCentral remake — Checklist](https://zeldacentral.com/games/ocarina-of-time-remake/100-completion-checklist/)
 
 - [ ] **thought-04 — Field: river grotto** (Hyrule Field; Child; Any)
   - Where: Hyrule Field - Field: river grotto.
@@ -910,67 +954,46 @@ Estimated playtime: 35-55 minutes. Long child cleanup circuit, mask trades, upgr
   - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
   - [Route r12](walkthrough.md#r12). [Nexzy: Between-bridges torch grave](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-lh-torches)
 
-- [ ] **Gold Skulltula #35 of 100 - gs-055 — Jabu-side cliff** (Zora's Fountain; Child; Night)
+- [ ] **Gold Skulltula #36 of 100 - gs-055 — Jabu-side cliff** (Zora's Fountain; Child; Night)
   - Where: Zora's Fountain - Jabu-side cliff.
   - Requires: Boomerang. At night climb the ruins south of Jabu-Jabu. Face the adjoining cliff and Boomerang its gold spider and token.
   - [Route r12](walkthrough.md#r12). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #36 of 100 - gs-050 — Waterfall lower platform** (Zora River; Child; Night)
+- [ ] **Gold Skulltula #37 of 100 - gs-050 — Waterfall lower platform** (Zora River; Child; Night)
   - Where: Zora River - Waterfall lower platform.
   - Requires: Boomerang. At night descend below the waterfall approach to Domain. Boomerang the spider on the side of the lower rock platform.
   - [Route r12](walkthrough.md#r12). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #37 of 100 - gs-031 — Laboratory exterior** (Lake Hylia; Child; Night)
+- [ ] **Gold Skulltula #38 of 100 - gs-031 — Laboratory exterior** (Lake Hylia; Child; Night)
   - Where: Lake Hylia - Laboratory exterior.
   - Requires: Boomerang. At night stand on the bridge beside the laboratory. Boomerang the spider on the building's side and retrieve its token.
   - [Route r12](walkthrough.md#r12). [VGC: Lake Hylia Skulltulas](https://www.videogameschronicle.com/guide/all-lake-hylia-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #38 of 100 - gs-022 — Entrance building window** (Lon Lon Ranch; Child; Night)
+- [ ] **Gold Skulltula #39 of 100 - gs-022 — Entrance building window** (Lon Lon Ranch; Child; Night)
   - Where: Lon Lon Ranch - Entrance building window.
   - Requires: Boomerang. At night face the left entrance building's high window; use the Boomerang on the spider and token.
   - [Route r12](walkthrough.md#r12). [VGC: Lon Lon Ranch Skulltulas](https://www.videogameschronicle.com/guide/lon-lon-ranch-gold-skulltulas/)
 
-- [ ] **Gold Skulltula #39 of 100 - gs-023 — Ruined storage building vines** (Lon Lon Ranch; Child; Night)
+- [ ] **Gold Skulltula #40 of 100 - gs-023 — Ruined storage building vines** (Lon Lon Ranch; Child; Night)
   - Where: Lon Lon Ranch - Ruined storage building vines.
   - Requires: Boomerang. Enter the ruined storage building at night, where the heart-piece crawlspace lies. Boomerang the spider high on the interior vines.
   - Verification note: Sources disagree about the ruined building compass direction; use the heart-piece storage building landmark.
   - [Route r12](walkthrough.md#r12). [VGC: Lon Lon Ranch Skulltulas](https://www.videogameschronicle.com/guide/lon-lon-ranch-gold-skulltulas/)
 
-- [ ] **Gold Skulltula #40 of 100 - gs-021 — Behind Dampé's hut** (Graveyard; Child; Night)
+- [ ] **Gold Skulltula #41 of 100 - gs-021 — Behind Dampé's hut** (Graveyard; Child; Night)
   - Where: Graveyard - Behind Dampé's hut.
   - Requires: Boomerang. At night walk behind Dampé's home. Boomerang the spider on the wall and retrieve its token.
   - [Route r12](walkthrough.md#r12). [VGC: Kakariko and Graveyard Skulltulas](https://www.videogameschronicle.com/guide/all-kakariko-village-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #41 of 100 - gs-010 — Southern woodland grotto** (Hyrule Field; Either; Any)
+- [ ] **Gold Skulltula #42 of 100 - gs-010 — Southern woodland grotto** (Hyrule Field; Either; Any)
   - Where: Hyrule Field - Southern woodland grotto.
   - Requires: Bombs, Boomerang or Hookshot. Bomb the cracked ground among trees near Lake Hylia's entrance. Defeat the large spider inside; retrieve the high gold token.
   - [Route r12](walkthrough.md#r12). [VGC: Hyrule Field Skulltulas](https://www.videogameschronicle.com/guide/all-hyrule-field-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #42 of 100 - gs-026 — First wooden bridge underside** (Gerudo Valley; Child; Night)
+- [ ] **Gold Skulltula #43 of 100 - gs-026 — First wooden bridge underside** (Gerudo Valley; Child; Night)
   - Where: Gerudo Valley - First wooden bridge underside.
   - Requires: Boomerang. At night look underneath the first small wooden bridge after entering the valley. Boomerang the wall spider and token.
   - [Route r12](walkthrough.md#r12). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Piece of Heart #15 of 36 - hp-019 — Waterfall chamber** (Gerudo Valley; Child; Any)
-  - Where: Gerudo Valley - Waterfall chamber.
-  - Requires: Cucco. Glide to the lower cow-side riverbank with the Cucco. Walk behind the large waterfall and climb the newly added stone steps to the piece.
-  - [Route r12](walkthrough.md#r12). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
-
-- [ ] **Piece of Heart #16 of 36 - hp-020 — Canyon ledge chest** (Gerudo Valley; Child; Any)
-  - Where: Gerudo Valley - Canyon ledge chest.
-  - Requires: Cucco. At the entrance bridge, locate the narrow opposite ledge with a chest. Carry the Cucco across the gap and open the chest.
-  - [Route r12](walkthrough.md#r12). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
-
-- [ ] **Gold Skulltula #43 of 100 - gs-025 — Cow-bank soil** (Gerudo Valley; Child; Any)
-  - Where: Gerudo Valley - Cow-bank soil.
-  - Requires: Bottled Bug, Cucco. Glide down with the entrance Cucco to the riverbank beside the Gerudo and cow. Release a bug into its soil.
-  - [Route r12](walkthrough.md#r12). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Piece of Heart #17 of 36 - hp-021 — Child fishing prize** (Lake Hylia; Child; Any)
-  - Where: Lake Hylia - Child fishing prize.
-  - Requires: Fishing fee. Rent a rod, catch a large fish with the normal lure, keep it, and ask the owner to measure it. Target at least 60 cm.
-  - Verification note: Published thresholds conflict: VGC says over 50 cm; RPG Site says at least 55 cm; Nintendo Life obtained its prize with 59 cm. A 60 cm target clears all reported figures.
-  - [Route r12](walkthrough.md#r12). [Nintendo Life: remake fishing guide](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fishing-guide-rewards-secrets-switch-2)
 
 ### [Temple of Time: enter the adult era](walkthrough.md#r13)
 
@@ -978,7 +1001,7 @@ Estimated playtime: 35-55 minutes. Long child cleanup circuit, mask trades, upgr
 
 2. Finish any pending child purchases before the pedestal; this is a convenience checkpoint, not a claim those rewards become permanently unavailable. Enter the Temple of Time north of the market, play Song of Time before the altar, then pull the Master Sword.
 
-3. Watch Rauru’s explanation and obtain the Light Medallion. Leave for the ranch and Kakariko. You cannot freely return to childhood until Forest Temple is complete, so that temple takes priority over broad adult cleanup.
+3. Watch Rauru’s explanation and obtain the Light Medallion. Before Forest Temple, complete the adult equipment circuit: Epona and Hookshot, mountain tunic and hearts, Ice Cavern, Biggoron Sword, fishing and available overworld rewards. Returning to childhood unlocks after Forest Temple, so finish the planned child planting before drawing the sword.
 
 - [ ] **ocarina-time — Ocarina of Time** (Temple of Time; Child → Adult; Any)
   - Where: Temple of Time - Ocarina of Time.
@@ -1002,9 +1025,9 @@ Estimated playtime: 35-55 minutes. Long child cleanup circuit, mask trades, upgr
 
 Expected finish: 43/100 tokens, 17/36 heart pieces, 3/8 boss containers, 10 hearts.
 
-## Episode 08: Seven Years Later... What Happened to Hyrule?
+## Episode 08: Epona, Hookshot and the Goron Tunic
 
-Estimated playtime: 20-30 minutes. Epona races, adult readings, Hookshot race, windmill and Scarecrow Song setup. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 45-70 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Adult essentials: Epona, Hookshot and Storms](walkthrough.md#r14)
 
@@ -1012,13 +1035,13 @@ Estimated playtime: 20-30 minutes. Epona races, adult readings, Hookshot race, w
 
 2. At Lon Lon Ranch pay Ingo’s riding fee, play Epona’s Song and mount Epona. Speak to Ingo while riding to start his wager. Win twice by taking the inside line and using carrots one at a time, keeping one available for overtaking; when locked in, jump the fence with a straight run-up. Epona is now yours.
 
-3. In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.
+3. In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.
 
 4. In the Graveyard pull the tomb marked with a shovel/flowers and follow Dampe’s ghost through his race. Avoid his flames, cut tight corners and open the Hookshot chest. Play Song of Time at the blue blocks on the way out to emerge in the Windmill.
 
 5. Take the Windmill Heart Piece from the rotating platform and show Guru-Guru the ocarina to learn Song of Storms. Re-enter Dampe’s race for the timed Heart Piece attempt while the layout is fresh; the final straight can be shortened with the Hookshot target.
 
-6. Visit Lake Hylia to replay your exact child composition to Bonooru: Scarecrow Song becomes usable for adult Hookshot points. Return to the woods for Forest Temple.
+6. Visit Lake Hylia and replay your exact child composition to Bonooru to activate adult Scarecrow Song. Continue to the pre-Forest mountain circuit, not directly into the temple.
 
 - [ ] **epona — Epona obtained** (Kakariko Village; Adult; Day for ranch; any for graves)
   - Where: Kakariko Village - Epona obtained.
@@ -1027,12 +1050,12 @@ Estimated playtime: 20-30 minutes. Epona races, adult readings, Hookshot race, w
 
 - [ ] **pocket-cucco — Pocket Egg and Pocket Cucco** (Kakariko Village; Adult; Day for ranch; any for graves)
   - Where: Kakariko Village - Pocket Egg and Pocket Cucco.
-  - Requires: No additional item. In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.
+  - Requires: No additional item. In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.
   - [Route r14](walkthrough.md#r14). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Nintendo Life — Storms](https://www.nintendolife.com/guides/zelda-ocarina-of-time-song-of-storms-change-weather-music-man-switch-2) · [Nintendo Life — Scarecrow](https://www.nintendolife.com/guides/zelda-ocarina-of-time-scarecrows-song-switch-2)
 
 - [ ] **cojiro — Cojiro** (Kakariko Village; Adult; Day for ranch; any for graves)
   - Where: Kakariko Village - Cojiro.
-  - Requires: No additional item. In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.
+  - Requires: No additional item. In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.
   - [Route r14](walkthrough.md#r14). [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Nintendo Life — Storms](https://www.nintendolife.com/guides/zelda-ocarina-of-time-song-of-storms-change-weather-music-man-switch-2) · [Nintendo Life — Scarecrow](https://www.nintendolife.com/guides/zelda-ocarina-of-time-scarecrows-song-switch-2)
 
 - [ ] **hookshot — Hookshot** (Kakariko Village; Adult; Day for ranch; any for graves)
@@ -1084,11 +1107,320 @@ Estimated playtime: 20-30 minutes. Epona races, adult readings, Hookshot race, w
   - Requires: Hookshot, Dampé first race. Return to Dampé's grave after winning Hookshot. Race again, avoid flames, and reach the finish in under one minute.
   - [Route r14](walkthrough.md#r14). [QuestFern: all remake Heart Pieces](https://questfern.com/oot/guides/heart-pieces/)
 
-Expected finish: 43/100 tokens, 19/36 heart pieces, 3/8 boss containers, 10 hearts.
+### [Before Forest: Goron Tunic, Bolero and mountain hearts](walkthrough.md#r42)
 
-## Episode 09: The Forest Temple Is Haunted by More Than Ghosts
+1. In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.
 
-Estimated playtime: 30-45 minutes. Forest approach, all four Poes, dungeon collectibles and Phantom Ganon. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+2. Ride the bean planted outside Dodongo Cavern for its high Heart Piece. Collect the Goron City ceiling token with Hookshot, then the crater wall/net Heart Piece with the tunic and Hookshot. The Hammer-blocked fountain and red rocks must wait until Fire Temple.
+
+3. Revisit Dodongo Cavern for the Scarecrow ledge token, ride the Lost Woods bean for its high token and the Graveyard bean for its Heart Piece. Collect the high Kakariko roof token using the Hookshot access in its record.
+
+4. Planting before adulthood is essential: complete all eight mainland soils during the first child circuit so these flights are available before Forest Temple.
+
+- [ ] **goron-tunic — Goron Tunic** (Hyrule; Adult; Night for outdoor tokens; day for games)
+  - Where: Hyrule - Goron Tunic.
+  - Requires: No additional item. In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.
+  - [Route r42](walkthrough.md#r42). [Nintendo Life — Fire](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fire-temple-walkthrough-switch-2) · [ZeldaCentral remake — Fire](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/fire-temple/) · [Raider King — Fire](https://raiderking.com/ocarina-of-time-remake-fire-temple-walkthrough/) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/)
+
+- [ ] **bolero-fire — Bolero of Fire** (Hyrule; Adult; Night for outdoor tokens; day for games)
+  - Where: Hyrule - Bolero of Fire.
+  - Requires: No additional item. In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.
+  - [Route r42](walkthrough.md#r42). [Nintendo Life — Fire](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fire-temple-walkthrough-switch-2) · [ZeldaCentral remake — Fire](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/fire-temple/) · [Raider King — Fire](https://raiderking.com/ocarina-of-time-remake-fire-temple-walkthrough/) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/)
+
+- [ ] **grotto-24 — Goron-side Baby Dodongo hole** (Death Mountain Trail; Adult; Any)
+  - Where: Death Mountain Trail - Goron-side Baby Dodongo hole.
+  - Requires: Song of Storms. Exit Goron City onto the trail, move ahead-left toward the cliff edge and play Storms at the leafy plant. Below, avoid the dying Baby Dodongos' explosions while gathering rupees.
+  - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
+  - [Route r42](walkthrough.md#r42). [Nexzy: Goron-side Baby Dodongo hole](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-dmt-dodongos)
+
+- [ ] **grotto-25 — Reported lava-tunnel sign challenge** (Goron City; Adult; Any)
+  - Where: Goron City - Reported lava-tunnel sign challenge.
+  - Requires: Hookshot. Check the city's side tunnel toward a lava gap; the reported route crosses with Hookshot. Read every sign before cutting any. The reported reward is a purple-rupee chest; exact sign sequence is unverified.
+  - Verification note: QuestFern explicitly marks this location as not yet confirmed in its remake research; treat the directions and contents as provisional. Do not assume an older-game location proves it.
+  - [Route r42](walkthrough.md#r42). [QuestFern: 36 reported remake grottos](https://questfern.com/oot/guides/secret-grottos/)
+
+- [ ] **grotto-26 — Summit-side seed cave** (Death Mountain Crater; Adult; Any)
+  - Where: Death Mountain Crater - Summit-side seed cave.
+  - Requires: Bombs, Goron Tunic. From the summit entrance go straight, then left to the rock-covered hole. Break the cracked rock, descend, inspect the Gossip Stone and open the chest reported to contain a Business Scrub Seed.
+  - Verification note: Source does not identify the covering rock precisely. Use Bombs on a cracked rock; if it is a dark volcanic boulder, use the Hammer already carried on this adult visit.
+  - [Route r42](walkthrough.md#r42). [QuestFern: Goron City and Death Mountain](https://questfern.com/oot/guides/goron-city/)
+
+- [ ] **Piece of Heart #20 of 36 - hp-027 — Climbable-net alcove** (Death Mountain Crater; Adult; Any)
+  - Where: Death Mountain Crater - Climbable-net alcove.
+  - Requires: Goron Tunic, Hookshot. Near the summit-side crater entrance, face the central lava. Climb down the hanging grating to the lower alcove and collect the piece.
+  - [Route r42](walkthrough.md#r42). [Link Guide: all remake Heart Pieces](https://link-guide.app/en/ocarina-of-time/heart-pieces/)
+
+- [ ] **Piece of Heart #21 of 36 - hp-024 — Ledge above Dodongo** (Death Mountain Trail; Adult; Any)
+  - Where: Death Mountain Trail - Ledge above Dodongo.
+  - Requires: Planted Dodongo entrance bean. Ride the bean planted beside Dodongo's Cavern as a child. Jump from its platform to the ledge above the entrance.
+  - [Route r42](walkthrough.md#r42). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
+
+- [ ] **Gold Skulltula #44 of 100 - gs-046 — Ceiling by entrance** (Goron City; Adult; Any)
+  - Where: Goron City - Ceiling by entrance.
+  - Requires: Hookshot. From the city entrance move north, turn around, and aim up. Hookshot the gold spider on the ceiling.
+  - [Route r42](walkthrough.md#r42). [VGC: Goron City and trail Skulltulas](https://www.videogameschronicle.com/guide/all-goron-city-and-death-mountain-trail-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Gold Skulltula #45 of 100 - gs-044 — Scarecrow corridor ledge** (Dodongo's Cavern; Adult; Any)
+  - Where: Dodongo's Cavern - Scarecrow corridor ledge.
+  - Requires: Scarecrow's Song, Hookshot. Return to the southeast Baby Dodongo corridor. At the high balcony's summon swirl, play Scarecrow's Song and Hookshot up.
+  - [Route r42](walkthrough.md#r42). [VGC: Dodongo Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-dodongos-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Gold Skulltula #46 of 100 - gs-035 — Bean clearing ledge** (Lost Woods; Adult; Night)
+  - Where: Lost Woods - Bean clearing ledge.
+  - Requires: Planted Lost Woods bean. Return to the right-left-right-left-left clearing at night. Ride its previously planted bean to the high ledge spider.
+  - [Route r42](walkthrough.md#r42). [VGC: Kokiri Forest, Lost Woods and Sacred Grove Skulltulas](https://www.videogameschronicle.com/guide/all-kokiri-forest-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Piece of Heart #22 of 36 - hp-010 — Bean-raised platform** (Graveyard; Adult; Any)
+  - Where: Graveyard - Bean-raised platform.
+  - Requires: Planted Graveyard bean. Ride the bean planted on the graveyard's west side in childhood. Step onto the raised stone platform and collect the piece.
+  - [Route r42](walkthrough.md#r42). [QuestFern: all remake Heart Pieces](https://questfern.com/oot/guides/heart-pieces/)
+
+- [ ] **Gold Skulltula #47 of 100 - gs-019 — Cliff beside Impa's roof** (Kakariko Village; Adult; Night)
+  - Where: Kakariko Village - Cliff beside Impa's roof.
+  - Requires: Hookshot. Hookshot the vines left of Impa's house, jump onto its roof, then Hookshot the spider on the adjoining cliff.
+  - [Route r42](walkthrough.md#r42). [Nintendo Life: all remake Gold Skulltulas](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2)
+
+Expected finish: 47/100 tokens, 22/36 heart pieces, 3/8 boss containers, 11 hearts.
+
+## Episode 09: Before Forest: Ice Cavern and the Zora Tunic
+
+Estimated playtime: 25-40 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+
+### [Ice Cavern: Blue Fire and Iron Boots](walkthrough.md#r20)
+
+1. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.
+
+2. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice.
+
+3. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.
+
+4. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.
+
+5. To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.
+
+6. Use the boots’ submerged exit to Zora Fountain and collect its bottom Heart Piece. Thaw King Zora with Blue Fire for the free Zora Tunic. Keep extra Blue Fire for the shop. The Domain remains frozen until Water Temple, so the lake shortcut is unavailable during the early Biggoron delivery.
+
+- [ ] **map-ice — Ice Cavern Map** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Ice Cavern Map.
+  - Requires: No additional item. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.
+  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **compass-ice — Ice Cavern Compass** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Ice Cavern Compass.
+  - Requires: No additional item. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.
+  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **iron-boots — Iron Boots** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Iron Boots.
+  - Requires: No additional item. To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.
+  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **serenade-water — Serenade of Water** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Serenade of Water.
+  - Requires: No additional item. To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.
+  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **zora-tunic — Zora Tunic** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Zora Tunic.
+  - Requires: No additional item. Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia.
+  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **chests-ice — Ice Cavern chest sweep** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Ice Cavern chest sweep.
+  - Requires: No additional item. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.
+  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+- [ ] **thought-11 — Ice: thawed passage** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Ice: thawed passage.
+  - Requires: No additional item. Melt red ice; inspect wall ahead.
+  - Verification note: Source-listed location; exhaustive Thought total remains disputed.
+  - [Route r20](walkthrough.md#r20). [GameClubz: 15 source-listed Fairy Thoughts](https://www.gameclubz.com/zelda-ocarina-of-time-remake-fairy-thoughts/)
+
+- [ ] **Gold Skulltula #48 of 100 - gs-051 — Bean-route high cliff** (Zora River; Adult; Night)
+  - Where: Zora River - Bean-route high cliff.
+  - Requires: Planted River bean, Hookshot. At night ride the river-entrance bean to the high island by the grotto and Gossip Stone; Hookshot the nearby cliff spider.
+  - Verification note: VGC requires the planted bean; Nintendo Life only lists Hookshot. This route uses the confirmed bean approach.
+  - [Route r20](walkthrough.md#r20). [RPG Site: all remake Gold Skulltulas](https://www.rpgsite.net/guide/21634-the-legend-zelda-ocarina-time-remake-gold-skulltula-locations-guide-all-100-token-locations)
+
+- [ ] **Gold Skulltula #49 of 100 - gs-052 — Final bridge wall** (Zora River; Adult; Night)
+  - Where: Zora River - Final bridge wall.
+  - Requires: Hookshot. Cross the last bridge before Domain at night. Look high on the rock wall and Hookshot the spider.
+  - [Route r20](walkthrough.md#r20). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Piece of Heart #23 of 36 - hp-017 — Ice-floe piece** (Zora's Fountain; Adult; Any)
+  - Where: Zora's Fountain - Ice-floe piece.
+  - Requires: No additional item. On the way to Ice Cavern, jump across the floating ice, branching onto the floe holding the heart piece.
+  - [Route r20](walkthrough.md#r20). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
+
+- [ ] **Gold Skulltula #50 of 100 - gs-073 — Spinning blade wall** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Spinning blade wall.
+  - Requires: Hookshot. In the spinning-blade silver-rupee room, look high on the southwest wall; Hookshot the spider and token.
+  - [Route r20](walkthrough.md#r20). [VGC: Ice Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-ice-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Gold Skulltula #51 of 100 - gs-074 — Compass chamber wall** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Compass chamber wall.
+  - Requires: Blue Fire, Hookshot. Melt the eastern red-ice passage. In the compass chamber, aim northwest above the chest for the wall spider.
+  - [Route r20](walkthrough.md#r20). [VGC: Ice Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-ice-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Gold Skulltula #52 of 100 - gs-075 — Sliding block ceiling** (Ice Cavern; Adult; Any)
+  - Where: Ice Cavern - Sliding block ceiling.
+  - Requires: Blue Fire, Hookshot. In the large sliding-ice-block puzzle room, look at the ceiling near the entrance; Hookshot the gold spider.
+  - [Route r20](walkthrough.md#r20). [VGC: Ice Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-ice-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Piece of Heart #24 of 36 - hp-018 — Pool bottom** (Zora's Fountain; Adult; Any)
+  - Where: Zora's Fountain - Pool bottom.
+  - Requires: Iron Boots. After Ice Cavern, equip Iron Boots in the fountain pool. Sink to the piece surrounded by green rupees; remove boots to surface.
+  - [Route r20](walkthrough.md#r20). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
+
+Expected finish: 52/100 tokens, 24/36 heart pieces, 3/8 boss containers, 12 hearts.
+
+## Episode 10: Biggoron Sword Before Forest Temple
+
+Estimated playtime: 30-50 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+
+### [Before Forest: complete the Biggoron Sword trade](walkthrough.md#r23)
+
+1. Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.
+
+2. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.
+
+3. Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora.
+
+4. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups.
+
+5. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt.
+
+6. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
+
+- [ ] **odd-mushroom — Odd Mushroom** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Odd Mushroom.
+  - Requires: No additional item. Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **odd-poultice — Odd Poultice** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Odd Poultice.
+  - Requires: No additional item. Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **poacher-saw — Poacher’s Saw** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Poacher’s Saw.
+  - Requires: No additional item. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **broken-goron-sword — Broken Goron Sword** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Broken Goron Sword.
+  - Requires: No additional item. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **prescription — Prescription** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Prescription.
+  - Requires: No additional item. Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **eyeball-frog — Eyeball Frog** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Eyeball Frog.
+  - Requires: No additional item. Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **eye-drops — Speciality Eye Drops** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Speciality Eye Drops.
+  - Requires: No additional item. Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **biggoron-receipt — Biggoron Sword Receipt** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Biggoron Sword Receipt.
+  - Requires: No additional item. Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+- [ ] **biggoron-sword — Biggoron Sword** (Hyrule; Adult; Day for Kakariko shops)
+  - Where: Hyrule - Biggoron Sword.
+  - Requires: No additional item. Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
+  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/) · [Raider King: Biggoron trading sequence and early adult access](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+
+Expected finish: 52/100 tokens, 24/36 heart pieces, 3/8 boss containers, 12 hearts.
+
+## Episode 11: Before Forest: Fishing, Hearts and Every Open Reward
+
+Estimated playtime: 35-60 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+
+### [Before Forest: fishing, diving and Hookshot rewards](walkthrough.md#r43)
+
+1. At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.
+
+2. Dive unaided in the laboratory using Golden Scale and speak to the scientist for the diving Heart Piece. Separately equip Iron Boots to roll into its submerged crate for the token; using boots does not satisfy the diving test.
+
+3. Sweep the Hookshot-accessible forest, Sacred Grove, river and ruined-castle exterior tokens listed here. Use Song of Storms at accessible adult field grottos. Keep the lake treetop, desert and other Longshot entries for the next equipment sweep.
+
+4. Complete Malon’s obstacle course on Epona after waking Talon in r14; verify the cow at Link’s house. Return to Kakariko for every currently earned Skulltula milestone, including the 50-token Heart Piece once your actual token count reaches 50.
+
+5. Before entering Forest Temple, confirm all three tunics (the starting Kokiri Tunic plus Goron and Zora), Biggoron Sword, Iron Boots, Golden Scale and every Heart Piece listed through this section. Ice Cavern is deliberately completed early as the side dungeon supplying Blue Fire and boots.
+
+- [ ] **golden-scale — Golden Scale** (Hyrule; Adult; Night for outdoor tokens; day for games)
+  - Where: Hyrule - Golden Scale.
+  - Requires: No additional item. At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.
+  - [Route r43](walkthrough.md#r43). [Nintendo Life — Fishing](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fishing-guide-rewards-secrets-switch-2) · [Nintendo Life — Scale](https://www.nintendolife.com/guides/zelda-ocarina-of-time-golden-scale-switch-2) · [Nintendo Life — Arrows](https://www.nintendolife.com/guides/zelda-ocarina-of-time-bow-arrow-fire-ice-light-arrows-switch-2) · [Nintendo Life — Loach](https://www.nintendolife.com/guides/zelda-ocarina-of-time-hylian-loach-switch-2)
+
+- [ ] **fishing-adult — Adult fishing record rewarded** (Hyrule; Adult; Night for outdoor tokens; day for games)
+  - Where: Hyrule - Adult fishing record rewarded.
+  - Requires: No additional item. At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.
+  - [Route r43](walkthrough.md#r43). [Nintendo Life — Fishing](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fishing-guide-rewards-secrets-switch-2) · [Nintendo Life — Scale](https://www.nintendolife.com/guides/zelda-ocarina-of-time-golden-scale-switch-2) · [Nintendo Life — Arrows](https://www.nintendolife.com/guides/zelda-ocarina-of-time-bow-arrow-fire-ice-light-arrows-switch-2) · [Nintendo Life — Loach](https://www.nintendolife.com/guides/zelda-ocarina-of-time-hylian-loach-switch-2)
+
+- [ ] **cow-link-house — Lon Lon cow in Link’s house** (Hyrule; Adult; Night for outdoor tokens; day for games)
+  - Where: Hyrule - Lon Lon cow in Link’s house.
+  - Requires: No additional item. Complete Malon’s obstacle course on Epona after waking Talon in r14; verify the cow at Link’s house. Return to Kakariko for every currently earned Skulltula milestone, including the 50-token Heart Piece once your actual token count reaches 50.
+  - [Route r43](walkthrough.md#r43). [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Minigames](https://questfern.com/oot/guides/side-quests/) · [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces)
+
+- [ ] **grotto-07 — West moat Tektite pool** (Hyrule Field; Adult; Any)
+  - Where: Hyrule Field - West moat Tektite pool.
+  - Requires: Song of Storms, Iron Boots. West of Castle Town, cross the little river to the grass along the north moat bank. Play Storms at its leafy marker. Defeat the Blue Tektite; sink with Iron Boots to break the rupee crates.
+  - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
+  - [Route r43](walkthrough.md#r43). [Nexzy: West moat Tektite pool](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-hf-tektite)
+
+- [ ] **Gold Skulltula #53 of 100 - gs-002 — Twins' House branch** (Kokiri Forest; Adult; Night)
+  - Where: Kokiri Forest - Twins' House branch.
+  - Requires: Hookshot. Aim above the southeast Twins' House at its rear branch; Hookshot the spider and token.
+  - [Route r43](walkthrough.md#r43). [VGC: Kokiri Forest, Lost Woods and Sacred Grove Skulltulas](https://www.videogameschronicle.com/guide/all-kokiri-forest-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Gold Skulltula #54 of 100 - gs-062 — East maze wall** (Sacred Forest Grove; Adult; Night)
+  - Where: Sacred Forest Grove - East maze wall.
+  - Requires: Hookshot. Climb the ladder from the Moblin maze to its upper walkway at night; Hookshot the spider on the east wall.
+  - [Route r43](walkthrough.md#r43). [VGC: Kokiri Forest, Lost Woods and Sacred Grove Skulltulas](https://www.videogameschronicle.com/guide/all-kokiri-forest-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Piece of Heart #25 of 36 - hp-022 — Laboratory tower roof** (Lake Hylia; Adult; Any)
+  - Where: Lake Hylia - Laboratory tower roof.
+  - Requires: Planted Lake Hylia bean. Ride the bean planted beside the laboratory as a child. Jump onto the tower balcony and climb to the rooftop heart piece.
+  - [Route r43](walkthrough.md#r43). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
+
+- [ ] **Piece of Heart #26 of 36 - hp-023 — Laboratory diving test** (Lake Hylia; Adult; Any)
+  - Where: Lake Hylia - Laboratory diving test.
+  - Requires: Golden Scale. With Golden Scale, dive to the bottom of the laboratory tank without Iron Boots. Surface and speak to the scientist for the piece.
+  - [Route r43](walkthrough.md#r43). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
+
+- [ ] **Gold Skulltula #55 of 100 - gs-076 — Laboratory submerged crate** (Lake Hylia; Adult; Any)
+  - Where: Lake Hylia - Laboratory submerged crate.
+  - Requires: Iron Boots, Hookshot. Sink in the laboratory tank with Iron Boots. Roll through the bottom crate; Hookshot the released spider and token, then surface.
+  - [Route r43](walkthrough.md#r43). [VGC: Lake Hylia Skulltulas](https://www.videogameschronicle.com/guide/all-lake-hylia-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Gold Skulltula #56 of 100 - gs-009 — Southeast marsh grotto crate** (Hyrule Field; Adult; Any)
+  - Where: Hyrule Field - Southeast marsh grotto crate.
+  - Requires: Bombs, Child grotto cleared. First bomb this marsh grotto and kill its ordinary spider as a child. Return as an adult; break the crate for the gold spider.
+  - [Route r43](walkthrough.md#r43). [VGC: Hyrule Field Skulltulas](https://www.videogameschronicle.com/guide/all-hyrule-field-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Gold Skulltula #57 of 100 - gs-061 — Ruined building wall** (Ganon's Castle Exterior; Adult; Night)
+  - Where: Ganon's Castle Exterior - Ruined building wall.
+  - Requires: Hookshot. At night enter the former castle grounds. Take the right-hand path; face back toward the ruined building and Hookshot its spider.
+  - [Route r43](walkthrough.md#r43). [VGC: Castle Skulltulas](https://www.videogameschronicle.com/guide/all-hyrule-castle-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
+
+- [ ] **Piece of Heart #27 of 36 - hp-007 — 50-token reward** (Kakariko Village; Either; Any)
+  - Where: Kakariko Village - 50-token reward.
+  - Requires: 50 Gold Skulltula Tokens. At 50 collected tokens, enter the House of Skulltula and speak to the last freed son for the heart piece.
+  - [Route r43](walkthrough.md#r43). [QuestFern: all remake Heart Pieces](https://questfern.com/oot/guides/heart-pieces/)
+
+Expected finish: 57/100 tokens, 27/36 heart pieces, 3/8 boss containers, 12 hearts.
+
+## Episode 12: Fully Equipped for the Forest Temple
+
+Estimated playtime: 35-50 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Forest Temple: four Poes and Phantom Ganon](walkthrough.md#r15)
 
@@ -1172,46 +1504,77 @@ Estimated playtime: 30-45 minutes. Forest approach, all four Poes, dungeon colle
   - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
   - [Route r15](walkthrough.md#r15). [Nexzy: Saria clearing Time Block cave](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-sfm-song-of-time)
 
-- [ ] **Gold Skulltula #44 of 100 - gs-002 — Twins' House branch** (Kokiri Forest; Adult; Night)
-  - Where: Kokiri Forest - Twins' House branch.
-  - Requires: Hookshot. Aim above the southeast Twins' House at its rear branch; Hookshot the spider and token.
-  - [Route r15](walkthrough.md#r15). [VGC: Kokiri Forest, Lost Woods and Sacred Grove Skulltulas](https://www.videogameschronicle.com/guide/all-kokiri-forest-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Gold Skulltula #45 of 100 - gs-062 — East maze wall** (Sacred Forest Grove; Adult; Night)
-  - Where: Sacred Forest Grove - East maze wall.
-  - Requires: Hookshot. Climb the ladder from the Moblin maze to its upper walkway at night; Hookshot the spider on the east wall.
-  - [Route r15](walkthrough.md#r15). [VGC: Kokiri Forest, Lost Woods and Sacred Grove Skulltulas](https://www.videogameschronicle.com/guide/all-kokiri-forest-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Gold Skulltula #46 of 100 - gs-063 — Entrance courtyard vines** (Forest Temple; Adult; Any)
+- [ ] **Gold Skulltula #58 of 100 - gs-063 — Entrance courtyard vines** (Forest Temple; Adult; Any)
   - Where: Forest Temple - Entrance courtyard vines.
   - Requires: Hookshot. In the entrance Wolfos courtyard, climb the right-hand vines. Hookshot the gold spider high on the wall.
   - [Route r15](walkthrough.md#r15). [VGC: Forest Temple Skulltulas](https://www.videogameschronicle.com/guide/all-forest-temple-gold-skulltulas/)
 
-- [ ] **Gold Skulltula #47 of 100 - gs-064 — Main hall north wall** (Forest Temple; Adult; Any)
+- [ ] **Gold Skulltula #59 of 100 - gs-064 — Main hall north wall** (Forest Temple; Adult; Any)
   - Where: Forest Temple - Main hall north wall.
   - Requires: Hookshot. In the four-torch main hall, face the north wall beside the door; Hookshot its spider and token.
   - [Route r15](walkthrough.md#r15). [VGC: Forest Temple Skulltulas](https://www.videogameschronicle.com/guide/all-forest-temple-gold-skulltulas/)
 
-- [ ] **Gold Skulltula #48 of 100 - gs-065 — Northwest balcony wall** (Forest Temple; Adult; Any)
+- [ ] **Gold Skulltula #60 of 100 - gs-065 — Northwest balcony wall** (Forest Temple; Adult; Any)
   - Where: Forest Temple - Northwest balcony wall.
   - Requires: Hookshot. After the Boss Key route drops you onto the northwest courtyard balcony, inspect the wall beside its southern ledge; Hookshot the spider.
   - [Route r15](walkthrough.md#r15). [VGC: Forest Temple Skulltulas](https://www.videogameschronicle.com/guide/all-forest-temple-gold-skulltulas/)
 
-- [ ] **Gold Skulltula #49 of 100 - gs-066 — Northeast Scarecrow balcony** (Forest Temple; Adult; Any)
+- [ ] **Gold Skulltula #61 of 100 - gs-066 — Northeast Scarecrow balcony** (Forest Temple; Adult; Any)
   - Where: Forest Temple - Northeast Scarecrow balcony.
   - Requires: Scarecrow's Song, Hookshot. In the northeast stream courtyard, push down the shortcut block. Turn around, summon Pierre above, and Hookshot to the spider's ledge.
   - [Route r15](walkthrough.md#r15). [VGC: Forest Temple Skulltulas](https://www.videogameschronicle.com/guide/all-forest-temple-gold-skulltulas/)
 
-- [ ] **Gold Skulltula #50 of 100 - gs-067 — Rotating basement alcove** (Forest Temple; Adult; Any)
+- [ ] **Gold Skulltula #62 of 100 - gs-067 — Rotating basement alcove** (Forest Temple; Adult; Any)
   - Where: Forest Temple - Rotating basement alcove.
   - Requires: Hookshot. Rotate the pre-boss basement walls until the southern green-pot alcove opens; kill the gold spider there.
   - [Route r15](walkthrough.md#r15). [VGC: Forest Temple Skulltulas](https://www.videogameschronicle.com/guide/all-forest-temple-gold-skulltulas/)
 
-Expected finish: 50/100 tokens, 19/36 heart pieces, 4/8 boss containers, 11 hearts.
+Expected finish: 62/100 tokens, 27/36 heart pieces, 4/8 boss containers, 13 hearts.
 
-## Episode 10: Back to Childhood, Straight Into the Well of Nightmares
+## Episode 13: The Bow Opens Hyrule: Quivers and Ten Big Poes
 
-Estimated playtime: 30-45 minutes. Bottom of the Well plus child field rewards, frogs, chest game and remaining bean planting. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 35-60 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+
+### [Before Fire: Bow games, Big Poes and quiver upgrades](walkthrough.md#r44)
+
+1. Immediately after Forest Temple, win Kakariko’s adult Shooting Gallery for the 40-arrow quiver. Complete the Big Poe hunt in the following route part before entering another main temple.
+
+2. After the Well and child Storms circuit, return as an adult and finish any unchecked Bow or Hookshot reward. The Fire Temple is the next main dungeon; reserve Hammer-blocked mountain rewards for immediately after it.
+
+- [ ] **quiver-gallery — Bigger Quiver: 40 arrows** (Hyrule; Adult; Night for outdoor tokens; day for games)
+  - Where: Hyrule - Kakariko Village: adult Shooting Gallery.
+  - Requires: No additional item. Before entering Fire Temple, visit Kakariko's Shooting Gallery as an adult with the Fairy Bow. Hit all ten targets using the fifteen provided arrows. Claim the Bigger Quiver and check that capacity is now 40 arrows.
+  - [Route r44](walkthrough.md#r44). [Nintendo Life — Fire](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fire-temple-walkthrough-switch-2) · [ZeldaCentral remake — Fire](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/fire-temple/) · [Raider King — Fire](https://raiderking.com/ocarina-of-time-remake-fire-temple-walkthrough/) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/)
+
+### [Big Poes: all ten haunted obstacles](walkthrough.md#r24)
+
+1. Start outside Castle Town. Each remake Big Poe is marked by a purple lantern and glowing obstacle. Jump it on Epona with a straight run-up, land two arrow hits, dismount and bottle the soul. If it escapes, repeat the jump.
+
+2. First loop: jump the large rock west of the drawbridge; the broken wall south of the bridge beside the ranch signpost; the fence on the road north of Lon Lon Ranch; then the lone branch northwest of the ranch hill. Sell these four at the Ghost Shop just inside Castle Town’s right-hand entrance door.
+
+3. Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.
+
+4. Final loop: jump the creek-end hillside branch southwest of Kokiri’s entrance, then the broken long wall east of the ranch. Sell both. At 1,000 points claim the 200-rupee Gold Rupee.
+
+5. Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.
+
+6. While crossing the southeast field, enter the marsh grotto prepared by the child ordinary-Skulltula kill in r12. Roll into the new crate, defeat the Gold Skulltula and take its token.
+
+- [ ] **Bottle #5 of 5 - bottle-poes — Big Poe bottle: fifth bottle** (Hyrule Field; Adult; Any)
+  - Where: Hyrule Field - Big Poe bottle: fifth bottle.
+  - Requires: No additional item. Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.
+  - [Route r24](walkthrough.md#r24). [QuestFern remake — Poes](https://questfern.com/oot/guides/big-poes/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/) · [Zelda Xtreme — remake bottles and Poe rewards](https://www.zeldaxtreme.com/ocarina-of-time-remake/bottles/)
+
+- [ ] **big-poes-ten — All ten Big Poes sold** (Hyrule Field; Adult; Any)
+  - Where: Hyrule Field - All ten Big Poes sold.
+  - Requires: No additional item. Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.
+  - [Route r24](walkthrough.md#r24). [QuestFern remake — Poes](https://questfern.com/oot/guides/big-poes/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/) · [Zelda Xtreme — remake bottles and Poe rewards](https://www.zeldaxtreme.com/ocarina-of-time-remake/bottles/)
+
+Expected finish: 62/100 tokens, 27/36 heart pieces, 4/8 boss containers, 13 hearts.
+
+## Episode 14: Back to Childhood: Well, Frogs and Storms
+
+Estimated playtime: 45-70 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Return to childhood: Well and Hall access](walkthrough.md#r16)
 
@@ -1267,18 +1630,18 @@ Estimated playtime: 30-45 minutes. Bottom of the Well plus child field rewards, 
   - Requires: No additional item. Open the small chest across the hidden pit before the Well’s Dead Hand room. Throw a seed on suitable ground when you need the summoned merchant; it is consumable.
   - [Route r16](walkthrough.md#r16). [Nintendo Life — Well](https://www.nintendolife.com/guides/zelda-ocarina-of-time-bottom-of-the-well-walkthrough-switch-2) · [ZeldaCentral remake — Well](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/bottom-of-the-well/) · [Nintendo Life — Hall](https://www.nintendolife.com/guides/zelda-ocarina-of-time-hall-of-fallen-foes-heroes-location-switch-2) · [Nintendo Everything — remake completion checklist](https://nintendoeverything.com/zelda-ocarina-of-time-100-percent-completion-guide)
 
-- [ ] **Gold Skulltula #51 of 100 - gs-083 — Central locked room west** (Bottom of the Well; Child; Any)
+- [ ] **Gold Skulltula #63 of 100 - gs-083 — Central locked room west** (Bottom of the Well; Child; Any)
   - Where: Bottom of the Well - Central locked room west.
   - Requires: Small Key, Lenses of Truth, Boomerang. Reveal an alcove key with the Lenses around the outer corridor; unlock the western central room and collect its spider.
   - [Route r16](walkthrough.md#r16). [VGC: Well Skulltulas](https://www.videogameschronicle.com/guide/all-bottom-of-the-well-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #52 of 100 - gs-084 — Second central room** (Bottom of the Well; Child; Any)
+- [ ] **Gold Skulltula #64 of 100 - gs-084 — Second central room** (Bottom of the Well; Child; Any)
   - Where: Bottom of the Well - Second central room.
   - Requires: Small Key, Deku Stick, Boomerang. In the western coffin chamber, light the coffin torch for a small key. Unlock the other central door and Boomerang its spider.
   - Verification note: Unresolved source conflict: Nintendo Life describes a coffin key opening a second central room; VGC calls the token itself hidden in a coffin. Check both while sweeping this chamber.
   - [Route r16](walkthrough.md#r16). [Nintendo Life: all remake Gold Skulltulas](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2)
 
-- [ ] **Gold Skulltula #53 of 100 - gs-082 — Eastern Like Like chamber** (Bottom of the Well; Child; Any)
+- [ ] **Gold Skulltula #65 of 100 - gs-082 — Eastern Like Like chamber** (Bottom of the Well; Child; Any)
   - Where: Bottom of the Well - Eastern Like Like chamber.
   - Requires: Lenses of Truth, Boomerang. Use the Lenses along the northeast passage to avoid invisible pits. Continue into the eastern Like Like chamber and Boomerang its spider.
   - [Route r16](walkthrough.md#r16). [VGC: Well Skulltulas](https://www.videogameschronicle.com/guide/all-bottom-of-the-well-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
@@ -1336,45 +1699,45 @@ Estimated playtime: 30-45 minutes. Bottom of the Well plus child field rewards, 
   - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
   - [Route r17](walkthrough.md#r17). [Nexzy: Gate-side Storms hole](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-zr-storms)
 
-- [ ] **Piece of Heart #20 of 36 - hp-036 — Moat Scrub password** (Hyrule Field; Child; Any)
+- [ ] **Piece of Heart #28 of 36 - hp-036 — Moat Scrub password** (Hyrule Field; Child; Any)
   - Where: Hyrule Field - Moat Scrub password.
   - Requires: Adult moat Fairy Thought read, Bombs, Shield, 100 rupees. As adult, read the Fairy Thought on the tree right of the castle drawbridge. As child, bomb the nearby crack, reflect the Scrub's shot, and give 'Sell something, will ya?' to buy the piece for 100 rupees.
   - [Route r17](walkthrough.md#r17). [Nintendo Life: remake Business Scrub password](https://www.nintendolife.com/guides/zelda-ocarina-of-time-business-scrub-password-switch-2)
 
-- [ ] **Piece of Heart #21 of 36 - hp-035 — Chest from the past** (Hyrule Field; Child; Any)
+- [ ] **Piece of Heart #29 of 36 - hp-035 — Chest from the past** (Hyrule Field; Child; Any)
   - Where: Hyrule Field - Chest from the past.
   - Requires: Adult canyon Fairy Thought read. First inspect the empty chest under the rock overhang near Gerudo Valley as an adult and read its Fairy Thought. Return as a child and open it.
   - [Route r17](walkthrough.md#r17). [QuestFern: all remake Heart Pieces](https://questfern.com/oot/guides/heart-pieces/)
 
-- [ ] **Piece of Heart #22 of 36 - hp-030 — Treasure Chest Shop** (Market; Child; Night)
+- [ ] **Piece of Heart #30 of 36 - hp-030 — Treasure Chest Shop** (Market; Child; Night)
   - Where: Market - Treasure Chest Shop.
   - Requires: Lenses of Truth, Rupees. Enter the back-alley Chest Shop at night. Use the Lenses to choose the key chest in all five rooms, then open the final prize chest.
   - [Route r17](walkthrough.md#r17). [Nintendo Life: all remake Heart Pieces](https://www.nintendolife.com/guides/zelda-ocarina-of-time-heart-piece-locations-switch-2)
 
-- [ ] **Gold Skulltula #54 of 100 - gs-013 — Storms grotto** (Hyrule Castle; Child; Any)
+- [ ] **Gold Skulltula #66 of 100 - gs-013 — Storms grotto** (Hyrule Castle; Child; Any)
   - Where: Hyrule Castle - Storms grotto.
   - Requires: Song of Storms, Boomerang. Return near Talon's former sleeping spot by the moat. Play Storms beside the corner tree's colored plant; descend and collect the spider.
   - [Route r17](walkthrough.md#r17). [VGC: Castle Skulltulas](https://www.videogameschronicle.com/guide/all-hyrule-castle-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Piece of Heart #23 of 36 - hp-014 — Storms for frogs** (Zora River; Child; Any)
+- [ ] **Piece of Heart #31 of 36 - hp-014 — Storms for frogs** (Zora River; Child; Any)
   - Where: Zora River - Storms for frogs.
   - Requires: Song of Storms. At the frog pond midway upriver, present the Ocarina and play Song of Storms; accept the heart piece.
   - [Route r17](walkthrough.md#r17). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
 
-- [ ] **Piece of Heart #24 of 36 - hp-015 — Frog concert** (Zora River; Child; Any)
+- [ ] **Piece of Heart #32 of 36 - hp-015 — Frog concert** (Zora River; Child; Any)
   - Where: Zora River - Frog concert.
   - Requires: Zelda's Lullaby, Saria's Song, Epona's Song, Sun's Song, Song of Time. Play the five listed songs to grow all frogs. Complete their butterfly-button concert, pressing the note for the highlighted frog promptly.
   - [Route r17](walkthrough.md#r17). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
 
-Expected finish: 54/100 tokens, 24/36 heart pieces, 4/8 boss containers, 13 hearts.
+Expected finish: 66/100 tokens, 32/36 heart pieces, 4/8 boss containers, 15 hearts.
 
-## Episode 11: The Fire Temple Has a Dragon Problem
+## Episode 15: Fire Temple, Then Every Hammer Reward
 
-Estimated playtime: 35-55 minutes. Adult shooting reward, full Fire Temple, Volvagia and mountain cleanup. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 45-65 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Fire Temple: Goron rescues and the Hammer](walkthrough.md#r18)
 
-1. In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.
+1. With the pre-Forest Goron Tunic and Bolero already collected, warp to the crater and descend to Fire Temple. The adult Shooting Gallery reward belongs to the post-Forest sidequest sweep.
 
 2. Take the western Darunia room’s platform switch and cell key. Back at entrance unlock east. In the rope-bridge hall free the northern cell for a key; take the raised platform and move the Time Block for the tile/Like Like token room. Bomb the south wall for another cell key.
 
@@ -1397,21 +1760,6 @@ Estimated playtime: 35-55 minutes. Adult shooting reward, full Fire Temple, Volv
 2. Hammer the exposed head, then immediately slash the stunned face with your sword.
 
 3. When rocks fall, keep running out of their shadows. Get back beside the holes before the dragon resurfaces.
-
-- [ ] **quiver-gallery — Bigger Quiver: 40 arrows** (Fire Temple; Adult; Any)
-  - Where: Fire Temple - Kakariko Village: adult Shooting Gallery.
-  - Requires: No additional item. Before entering Fire Temple, visit Kakariko's Shooting Gallery as an adult with the Fairy Bow. Hit all ten targets using the fifteen provided arrows. Claim the Bigger Quiver and check that capacity is now 40 arrows.
-  - [Route r18](walkthrough.md#r18). [Nintendo Life — Fire](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fire-temple-walkthrough-switch-2) · [ZeldaCentral remake — Fire](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/fire-temple/) · [Raider King — Fire](https://raiderking.com/ocarina-of-time-remake-fire-temple-walkthrough/) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/)
-
-- [ ] **goron-tunic — Goron Tunic** (Fire Temple; Adult; Any)
-  - Where: Fire Temple - Goron Tunic.
-  - Requires: No additional item. In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.
-  - [Route r18](walkthrough.md#r18). [Nintendo Life — Fire](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fire-temple-walkthrough-switch-2) · [ZeldaCentral remake — Fire](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/fire-temple/) · [Raider King — Fire](https://raiderking.com/ocarina-of-time-remake-fire-temple-walkthrough/) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/)
-
-- [ ] **bolero-fire — Bolero of Fire** (Fire Temple; Adult; Any)
-  - Where: Fire Temple - Bolero of Fire.
-  - Requires: No additional item. In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.
-  - [Route r18](walkthrough.md#r18). [Nintendo Life — Fire](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fire-temple-walkthrough-switch-2) · [ZeldaCentral remake — Fire](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/fire-temple/) · [Raider King — Fire](https://raiderking.com/ocarina-of-time-remake-fire-temple-walkthrough/) · [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/)
 
 - [ ] **megaton-hammer — Megaton Hammer** (Fire Temple; Adult; Any)
   - Where: Fire Temple - Megaton Hammer.
@@ -1454,40 +1802,28 @@ Estimated playtime: 35-55 minutes. Adult shooting reward, full Fire Temple, Volv
   - Verification note: Source-listed location; exhaustive Thought total remains disputed.
   - [Route r18](walkthrough.md#r18). [GameClubz: 15 source-listed Fairy Thoughts](https://www.gameclubz.com/zelda-ocarina-of-time-remake-fairy-thoughts/)
 
-- [ ] **grotto-24 — Goron-side Baby Dodongo hole** (Death Mountain Trail; Adult; Any)
-  - Where: Death Mountain Trail - Goron-side Baby Dodongo hole.
-  - Requires: Song of Storms. Exit Goron City onto the trail, move ahead-left toward the cliff edge and play Storms at the leafy plant. Below, avoid the dying Baby Dodongos' explosions while gathering rupees.
-  - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
-  - [Route r18](walkthrough.md#r18). [Nexzy: Goron-side Baby Dodongo hole](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-dmt-dodongos)
-
-- [ ] **grotto-25 — Reported lava-tunnel sign challenge** (Goron City; Adult; Any)
-  - Where: Goron City - Reported lava-tunnel sign challenge.
-  - Requires: Hookshot. Check the city's side tunnel toward a lava gap; the reported route crosses with Hookshot. Read every sign before cutting any. The reported reward is a purple-rupee chest; exact sign sequence is unverified.
-  - Verification note: QuestFern explicitly marks this location as not yet confirmed in its remake research; treat the directions and contents as provisional. Do not assume an older-game location proves it.
-  - [Route r18](walkthrough.md#r18). [QuestFern: 36 reported remake grottos](https://questfern.com/oot/guides/secret-grottos/)
-
-- [ ] **Gold Skulltula #55 of 100 - gs-068 — Lava hall Time Block room** (Fire Temple; Adult; Any)
+- [ ] **Gold Skulltula #67 of 100 - gs-068 — Lava hall Time Block room** (Fire Temple; Adult; Any)
   - Where: Fire Temple - Lava hall Time Block room.
   - Requires: Song of Time, Hookshot. In the large eastern lava hall, use the northwest lift and move the blue block with Song of Time; enter the tile side room.
   - [Route r18](walkthrough.md#r18). [VGC: Fire Temple Skulltulas](https://www.videogameschronicle.com/guide/all-fire-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #56 of 100 - gs-069 — Northeast boulder-maze wall** (Fire Temple; Adult; Any)
+- [ ] **Gold Skulltula #68 of 100 - gs-069 — Northeast boulder-maze wall** (Fire Temple; Adult; Any)
   - Where: Fire Temple - Northeast boulder-maze wall.
   - Requires: Bombs, Hookshot. On the rolling-boulder maze's lower floor, bomb the northeast cracked wall; retrieve the hidden spider token.
   - [Route r18](walkthrough.md#r18). [VGC: Fire Temple Skulltulas](https://www.videogameschronicle.com/guide/all-fire-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #57 of 100 - gs-070 — Scarecrow elevator chamber** (Fire Temple; Adult; Any)
+- [ ] **Gold Skulltula #69 of 100 - gs-070 — Scarecrow elevator chamber** (Fire Temple; Adult; Any)
   - Where: Fire Temple - Scarecrow elevator chamber.
   - Requires: Scarecrow's Song, Hookshot. At the upper boulder-maze ledge after the flame chase, summon Pierre. Hookshot across, ride the elevator, and collect the tower spider.
   - [Route r18](walkthrough.md#r18). [VGC: Fire Temple Skulltulas](https://www.videogameschronicle.com/guide/all-fire-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #58 of 100 - gs-071 — Upper tower wall** (Fire Temple; Adult; Any)
+- [ ] **Gold Skulltula #70 of 100 - gs-071 — Upper tower wall** (Fire Temple; Adult; Any)
   - Where: Fire Temple - Upper tower wall.
   - Requires: Scarecrow's Song, Hookshot. Continue from the Scarecrow tower to the next upper room near the Hammer route; Hookshot the high-wall spider before dropping.
   - Verification note: VGC/RPG Site place this beyond the Scarecrow elevator; Nintendo Life describes the fifth-floor Hammer room. Inspect the adjoining upper rooms before dropping.
   - [Route r18](walkthrough.md#r18). [VGC: Fire Temple Skulltulas](https://www.videogameschronicle.com/guide/all-fire-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #59 of 100 - gs-072 — Hammer-opened first-floor room** (Fire Temple; Adult; Any)
+- [ ] **Gold Skulltula #71 of 100 - gs-072 — Hammer-opened first-floor room** (Fire Temple; Adult; Any)
   - Where: Fire Temple - Hammer-opened first-floor room.
   - Requires: Megaton Hammer, Hookshot. After obtaining the Hammer, clear the blocks into the northwest first-floor side room. Survive the tiles, kill the Like Like, and collect its spider.
   - [Route r18](walkthrough.md#r18). [VGC: Fire Temple Skulltulas](https://www.videogameschronicle.com/guide/all-fire-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
@@ -1498,18 +1834,12 @@ Estimated playtime: 35-55 minutes. Adult shooting reward, full Fire Temple, Volv
 
 2. Ride the child-planted bean outside Dodongo Cavern for the relocated high Heart Piece. Gather the hammer-access trail token and Hookshot the high Goron City platform token now, while the mountain equipment is ready.
 
-3. The crater bean flight waits until r30 because it is planted during r29’s child warp circuit. Use Minuet of Forest and the woods–river shortcut to reach the frozen Zora region next.
+3. Complete every Hammer-access mountain token and grotto now. Ice Cavern and the first adult bean flights are already complete. Head to Water Temple only after this mountain sweep.
 
 - [ ] **double-magic — Double magic meter** (Death Mountain Crater; Adult; Any)
   - Where: Death Mountain Crater - Double magic meter.
   - Requires: No additional item. From the Fire Temple warp area return toward Goron City’s entrance. Cross the southern bridge, hammer the blocking rocks and enter the Great Fairy Fountain. Play Zelda’s Lullaby and pay 200 rupees to double the magic meter.
   - [Route r19](walkthrough.md#r19). [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [QuestFern remake — Fairies](https://questfern.com/oot/guides/great-fairy-fountains/) · [ZeldaCentral remake — Fire](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/fire-temple/)
-
-- [ ] **grotto-26 — Summit-side seed cave** (Death Mountain Crater; Adult; Any)
-  - Where: Death Mountain Crater - Summit-side seed cave.
-  - Requires: Bombs, Goron Tunic. From the summit entrance go straight, then left to the rock-covered hole. Break the cracked rock, descend, inspect the Gossip Stone and open the chest reported to contain a Business Scrub Seed.
-  - Verification note: Source does not identify the covering rock precisely. Use Bombs on a cracked rock; if it is a dark volcanic boulder, use the Hammer already carried on this adult visit.
-  - [Route r19](walkthrough.md#r19). [QuestFern: Goron City and Death Mountain](https://questfern.com/oot/guides/goron-city/)
 
 - [ ] **grotto-27 — Western Hammer cave** (Death Mountain Crater; Adult; Any)
   - Where: Death Mountain Crater - Western Hammer cave.
@@ -1517,128 +1847,21 @@ Estimated playtime: 35-55 minutes. Adult shooting reward, full Fire Temple, Volv
   - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
   - [Route r19](walkthrough.md#r19). [QuestFern: Goron City and Death Mountain](https://questfern.com/oot/guides/goron-city/)
 
-- [ ] **Piece of Heart #25 of 36 - hp-027 — Climbable-net alcove** (Death Mountain Crater; Adult; Any)
-  - Where: Death Mountain Crater - Climbable-net alcove.
-  - Requires: Goron Tunic, Hookshot. Near the summit-side crater entrance, face the central lava. Climb down the hanging grating to the lower alcove and collect the piece.
-  - [Route r19](walkthrough.md#r19). [Link Guide: all remake Heart Pieces](https://link-guide.app/en/ocarina-of-time/heart-pieces/)
-
-- [ ] **Piece of Heart #26 of 36 - hp-024 — Ledge above Dodongo** (Death Mountain Trail; Adult; Any)
-  - Where: Death Mountain Trail - Ledge above Dodongo.
-  - Requires: Planted Dodongo entrance bean. Ride the bean planted beside Dodongo's Cavern as a child. Jump from its platform to the ledge above the entrance.
-  - [Route r19](walkthrough.md#r19). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
-
-- [ ] **Gold Skulltula #60 of 100 - gs-038 — Summit Hammer boulder** (Death Mountain Trail; Adult; Night)
+- [ ] **Gold Skulltula #72 of 100 - gs-038 — Summit Hammer boulder** (Death Mountain Trail; Adult; Night)
   - Where: Death Mountain Trail - Summit Hammer boulder.
   - Requires: Megaton Hammer. Below Biggoron's summit area, smash the dark boulder on the left with the Hammer; collect the spider.
   - [Route r19](walkthrough.md#r19). [VGC: Goron City and trail Skulltulas](https://www.videogameschronicle.com/guide/all-goron-city-and-death-mountain-trail-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #61 of 100 - gs-039 — Goron entrance Hammer boulder** (Death Mountain Trail; Adult; Night)
+- [ ] **Gold Skulltula #73 of 100 - gs-039 — Goron entrance Hammer boulder** (Death Mountain Trail; Adult; Night)
   - Where: Death Mountain Trail - Goron entrance Hammer boulder.
   - Requires: Megaton Hammer. Smash the dark boulder outside Goron City's entrance with the Hammer; kill the spider behind it.
   - [Route r19](walkthrough.md#r19). [VGC: Goron City and trail Skulltulas](https://www.videogameschronicle.com/guide/all-goron-city-and-death-mountain-trail-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #62 of 100 - gs-046 — Ceiling by entrance** (Goron City; Adult; Any)
-  - Where: Goron City - Ceiling by entrance.
-  - Requires: Hookshot. From the city entrance move north, turn around, and aim up. Hookshot the gold spider on the ceiling.
-  - [Route r19](walkthrough.md#r19). [VGC: Goron City and trail Skulltulas](https://www.videogameschronicle.com/guide/all-goron-city-and-death-mountain-trail-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
+Expected finish: 73/100 tokens, 32/36 heart pieces, 5/8 boss containers, 16 hearts.
 
-Expected finish: 62/100 tokens, 26/36 heart pieces, 5/8 boss containers, 14 hearts.
+## Episode 16: Water Temple, Then Fire Arrows
 
-## Episode 12: Zora's Domain Froze. The Answer Is in the Ice Cavern.
-
-Estimated playtime: 20-35 minutes. Zora region traversal, Ice Cavern sweep, Blue Fire errands and underwater rewards. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
-
-### [Ice Cavern: Blue Fire and Iron Boots](walkthrough.md#r20)
-
-1. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.
-
-2. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice.
-
-3. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.
-
-4. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.
-
-5. To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.
-
-6. Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia.
-
-- [ ] **map-ice — Ice Cavern Map** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Ice Cavern Map.
-  - Requires: No additional item. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.
-  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **compass-ice — Ice Cavern Compass** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Ice Cavern Compass.
-  - Requires: No additional item. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.
-  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **iron-boots — Iron Boots** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Iron Boots.
-  - Requires: No additional item. To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.
-  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **serenade-water — Serenade of Water** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Serenade of Water.
-  - Requires: No additional item. To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.
-  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **zora-tunic — Zora Tunic** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Zora Tunic.
-  - Requires: No additional item. Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia.
-  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **chests-ice — Ice Cavern chest sweep** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Ice Cavern chest sweep.
-  - Requires: No additional item. Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.
-  - [Route r20](walkthrough.md#r20). [Nintendo Life — Ice](https://www.nintendolife.com/guides/zelda-ocarina-of-time-ice-cavern-walkthrough-switch-2) · [ZeldaCentral remake — Ice](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ice-cavern/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
-
-- [ ] **thought-11 — Ice: thawed passage** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Ice: thawed passage.
-  - Requires: No additional item. Melt red ice; inspect wall ahead.
-  - Verification note: Source-listed location; exhaustive Thought total remains disputed.
-  - [Route r20](walkthrough.md#r20). [GameClubz: 15 source-listed Fairy Thoughts](https://www.gameclubz.com/zelda-ocarina-of-time-remake-fairy-thoughts/)
-
-- [ ] **Gold Skulltula #63 of 100 - gs-051 — Bean-route high cliff** (Zora River; Adult; Night)
-  - Where: Zora River - Bean-route high cliff.
-  - Requires: Planted River bean, Hookshot. At night ride the river-entrance bean to the high island by the grotto and Gossip Stone; Hookshot the nearby cliff spider.
-  - Verification note: VGC requires the planted bean; Nintendo Life only lists Hookshot. This route uses the confirmed bean approach.
-  - [Route r20](walkthrough.md#r20). [RPG Site: all remake Gold Skulltulas](https://www.rpgsite.net/guide/21634-the-legend-zelda-ocarina-time-remake-gold-skulltula-locations-guide-all-100-token-locations)
-
-- [ ] **Gold Skulltula #64 of 100 - gs-052 — Final bridge wall** (Zora River; Adult; Night)
-  - Where: Zora River - Final bridge wall.
-  - Requires: Hookshot. Cross the last bridge before Domain at night. Look high on the rock wall and Hookshot the spider.
-  - [Route r20](walkthrough.md#r20). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Piece of Heart #27 of 36 - hp-017 — Ice-floe piece** (Zora's Fountain; Adult; Any)
-  - Where: Zora's Fountain - Ice-floe piece.
-  - Requires: No additional item. On the way to Ice Cavern, jump across the floating ice, branching onto the floe holding the heart piece.
-  - [Route r20](walkthrough.md#r20). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
-
-- [ ] **Gold Skulltula #65 of 100 - gs-073 — Spinning blade wall** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Spinning blade wall.
-  - Requires: Hookshot. In the spinning-blade silver-rupee room, look high on the southwest wall; Hookshot the spider and token.
-  - [Route r20](walkthrough.md#r20). [VGC: Ice Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-ice-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Gold Skulltula #66 of 100 - gs-074 — Compass chamber wall** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Compass chamber wall.
-  - Requires: Blue Fire, Hookshot. Melt the eastern red-ice passage. In the compass chamber, aim northwest above the chest for the wall spider.
-  - [Route r20](walkthrough.md#r20). [VGC: Ice Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-ice-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Gold Skulltula #67 of 100 - gs-075 — Sliding block ceiling** (Ice Cavern; Adult; Any)
-  - Where: Ice Cavern - Sliding block ceiling.
-  - Requires: Blue Fire, Hookshot. In the large sliding-ice-block puzzle room, look at the ceiling near the entrance; Hookshot the gold spider.
-  - [Route r20](walkthrough.md#r20). [VGC: Ice Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-ice-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Piece of Heart #28 of 36 - hp-018 — Pool bottom** (Zora's Fountain; Adult; Any)
-  - Where: Zora's Fountain - Pool bottom.
-  - Requires: Iron Boots. After Ice Cavern, equip Iron Boots in the fountain pool. Sink to the piece surrounded by green rupees; remove boots to surface.
-  - [Route r20](walkthrough.md#r20). [RPG Site: all remake Heart Pieces](https://www.rpgsite.net/guide/21635-the-legend-zelda-ocarina-time-remake-heart-piece-locations-guide)
-
-Expected finish: 67/100 tokens, 28/36 heart pieces, 5/8 boss containers, 15 hearts.
-
-## Episode 13: The Water Temple Has a Reputation. Let's Find Out Why.
-
-Estimated playtime: 30-45 minutes. Planned water-level route, all five tokens, Dark Link and Morpha; puzzle backtracking can extend this. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 40-65 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Water Temple: one planned water-level cycle](walkthrough.md#r21)
 
@@ -1709,184 +1932,83 @@ Estimated playtime: 30-45 minutes. Planned water-level route, all five tokens, D
   - Verification note: Source-listed location; exhaustive Thought total remains disputed.
   - [Route r21](walkthrough.md#r21). [GameClubz: 15 source-listed Fairy Thoughts](https://www.gameclubz.com/zelda-ocarina-of-time-remake-fairy-thoughts/)
 
-- [ ] **Gold Skulltula #68 of 100 - gs-077 — Central-shaft basement** (Water Temple; Adult; Any)
+- [ ] **Gold Skulltula #74 of 100 - gs-077 — Central-shaft basement** (Water Temple; Adult; Any)
   - Where: Water Temple - Central-shaft basement.
   - Requires: Iron Boots, Hookshot. Raise water so the central shaft's block floats. Put on Iron Boots, enter the revealed bottom passage, and follow it to the spider chamber.
   - Verification note: Water-level wording differs: RPG Site says middle/green; VGC says highest. The operative prerequisite is a floating central block exposing the shaft below.
   - [Route r21](walkthrough.md#r21). [VGC: Water Temple Skulltulas](https://www.videogameschronicle.com/guide/all-water-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #69 of 100 - gs-079 — Middle-level east cracked wall** (Water Temple; Adult; Any)
+- [ ] **Gold Skulltula #75 of 100 - gs-079 — Middle-level east cracked wall** (Water Temple; Adult; Any)
   - Where: Water Temple - Middle-level east cracked wall.
   - Requires: Iron Boots, Bombs, Hookshot. Set water to level 2 (green). Enter the blue-lit east passage, surface, and bomb the cracked wall for the spider.
   - [Route r21](walkthrough.md#r21). [VGC: Water Temple Skulltulas](https://www.videogameschronicle.com/guide/all-water-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #70 of 100 - gs-078 — Central column top** (Water Temple; Adult; Any)
+- [ ] **Gold Skulltula #76 of 100 - gs-078 — Central column top** (Water Temple; Adult; Any)
   - Where: Water Temple - Central column top.
   - Requires: Longshot. Return inside the central column after acquiring Longshot. Grapple upward to its highest ceiling area; collect the gold spider.
   - [Route r21](walkthrough.md#r21). [VGC: Water Temple Skulltulas](https://www.videogameschronicle.com/guide/all-water-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #71 of 100 - gs-080 — Whirlpool river wall** (Water Temple; Adult; Any)
+- [ ] **Gold Skulltula #77 of 100 - gs-080 — Whirlpool river wall** (Water Temple; Adult; Any)
   - Where: Water Temple - Whirlpool river wall.
   - Requires: Iron Boots, Longshot. After Dark Link and Longshot, descend to the whirlpool river. Stop midway, equip Iron Boots for stability, and retrieve the wall spider.
   - [Route r21](walkthrough.md#r21). [VGC: Water Temple Skulltulas](https://www.videogameschronicle.com/guide/all-water-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #72 of 100 - gs-081 — Boss Key boulder-waterfall tunnel** (Water Temple; Adult; Any)
+- [ ] **Gold Skulltula #78 of 100 - gs-081 — Boss Key boulder-waterfall tunnel** (Water Temple; Adult; Any)
   - Where: Water Temple - Boss Key boulder-waterfall tunnel.
   - Requires: Iron Boots, Longshot. On the northern Boss Key route, inspect the waterfall tunnel where boulders fall. Aim behind the cascade for the hidden spider.
   - [Route r21](walkthrough.md#r21). [VGC: Water Temple Skulltulas](https://www.videogameschronicle.com/guide/all-water-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-Expected finish: 72/100 tokens, 28/36 heart pieces, 6/8 boss containers, 16 hearts.
-
-## Episode 14: How Far Will I Go for Biggoron's Sword?
-
-Estimated playtime: 30-45 minutes. Lake rewards, adult fishing and the entire Biggoron delivery chain; fishing is the main variable. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
-
-### [Restored Lake Hylia: Fire Arrows and Golden Scale](walkthrough.md#r22)
+### [After Water: Fire Arrows and remaining lake token](walkthrough.md#r22)
 
 1. At the warp-island plaque, face the morning sun and fire an ordinary arrow into its halo while the lake is full. Swim to the small platform and collect Fire Arrows. If dawn has passed, use Sun’s Song to cycle to the next sunrise.
 
-2. Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches.
-
-3. Fishing method: aim and cast beyond the fish, guide the lure into view with short stick movements, then reel once it bites. Steer with the resisting fish rather than hauling constantly in the opposite direction. Keep the record fish until the keeper accepts it.
-
-4. At the Lakeside Laboratory dive unaided using Golden Scale to the bottom and speak to the scientist for the diving Heart Piece. Use Iron Boots separately to roll into the underwater crate for its token; boots do not count as the unaided diving feat.
-
-5. At night collect the high tree token using Longshot/Scarecrow access. After Water Temple the Domain thaws, making its Lake Hylia underwater shortcut useful for the timed trade sequence next.
+2. The Golden Scale, laboratory diving Heart Piece, bean roof Heart Piece and submerged crate were routed before Forest Temple. Use this restored-lake visit for Fire Arrows and the Longshot treetop token, then complete the regional Longshot circuit before travelling to Spirit Temple.
 
 - [ ] **fire-arrows — Fire Arrows** (Lake Hylia; Adult; Dawn for Fire Arrows)
   - Where: Lake Hylia - Fire Arrows.
   - Requires: No additional item. At the warp-island plaque, face the morning sun and fire an ordinary arrow into its halo while the lake is full. Swim to the small platform and collect Fire Arrows. If dawn has passed, use Sun’s Song to cycle to the next sunrise.
   - [Route r22](walkthrough.md#r22). [Nintendo Life — Fishing](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fishing-guide-rewards-secrets-switch-2) · [Nintendo Life — Scale](https://www.nintendolife.com/guides/zelda-ocarina-of-time-golden-scale-switch-2) · [Nintendo Life — Arrows](https://www.nintendolife.com/guides/zelda-ocarina-of-time-bow-arrow-fire-ice-light-arrows-switch-2) · [Nintendo Life — Loach](https://www.nintendolife.com/guides/zelda-ocarina-of-time-hylian-loach-switch-2)
 
-- [ ] **golden-scale — Golden Scale** (Lake Hylia; Adult; Dawn for Fire Arrows)
-  - Where: Lake Hylia - Golden Scale.
-  - Requires: No additional item. Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches. At the Lakeside Laboratory dive unaided using Golden Scale to the bottom and speak to the scientist for the diving Heart Piece. Use Iron Boots separately to roll into the underwater crate for its token; boots do not count as the unaided diving feat. After a record, leave and re-enter to look for the Sinking Lure. It is not required for the Heart Piece or Golden Scale; secure both fair-lure prizes first. The Hylian Loach is a rare optional catch with a rupee reward; keeper-hat pranks can cost money and have no core upgrade value.
-  - [Route r22](walkthrough.md#r22). [Nintendo Life — Fishing](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fishing-guide-rewards-secrets-switch-2) · [Nintendo Life — Scale](https://www.nintendolife.com/guides/zelda-ocarina-of-time-golden-scale-switch-2) · [Nintendo Life — Arrows](https://www.nintendolife.com/guides/zelda-ocarina-of-time-bow-arrow-fire-ice-light-arrows-switch-2) · [Nintendo Life — Loach](https://www.nintendolife.com/guides/zelda-ocarina-of-time-hylian-loach-switch-2)
-
-- [ ] **fishing-adult — Adult fishing record rewarded** (Lake Hylia; Adult; Dawn for Fire Arrows)
-  - Where: Lake Hylia - Adult fishing record rewarded.
-  - Requires: No additional item. Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches. Fishing method: aim and cast beyond the fish, guide the lure into view with short stick movements, then reel once it bites. Steer with the resisting fish rather than hauling constantly in the opposite direction. Keep the record fish until the keeper accepts it.
-  - [Route r22](walkthrough.md#r22). [Nintendo Life — Fishing](https://www.nintendolife.com/guides/zelda-ocarina-of-time-fishing-guide-rewards-secrets-switch-2) · [Nintendo Life — Scale](https://www.nintendolife.com/guides/zelda-ocarina-of-time-golden-scale-switch-2) · [Nintendo Life — Arrows](https://www.nintendolife.com/guides/zelda-ocarina-of-time-bow-arrow-fire-ice-light-arrows-switch-2) · [Nintendo Life — Loach](https://www.nintendolife.com/guides/zelda-ocarina-of-time-hylian-loach-switch-2)
-
-- [ ] **Piece of Heart #29 of 36 - hp-022 — Laboratory tower roof** (Lake Hylia; Adult; Any)
-  - Where: Lake Hylia - Laboratory tower roof.
-  - Requires: Planted Lake Hylia bean. Ride the bean planted beside the laboratory as a child. Jump onto the tower balcony and climb to the rooftop heart piece.
-  - [Route r22](walkthrough.md#r22). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
-
-- [ ] **Piece of Heart #30 of 36 - hp-023 — Laboratory diving test** (Lake Hylia; Adult; Any)
-  - Where: Lake Hylia - Laboratory diving test.
-  - Requires: Golden Scale. With Golden Scale, dive to the bottom of the laboratory tank without Iron Boots. Surface and speak to the scientist for the piece.
-  - [Route r22](walkthrough.md#r22). [VGC: all remake Heart Pieces](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/)
-
-- [ ] **Gold Skulltula #73 of 100 - gs-076 — Laboratory submerged crate** (Lake Hylia; Adult; Any)
-  - Where: Lake Hylia - Laboratory submerged crate.
-  - Requires: Iron Boots, Hookshot. Sink in the laboratory tank with Iron Boots. Roll through the bottom crate; Hookshot the released spider and token, then surface.
-  - [Route r22](walkthrough.md#r22). [VGC: Lake Hylia Skulltulas](https://www.videogameschronicle.com/guide/all-lake-hylia-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Gold Skulltula #74 of 100 - gs-032 — Central tree crown** (Lake Hylia; Adult; Night)
+- [ ] **Gold Skulltula #79 of 100 - gs-032 — Central tree crown** (Lake Hylia; Adult; Night)
   - Where: Lake Hylia - Central tree crown.
   - Requires: Longshot. After Water Temple, Longshot to the central island tree's upper vines at night; collect the spider above.
   - [Route r22](walkthrough.md#r22). [VGC: Lake Hylia Skulltulas](https://www.videogameschronicle.com/guide/all-lake-hylia-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-### [Biggoron Sword: finish all timed deliveries together](walkthrough.md#r23)
+Expected finish: 79/100 tokens, 32/36 heart pieces, 6/8 boss containers, 17 hearts.
 
-1. Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.
+## Episode 17: Longshot Sweep Before the Desert
 
-2. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.
+Estimated playtime: 25-45 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
-3. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.
+### [Adult regional circuit: Longshot, Hammer and beans](walkthrough.md#r26)
 
-4. You have two and a half minutes for the frog. Immediately use the thawed Domain’s underwater tunnel to Lake Hylia, leave the water and enter the north laboratory. Give the frog to the scientist for Speciality Eye Drops.
+1. Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern.
 
-5. You have three and a half minutes for the drops. Ride Epona to Kakariko; climb to Goron City, take Darunia’s opened statue passage into the crater and follow its summit exit to Biggoron. Deliver for the Receipt.
+2. The Scarecrow/high-ledge Dodongo token was collected before Forest Temple. Revisit only if its existing objective is unchecked; this circuit concentrates on newly reachable Longshot entries.
 
-6. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
+3. Confirm the pre-Forest Lost Woods and Graveyard bean rewards and Kakariko roof token are checked. Use the Longshot for any remaining listed high targets; do not count an earlier reward twice.
 
-- [ ] **odd-mushroom — Odd Mushroom** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Odd Mushroom.
-  - Requires: No additional item. Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+4. Confirm the adult Shooting Gallery and Hammer mountain rewards were completed immediately after their equipment unlocked. This visit is for the remaining Longshot-access entries.
 
-- [ ] **odd-poultice — Odd Poultice** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Odd Poultice.
-  - Requires: No additional item. Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+5. At Hyrule Field’s spinning-leaf holes use Song of Storms; in bomb-marked holes bomb the entrance. Open the listed local grotto chests and free any unique cow encounter before riding west to Gerudo Valley. The remote crater and Colossus bean flights remain intentionally scheduled after r29.
 
-- [ ] **poacher-saw — Poacher’s Saw** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Poacher’s Saw.
-  - Requires: No additional item. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+6. The ruined-castle exterior token was collected with Hookshot before Forest Temple. Confirm it remains checked; finish all remaining Longshot tokens before entering the next main dungeon.
 
-- [ ] **broken-goron-sword — Broken Goron Sword** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Broken Goron Sword.
-  - Requires: No additional item. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+- [ ] **adult-mainland-sweep — Adult mainland circuit completed** (Hyrule; Adult; Night for outdoor tokens)
+  - Where: Hyrule - Adult mainland circuit completed.
+  - Requires: No additional item. Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern. The Scarecrow/high-ledge Dodongo token was collected before Forest Temple. Revisit only if its existing objective is unchecked; this circuit concentrates on newly reachable Longshot entries. Confirm the pre-Forest Lost Woods and Graveyard bean rewards and Kakariko roof token are checked. Use the Longshot for any remaining listed high targets; do not count an earlier reward twice. Confirm the adult Shooting Gallery and Hammer mountain rewards were completed immediately after their equipment unlocked. This visit is for the remaining Longshot-access entries. At Hyrule Field’s spinning-leaf holes use Song of Storms; in bomb-marked holes bomb the entrance. Open the listed local grotto chests and free any unique cow encounter before riding west to Gerudo Valley. The remote crater and Colossus bean flights remain intentionally scheduled after r29. The ruined-castle exterior token was collected with Hookshot before Forest Temple. Confirm it remains checked; finish all remaining Longshot tokens before entering the next main dungeon.
+  - [Route r26](walkthrough.md#r26). [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces) · [ZeldaCentral remake — Nocturne](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/nocturne-of-shadow/) · [ZeldaCentral remake — Maps](https://zeldacentral.com/games/ocarina-of-time-remake/maps/)
 
-- [ ] **prescription — Prescription** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Prescription.
-  - Requires: No additional item. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+- [ ] **Gold Skulltula #80 of 100 - gs-053 — Frozen waterfall ledge** (Zora's Domain; Adult; Night)
+  - Where: Zora's Domain - Frozen waterfall ledge.
+  - Requires: Hookshot. Stand on the former diving-game ledge near King Zora; face the wall above the frozen waterfall and Hookshot its spider.
+  - [Route r26](walkthrough.md#r26). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **eyeball-frog — Eyeball Frog** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Eyeball Frog.
-  - Requires: No additional item. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+Expected finish: 80/100 tokens, 32/36 heart pieces, 6/8 boss containers, 17 hearts.
 
-- [ ] **eye-drops — Speciality Eye Drops** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Speciality Eye Drops.
-  - Requires: No additional item. You have two and a half minutes for the frog. Immediately use the thawed Domain’s underwater tunnel to Lake Hylia, leave the water and enter the north laboratory. Give the frog to the scientist for Speciality Eye Drops.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
+## Episode 18: Gerudo Rescue and Horseback Archery
 
-- [ ] **biggoron-receipt — Biggoron Sword Receipt** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Biggoron Sword Receipt.
-  - Requires: No additional item. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
-
-- [ ] **biggoron-sword — Biggoron Sword** (Hyrule; Adult; Day for Kakariko shops)
-  - Where: Hyrule - Biggoron Sword.
-  - Requires: No additional item. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.
-  - [Route r23](walkthrough.md#r23). [Nintendo Life — Biggoron](https://www.nintendolife.com/guides/zelda-ocarina-of-time-biggeron-sword-trading-sequence-switch-2) · [Raider King — Biggoron](https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/)
-
-Expected finish: 74/100 tokens, 30/36 heart pieces, 6/8 boss containers, 16 hearts.
-
-## Episode 15: Ten Ghosts, One Horse, a Whole Lot of Bottles
-
-Estimated playtime: 20-40 minutes. Ten Big Poes, riding between spawn points, bottle turn-ins and retries. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
-
-### [Big Poes: all ten haunted obstacles](walkthrough.md#r24)
-
-1. Start outside Castle Town. Each remake Big Poe is marked by a purple lantern and glowing obstacle. Jump it on Epona with a straight run-up, land two arrow hits, dismount and bottle the soul. If it escapes, repeat the jump.
-
-2. First loop: jump the large rock west of the drawbridge; the broken wall south of the bridge beside the ranch signpost; the fence on the road north of Lon Lon Ranch; then the lone branch northwest of the ranch hill. Sell these four at the Ghost Shop just inside Castle Town’s right-hand entrance door.
-
-3. Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.
-
-4. Final loop: jump the creek-end hillside branch southwest of Kokiri’s entrance, then the broken long wall east of the ranch. Sell both. At 1,000 points claim the 200-rupee Gold Rupee.
-
-5. Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.
-
-6. While crossing the southeast field, enter the marsh grotto prepared by the child ordinary-Skulltula kill in r12. Roll into the new crate, defeat the Gold Skulltula and take its token.
-
-- [ ] **Bottle #5 of 5 - bottle-poes — Big Poe bottle: fifth bottle** (Hyrule Field; Adult; Any)
-  - Where: Hyrule Field - Big Poe bottle: fifth bottle.
-  - Requires: No additional item. Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.
-  - [Route r24](walkthrough.md#r24). [QuestFern remake — Poes](https://questfern.com/oot/guides/big-poes/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/) · [Zelda Xtreme — remake bottles and Poe rewards](https://www.zeldaxtreme.com/ocarina-of-time-remake/bottles/)
-
-- [ ] **big-poes-ten — All ten Big Poes sold** (Hyrule Field; Adult; Any)
-  - Where: Hyrule Field - All ten Big Poes sold.
-  - Requires: No additional item. Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.
-  - [Route r24](walkthrough.md#r24). [QuestFern remake — Poes](https://questfern.com/oot/guides/big-poes/) · [VGC — all five remake bottles](https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/) · [Zelda Xtreme — remake bottles and Poe rewards](https://www.zeldaxtreme.com/ocarina-of-time-remake/bottles/)
-
-- [ ] **Gold Skulltula #75 of 100 - gs-009 — Southeast marsh grotto crate** (Hyrule Field; Adult; Any)
-  - Where: Hyrule Field - Southeast marsh grotto crate.
-  - Requires: Bombs, Child grotto cleared. First bomb this marsh grotto and kill its ordinary spider as a child. Return as an adult; break the crate for the gold spider.
-  - [Route r24](walkthrough.md#r24). [VGC: Hyrule Field Skulltulas](https://www.videogameschronicle.com/guide/all-hyrule-field-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
-
-Expected finish: 75/100 tokens, 30/36 heart pieces, 6/8 boss containers, 16 hearts.
-
-## Episode 16: Breaking Into Gerudo Fortress, Then Chasing a Ghost
-
-Estimated playtime: 25-40 minutes. Four carpenter rescues, fortress and valley collectibles, desert crossing and Colossus setup. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 40-65 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Gerudo Fortress: free every carpenter](walkthrough.md#r27)
 
@@ -1898,7 +2020,7 @@ Estimated playtime: 25-40 minutes. Four carpenter rescues, fortress and valley c
 
 4. After the fourth rescue accept Gerudo Pass, which ends patrol arrests and opens the desert gate. Collect the fortress rooftop chest and wall token entries using Longshot. At night go to the archery range’s far target wall for its token.
 
-5. Leave Proving Grounds until r31, after Silver Gauntlets and Mirror Shield, so its paid admission can cover every room in one visit. The horseback rewards follow in r32 after the desert temples.
+5. Complete horseback archery in the next part now that you have Epona, the Bow and Gerudo Pass. Leave the all-room Proving Grounds clear until after Silver Gauntlets and Hover Boots.
 
 - [ ] **gerudo-pass — Gerudo Pass** (Gerudo Fortress; Adult; Any; night for tokens)
   - Where: Gerudo Fortress - Gerudo Pass.
@@ -1922,30 +2044,60 @@ Estimated playtime: 25-40 minutes. Four carpenter rescues, fortress and valley c
   - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
   - [Route r27](walkthrough.md#r27). [Gamer Guru: Gerudo Fortress grotto](https://www.gamerguruguides.com/guides/ocarina-of-time-remake-walkthrough-part-20)
 
-- [ ] **Gold Skulltula #76 of 100 - gs-027 — Tent rear wall** (Gerudo Valley; Adult; Night)
+- [ ] **Gold Skulltula #81 of 100 - gs-027 — Tent rear wall** (Gerudo Valley; Adult; Night)
   - Where: Gerudo Valley - Tent rear wall.
   - Requires: Longshot. Cross the broken bridge; at night check the rock wall behind the carpenters' tent and Longshot its spider.
   - [Route r27](walkthrough.md#r27). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #77 of 100 - gs-028 — Rock arch** (Gerudo Valley; Adult; Night)
+- [ ] **Gold Skulltula #82 of 100 - gs-028 — Rock arch** (Gerudo Valley; Adult; Night)
   - Where: Gerudo Valley - Rock arch.
   - Requires: Longshot. At night look under the rock arch south of the tent; Longshot the spider overhead.
   - [Route r27](walkthrough.md#r27). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Piece of Heart #31 of 36 - hp-032 — Highest rooftop chest** (Gerudo Fortress; Adult; Any)
+- [ ] **Piece of Heart #33 of 36 - hp-032 — Highest rooftop chest** (Gerudo Fortress; Adult; Any)
   - Where: Gerudo Fortress - Highest rooftop chest.
   - Requires: Scarecrow's Song, Hookshot. Reach the fortress's uppermost rooftop. Summon Pierre across the gap, Hookshot to his ledge, and open the large chest.
   - [Route r27](walkthrough.md#r27). [Nintendo Life: all remake Heart Pieces](https://www.nintendolife.com/guides/zelda-ocarina-of-time-heart-piece-locations-switch-2)
 
-- [ ] **Gold Skulltula #78 of 100 - gs-091 — High east wall** (Gerudo Fortress; Adult; Night)
+- [ ] **Gold Skulltula #83 of 100 - gs-091 — High east wall** (Gerudo Fortress; Adult; Night)
   - Where: Gerudo Fortress - High east wall.
   - Requires: Longshot. At night climb the fortress exterior rooftops. Face the high eastern wall and Longshot its gold spider.
   - [Route r27](walkthrough.md#r27). [Nintendo Life: all remake Gold Skulltulas](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2)
 
-- [ ] **Gold Skulltula #79 of 100 - gs-090 — Archery far target** (Gerudo Fortress; Adult; Night)
+- [ ] **Gold Skulltula #84 of 100 - gs-090 — Archery far target** (Gerudo Fortress; Adult; Night)
   - Where: Gerudo Fortress - Archery far target.
   - Requires: Gerudo Token, Longshot. At night walk to the archery range's far target; inspect its rear and Longshot the gold spider.
   - [Route r27](walkthrough.md#r27). [Nintendo Life: all remake Gold Skulltulas](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2)
+
+### [Horseback archery and Malon’s obstacle course](walkthrough.md#r32)
+
+1. At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited.
+
+2. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver.
+
+3. The ranch obstacle-course cow was obtained before Forest Temple. Confirm it remains checked, then continue into the desert.
+
+- [ ] **quiver-archery — Biggest Quiver: 50 arrows** (Gerudo Fortress; Adult; Day)
+  - Where: Gerudo Fortress - Gerudo Fortress: horseback archery range.
+  - Requires: No additional item. After freeing the carpenters and gaining access, ride Epona to the horseback archery range. Aim for at least 1,500 points; claim the Heart Piece and repeat for the quiver if necessary. Verify the 50-arrow capacity in the reward dialogue. Exact remake prize thresholds are disputed; see the section warning.
+  - [Route r32](walkthrough.md#r32). [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Minigames](https://questfern.com/oot/guides/side-quests/) · [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces)
+
+- [ ] **archery-rewards — Both unique horseback archery rewards** (Gerudo Fortress; Adult; Day)
+  - Where: Gerudo Fortress - Both unique horseback archery rewards.
+  - Requires: No additional item. At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver.
+  - [Route r32](walkthrough.md#r32). [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Minigames](https://questfern.com/oot/guides/side-quests/) · [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces)
+
+- [ ] **Piece of Heart #34 of 36 - hp-033 — Horseback archery prize** (Gerudo Fortress; Adult; Day)
+  - Where: Gerudo Fortress - Horseback archery prize.
+  - Requires: Gerudo Token, Epona, Fairy Bow. Enter horseback archery with Epona after gaining Gerudo access. Shoot pots and bullseyes; target 1000 points for the heart-piece reward.
+  - Verification note: Threshold disputed (700/750/1000); 1000 clears all reported figures. Ask the attendant.
+  - [Route r32](walkthrough.md#r32). [Link Guide: all remake Heart Pieces](https://link-guide.app/en/ocarina-of-time/heart-pieces/)
+
+Expected finish: 84/100 tokens, 34/36 heart pieces, 6/8 boss containers, 17 hearts.
+
+## Episode 19: Desert Magic and Child Spirit Temple
+
+Estimated playtime: 45-70 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Mirage Desert and Evil Desert Colossus](walkthrough.md#r28)
 
@@ -1979,21 +2131,15 @@ Estimated playtime: 25-40 minutes. Four carpenter rescues, fortress and valley c
   - Requires: No additional item. Before leaving, defeat enough green Leevers in this region to make the large purple Leever appear, and defeat it for the Hall statue. Do not count merely seeing it as a kill.
   - [Route r28](walkthrough.md#r28). [Nintendo Life — Desert](https://www.nintendolife.com/guides/zelda-ocarina-of-time-mirage-desert-path-cross-switch-2) · [Nintendo Life — Spirit](https://www.nintendolife.com/guides/zelda-ocarina-of-time-spirit-temple-walkthrough-twinrova-switch-2) · [QuestFern remake — Fairies](https://questfern.com/oot/guides/great-fairy-fountains/) · [Nintendo Everything — remake completion checklist](https://nintendoeverything.com/zelda-ocarina-of-time-100-percent-completion-guide) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
-- [ ] **Gold Skulltula #80 of 100 - gs-092 — Shelter basement** (Mirage Desert; Adult; Any)
+- [ ] **Gold Skulltula #85 of 100 - gs-092 — Shelter basement** (Mirage Desert; Adult; Any)
   - Where: Mirage Desert - Shelter basement.
   - Requires: Gerudo Token, Longshot. Follow the desert flags to the stone shelter. Descend its ladder and retrieve the spider on the basement wall.
   - [Route r28](walkthrough.md#r28). [Nintendo Life: all remake Gold Skulltulas](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2)
 
-- [ ] **Gold Skulltula #81 of 100 - gs-095 — Northern bird cliff** (Desert Colossus; Adult; Night)
+- [ ] **Gold Skulltula #86 of 100 - gs-095 — Northern bird cliff** (Desert Colossus; Adult; Night)
   - Where: Desert Colossus - Northern bird cliff.
   - Requires: Longshot. At night inspect the northern cliff near the temple entrance where birds circle; Longshot the gold spider on the wall.
   - [Route r28](walkthrough.md#r28). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
-
-Expected finish: 81/100 tokens, 31/36 heart pieces, 6/8 boss containers, 16 hearts.
-
-## Episode 17: The Spirit Temple Needs a Hero Half My Size
-
-Estimated playtime: 20-30 minutes. Two remote child bean stops, child Spirit Temple collectibles and Silver Gauntlets. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Child Spirit Temple and the two remote beans](walkthrough.md#r29)
 
@@ -2017,36 +2163,36 @@ Estimated playtime: 20-30 minutes. Two remote child bean stops, child Spirit Tem
   - Requires: No additional item. Before the temple, warp with Bolero of Fire as a child, flush the crater soil token with a bug and plant a bean beside the warp pad. Warp out promptly; do not extend the heat damage by wandering. Warp to the Colossus, flush its entrance soil token and plant the last bean. Enter Spirit Temple, talk to Nabooru and crawl left. Clear Keese and Armos, then take northwest: stun Stalfos and Green Bubble, Boomerang the switch round the wall to make a bridge, and open its rupee chest.
   - [Route r29](walkthrough.md#r29). [Nintendo Life — Spirit](https://www.nintendolife.com/guides/zelda-ocarina-of-time-spirit-temple-walkthrough-twinrova-switch-2) · [ZeldaCentral remake — Spirit](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/spirit-temple/) · [Raider King — Spirit](https://raiderking.com/ocarina-of-time-remake-spirit-temple-walkthrough/) · [QuestFern remake — Beans](https://questfern.com/oot/guides/magic-beans/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
-- [ ] **Gold Skulltula #82 of 100 - gs-048 — Warp-pad soil** (Death Mountain Crater; Child; Any)
+- [ ] **Gold Skulltula #87 of 100 - gs-048 — Warp-pad soil** (Death Mountain Crater; Child; Any)
   - Where: Death Mountain Crater - Warp-pad soil.
   - Requires: Bolero of Fire, Bottled Bug. Warp into the crater as a child. Release a bug into the soil next to the pad; kill the spider and warp away promptly.
   - [Route r29](walkthrough.md#r29). [VGC: Crater Skulltulas](https://www.videogameschronicle.com/guide/all-death-mountain-crater-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #83 of 100 - gs-093 — Temple entrance soil** (Desert Colossus; Child; Any)
+- [ ] **Gold Skulltula #88 of 100 - gs-093 — Temple entrance soil** (Desert Colossus; Child; Any)
   - Where: Desert Colossus - Temple entrance soil.
   - Requires: Requiem of Spirit, Bottled Bug. Warp here as a child; release a bug into the soil beside Spirit Temple's steps and kill the spider.
   - [Route r29](walkthrough.md#r29). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #84 of 100 - gs-096 — Child grating room** (Spirit Temple; Child; Any)
+- [ ] **Gold Skulltula #89 of 100 - gs-096 — Child grating room** (Spirit Temple; Child; Any)
   - Where: Spirit Temple - Child grating room.
   - Requires: Boomerang. Crawl into the child wing and take the right-hand door. Boomerang the spider on the room's high grating.
   - [Route r29](walkthrough.md#r29). [VGC: Spirit Temple Skulltulas](https://www.videogameschronicle.com/guide/all-spirit-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #85 of 100 - gs-097 — Statue ground-floor rear** (Spirit Temple; Child; Any)
+- [ ] **Gold Skulltula #90 of 100 - gs-097 — Statue ground-floor rear** (Spirit Temple; Child; Any)
   - Where: Spirit Temple - Statue ground-floor rear.
   - Requires: Boomerang. In the giant-statue chamber, go to the northeast ground-floor corner behind its right side. Collect the gold spider hidden there.
   - [Route r29](walkthrough.md#r29). [VGC: Spirit Temple Skulltulas](https://www.videogameschronicle.com/guide/all-spirit-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #86 of 100 - gs-098 — Child Iron Knuckle hallway** (Spirit Temple; Child; Any)
+- [ ] **Gold Skulltula #91 of 100 - gs-098 — Child Iron Knuckle hallway** (Spirit Temple; Child; Any)
   - Where: Spirit Temple - Child Iron Knuckle hallway.
   - Requires: Boomerang. After the sunlight/block puzzle, enter the hallway before Iron Knuckle. Turn around and Boomerang the spider above the door.
   - [Route r29](walkthrough.md#r29). [VGC: Spirit Temple Skulltulas](https://www.videogameschronicle.com/guide/all-spirit-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-Expected finish: 86/100 tokens, 31/36 heart pieces, 6/8 boss containers, 16 hearts.
+Expected finish: 91/100 tokens, 34/36 heart pieces, 6/8 boss containers, 17 hearts.
 
-## Episode 18: Twinrova Brought Fire and Ice. I Brought a Mirror.
+## Episode 20: Twinrova and the Last Bean Flights
 
-Estimated playtime: 30-45 minutes. Adult Spirit Temple, Mirror Shield, Twinrova and the delayed crater bean reward. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 35-55 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Adult Spirit Temple: Mirror Shield and Twinrova](walkthrough.md#r30)
 
@@ -2111,36 +2257,36 @@ Estimated playtime: 30-45 minutes. Adult Spirit Temple, Mirror Shield, Twinrova 
   - Verification note: Single catalogue-level report; exact fight and its reward are unverified. This record does not establish a complete official grotto count.
   - [Route r30](walkthrough.md#r30). [QuestFern: 36 reported remake grottos](https://questfern.com/oot/guides/secret-grottos/)
 
-- [ ] **Piece of Heart #32 of 36 - hp-034 — Bean-route stone arch** (Desert Colossus; Adult; Any)
+- [ ] **Piece of Heart #35 of 36 - hp-034 — Bean-route stone arch** (Desert Colossus; Adult; Any)
   - Where: Desert Colossus - Bean-route stone arch.
   - Requires: Planted Colossus bean, Requiem of Spirit. Ride the bean planted outside Spirit Temple as a child. Near the route's end, jump onto the stone arch holding the heart piece.
   - [Route r30](walkthrough.md#r30). [Nintendo Life: all remake Heart Pieces](https://www.nintendolife.com/guides/zelda-ocarina-of-time-heart-piece-locations-switch-2)
 
-- [ ] **Gold Skulltula #87 of 100 - gs-094 — Bean-route rock** (Desert Colossus; Adult; Night)
+- [ ] **Gold Skulltula #92 of 100 - gs-094 — Bean-route rock** (Desert Colossus; Adult; Night)
   - Where: Desert Colossus - Bean-route rock.
   - Requires: Planted Colossus bean. Ride the temple-entrance bean at night; step onto the large rock along its route and kill the spider.
   - [Route r30](walkthrough.md#r30). [VGC: Gerudo region Skulltulas](https://www.videogameschronicle.com/guide/all-gerudo-valley-gold-skulltulas-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #88 of 100 - gs-099 — Adult boulder-room Time Block** (Spirit Temple; Adult; Any)
+- [ ] **Gold Skulltula #93 of 100 - gs-099 — Adult boulder-room Time Block** (Spirit Temple; Adult; Any)
   - Where: Spirit Temple - Adult boulder-room Time Block.
   - Requires: Song of Time, Silver Gauntlets, Longshot. In the rolling-boulder silver-rupee room, remove the blue alcove block with Song of Time; retrieve the gold spider behind it.
   - [Route r30](walkthrough.md#r30). [VGC: Spirit Temple Skulltulas](https://www.videogameschronicle.com/guide/all-spirit-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #89 of 100 - gs-100 — Statue Scarecrow balcony** (Spirit Temple; Adult; Any)
+- [ ] **Gold Skulltula #94 of 100 - gs-100 — Statue Scarecrow balcony** (Spirit Temple; Adult; Any)
   - Where: Spirit Temple - Statue Scarecrow balcony.
   - Requires: Scarecrow's Song, Longshot, Silver Gauntlets. From the statue hall's high northwest ledge, summon Pierre above the statue's left side. Longshot across to the final spider.
   - [Route r30](walkthrough.md#r30). [VGC: Spirit Temple Skulltulas](https://www.videogameschronicle.com/guide/all-spirit-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Piece of Heart #33 of 36 - hp-026 — Bean-route high rock** (Death Mountain Crater; Adult; Any)
+- [ ] **Piece of Heart #36 of 36 - hp-026 — Bean-route high rock** (Death Mountain Crater; Adult; Any)
   - Where: Death Mountain Crater - Bean-route high rock.
   - Requires: Planted Crater bean, Goron Tunic. Warp in as a child and plant a bean by the Fire Temple pad. Return as adult; ride it and jump onto the tall central rock.
   - [Route r30](walkthrough.md#r30). [Link Guide: all remake Heart Pieces](https://link-guide.app/en/ocarina-of-time/heart-pieces/)
 
-Expected finish: 89/100 tokens, 33/36 heart pieces, 7/8 boss containers, 18 hearts.
+Expected finish: 94/100 tokens, 36/36 heart pieces, 7/8 boss containers, 19 hearts.
 
-## Episode 19: I Saved the Shadow Temple for Last... Here We Go
+## Episode 21: Shadow Temple: The Last Main Temple
 
-Estimated playtime: 35-55 minutes. The final main temple, Bongo Bongo and the adult regional cleanup circuit; Spirit Temple is already complete. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 35-55 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Shadow Temple: illusions, ferry and Bongo Bongo](walkthrough.md#r25)
 
@@ -2214,92 +2360,37 @@ Estimated playtime: 35-55 minutes. The final main temple, Bongo Bongo and the ad
   - Verification note: Source-listed location; exhaustive Thought total remains disputed.
   - [Route r25](walkthrough.md#r25). [GameClubz: 15 source-listed Fairy Thoughts](https://www.gameclubz.com/zelda-ocarina-of-time-remake-fairy-thoughts/)
 
-- [ ] **Gold Skulltula #90 of 100 - gs-086 — Invisible-scythe side room** (Shadow Temple; Adult; Any)
+- [ ] **Gold Skulltula #95 of 100 - gs-086 — Invisible-scythe side room** (Shadow Temple; Adult; Any)
   - Where: Shadow Temple - Invisible-scythe side room.
   - Requires: Lenses of Truth, Longshot. On B3 follow the invisible-scythe route southeast. Defeat the Like Like and Keese to unlock the side room; collect its spider.
   - [Route r25](walkthrough.md#r25). [VGC: Shadow Temple Skulltulas](https://www.videogameschronicle.com/guide/all-shadow-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #91 of 100 - gs-088 — Falling spike tops** (Shadow Temple; Adult; Any)
+- [ ] **Gold Skulltula #96 of 100 - gs-088 — Falling spike tops** (Shadow Temple; Adult; Any)
   - Where: Shadow Temple - Falling spike tops.
   - Requires: Lenses of Truth, Longshot. Reveal and push the block under the falling spikes. Climb it, circle the upper ledge, and collect the spider atop the traps.
   - [Route r25](walkthrough.md#r25). [VGC: Shadow Temple Skulltulas](https://www.videogameschronicle.com/guide/all-shadow-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #92 of 100 - gs-087 — Fan corridor gap** (Shadow Temple; Adult; Any)
+- [ ] **Gold Skulltula #97 of 100 - gs-087 — Fan corridor gap** (Shadow Temple; Adult; Any)
   - Where: Shadow Temple - Fan corridor gap.
   - Requires: Longshot. In the eastern B3 fan corridor, Hookshot over the gap, then turn around and aim below the platforms for the spider.
   - [Route r25](walkthrough.md#r25). [VGC: Shadow Temple Skulltulas](https://www.videogameschronicle.com/guide/all-shadow-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #93 of 100 - gs-089 — Boat-side Scarecrow ledge** (Shadow Temple; Adult; Any)
+- [ ] **Gold Skulltula #98 of 100 - gs-089 — Boat-side Scarecrow ledge** (Shadow Temple; Adult; Any)
   - Where: Shadow Temple - Boat-side Scarecrow ledge.
   - Requires: Scarecrow's Song, Longshot. Before boarding the ship, move the block on the left to open the shortcut. Summon Pierre and Longshot up to the spider.
   - [Route r25](walkthrough.md#r25). [VGC: Shadow Temple Skulltulas](https://www.videogameschronicle.com/guide/all-shadow-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-- [ ] **Gold Skulltula #94 of 100 - gs-085 — Western skull-pot room** (Shadow Temple; Adult; Any)
+- [ ] **Gold Skulltula #99 of 100 - gs-085 — Western skull-pot room** (Shadow Temple; Adult; Any)
   - Where: Shadow Temple - Western skull-pot room.
   - Requires: Bombs, Longshot. In the far-west room with three skull pots, throw bombs into all three. Collect the gold spider exposed when they break.
   - Verification note: Nintendo Life calls this an octagonal-room floor token; VGC and RPG Site specify breaking all three skull pots. Follow the latter two and inspect the floor afterward.
   - [Route r25](walkthrough.md#r25). [VGC: Shadow Temple Skulltulas](https://www.videogameschronicle.com/guide/all-shadow-temple-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
 
-### [Adult regional circuit: Longshot, Hammer and beans](walkthrough.md#r26)
+Expected finish: 99/100 tokens, 36/36 heart pieces, 8/8 boss containers, 20 hearts.
 
-1. Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern.
+## Episode 22: All Nine Keys in the Proving Grounds
 
-2. Return to Dodongo Cavern for the Scarecrow/high-ledge token and the adult-access remainder listed in the tracker. The Bomb Bag and story reward are already complete; do not replay the boss.
-
-3. Ride the child-planted Lost Woods beans and Graveyard bean for high ledges and their collectibles. Use Longshot from the roof access in Kakariko for the high night token, and speak to the rooftop man if his Heart Piece was deferred.
-
-4. Finish the Kakariko shooting-gallery reward if missed earlier, and use Hammer on red rocks hiding tokens and grottos along Death Mountain. Prefer warp-and-local loops over repeatedly riding across the whole field.
-
-5. At Hyrule Field’s spinning-leaf holes use Song of Storms; in bomb-marked holes bomb the entrance. Open the listed local grotto chests and free any unique cow encounter before riding west to Gerudo Valley. The remote crater and Colossus bean flights remain intentionally scheduled after r29.
-
-6. Visit the ruined castle exterior while an adult: Longshot the token on the ruined building wall now. This makes the full 100-token reward claim in r34 possible before the final-castle story sequence.
-
-- [ ] **adult-mainland-sweep — Adult mainland circuit completed** (Hyrule; Adult; Night for outdoor tokens)
-  - Where: Hyrule - Adult mainland circuit completed.
-  - Requires: No additional item. Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern. Return to Dodongo Cavern for the Scarecrow/high-ledge token and the adult-access remainder listed in the tracker. The Bomb Bag and story reward are already complete; do not replay the boss. Visit the ruined castle exterior while an adult: Longshot the token on the ruined building wall now. This makes the full 100-token reward claim in r34 possible before the final-castle story sequence.
-  - [Route r26](walkthrough.md#r26). [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces) · [ZeldaCentral remake — Nocturne](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/nocturne-of-shadow/) · [ZeldaCentral remake — Maps](https://zeldacentral.com/games/ocarina-of-time-remake/maps/)
-
-- [ ] **grotto-07 — West moat Tektite pool** (Hyrule Field; Adult; Any)
-  - Where: Hyrule Field - West moat Tektite pool.
-  - Requires: Song of Storms, Iron Boots. West of Castle Town, cross the little river to the grass along the north moat bank. Play Storms at its leafy marker. Defeat the Blue Tektite; sink with Iron Boots to break the rupee crates.
-  - Verification note: Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.
-  - [Route r26](walkthrough.md#r26). [Nexzy: West moat Tektite pool](https://www.nexzyapp.com/games/zelda-ocarina-of-time-remake/grotto/grotto-hf-tektite)
-
-- [ ] **Gold Skulltula #95 of 100 - gs-053 — Frozen waterfall ledge** (Zora's Domain; Adult; Night)
-  - Where: Zora's Domain - Frozen waterfall ledge.
-  - Requires: Hookshot. Stand on the former diving-game ledge near King Zora; face the wall above the frozen waterfall and Hookshot its spider.
-  - [Route r26](walkthrough.md#r26). [VGC: Zora region Skulltulas](https://www.videogameschronicle.com/guide/all-zora-river-domain-and-fountain-gold-skulltulas-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Gold Skulltula #96 of 100 - gs-044 — Scarecrow corridor ledge** (Dodongo's Cavern; Adult; Any)
-  - Where: Dodongo's Cavern - Scarecrow corridor ledge.
-  - Requires: Scarecrow's Song, Hookshot. Return to the southeast Baby Dodongo corridor. At the high balcony's summon swirl, play Scarecrow's Song and Hookshot up.
-  - [Route r26](walkthrough.md#r26). [VGC: Dodongo Cavern Skulltulas](https://www.videogameschronicle.com/guide/all-dodongos-cavern-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Gold Skulltula #97 of 100 - gs-035 — Bean clearing ledge** (Lost Woods; Adult; Night)
-  - Where: Lost Woods - Bean clearing ledge.
-  - Requires: Planted Lost Woods bean. Return to the right-left-right-left-left clearing at night. Ride its previously planted bean to the high ledge spider.
-  - [Route r26](walkthrough.md#r26). [VGC: Kokiri Forest, Lost Woods and Sacred Grove Skulltulas](https://www.videogameschronicle.com/guide/all-kokiri-forest-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-- [ ] **Piece of Heart #34 of 36 - hp-010 — Bean-raised platform** (Graveyard; Adult; Any)
-  - Where: Graveyard - Bean-raised platform.
-  - Requires: Planted Graveyard bean. Ride the bean planted on the graveyard's west side in childhood. Step onto the raised stone platform and collect the piece.
-  - [Route r26](walkthrough.md#r26). [QuestFern: all remake Heart Pieces](https://questfern.com/oot/guides/heart-pieces/)
-
-- [ ] **Gold Skulltula #98 of 100 - gs-019 — Cliff beside Impa's roof** (Kakariko Village; Adult; Night)
-  - Where: Kakariko Village - Cliff beside Impa's roof.
-  - Requires: Hookshot. Hookshot the vines left of Impa's house, jump onto its roof, then Hookshot the spider on the adjoining cliff.
-  - [Route r26](walkthrough.md#r26). [Nintendo Life: all remake Gold Skulltulas](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2)
-
-- [ ] **Gold Skulltula #99 of 100 - gs-061 — Ruined building wall** (Ganon's Castle Exterior; Adult; Night)
-  - Where: Ganon's Castle Exterior - Ruined building wall.
-  - Requires: Hookshot. At night enter the former castle grounds. Take the right-hand path; face back toward the ruined building and Hookshot its spider.
-  - [Route r26](walkthrough.md#r26). [VGC: Castle Skulltulas](https://www.videogameschronicle.com/guide/all-hyrule-castle-gold-skulltula-locations-in-zelda-ocarina-of-time-switch-2/)
-
-Expected finish: 99/100 tokens, 34/36 heart pieces, 8/8 boss containers, 19 hearts.
-
-## Episode 20: Nine Keys Stand Between Me and the Ice Arrows
-
-Estimated playtime: 20-35 minutes. All nine keys, Ice Arrows and the complete Proving Grounds chest sweep. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 30-50 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Gerudo Proving Grounds: all keys and chests](walkthrough.md#r31)
 
@@ -2332,48 +2423,11 @@ Estimated playtime: 20-35 minutes. All nine keys, Ice Arrows and the complete Pr
   - Requires: No additional item. Pay the 30-rupee entry fee after Spirit Temple. Shoot the entrance eye above the stairs for the small rupee chest; take the left door and defeat Stalfos for key 1. Gather the boulder room’s five Silver Crystals: two low corners, two over the centre using the ceiling target from the high ledge, and one beside the exit. In Wolfos room defeat the wolves for a rupee chest, push the giant block and Lens its hidden eye to enter the Like Like room. Open all four Like Like-room chests: enemy-clear rupees, bombs behind the cracked wall, Seed from its eye switch and Lens-visible key 2 on the side ledge. Back in Wolfos room Lens the passage over the fake door and Hookshot up. In the hammer-block room defeat enemies for arrows, hammer the wall blocks to find the floor switch and take key 5 from the flame chest. In lava Silver Crystals room collect all five with Hover Boots and Hookshot, hitting the switch for the flame-protected one. Use Song of Time to reach the side entrance to the maze: take key 6 and the accessible Bombchu/arrow chests without wasting keys on right-hand locks. Enter the central maze. Unlock left first; Lens the false ceiling, climb its fence and take key 9. Follow the left chain of locks for Ice Arrows and open its exit switch. With all nine keys, open the remaining maze locks and all rupee/ammunition chests before leaving.
   - [Route r31](walkthrough.md#r31). [Nintendo Life — Proving](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gerudo-training-grounds-walkthrough-switch-2) · [VGC — remake Proving Grounds](https://www.videogameschronicle.com/guide/zelda-oot-remake-full-gerudo-proving-grounds-walkthrough/) · [ZeldaCentral remake — Proving](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/gerudo-proving-grounds/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
-Expected finish: 99/100 tokens, 34/36 heart pieces, 8/8 boss containers, 19 hearts.
+Expected finish: 99/100 tokens, 36/36 heart pieces, 8/8 boss containers, 20 hearts.
 
-## Episode 21: Epona Carries This 100% Run
+## Episode 23: Final Chests, Tokens and Inventory Audit
 
-Estimated playtime: 15-30 minutes. Both horseback archery prizes, Malon race and cow verification; retries can extend this. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
-
-### [Horseback archery and Malon’s obstacle course](walkthrough.md#r32)
-
-1. At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited.
-
-2. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver.
-
-3. At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house.
-
-4. Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded.
-
-- [ ] **quiver-archery — Biggest Quiver: 50 arrows** (Gerudo Fortress; Adult; Day)
-  - Where: Gerudo Fortress - Gerudo Fortress: horseback archery range.
-  - Requires: No additional item. After freeing the carpenters and gaining access, ride Epona to the horseback archery range. Aim for at least 1,500 points; claim the Heart Piece and repeat for the quiver if necessary. Verify the 50-arrow capacity in the reward dialogue. Exact remake prize thresholds are disputed; see the section warning.
-  - [Route r32](walkthrough.md#r32). [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Minigames](https://questfern.com/oot/guides/side-quests/) · [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces)
-
-- [ ] **cow-link-house — Lon Lon cow in Link’s house** (Gerudo Fortress; Adult; Day)
-  - Where: Gerudo Fortress - Lon Lon cow in Link’s house.
-  - Requires: No additional item. At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house. Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded.
-  - [Route r32](walkthrough.md#r32). [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Minigames](https://questfern.com/oot/guides/side-quests/) · [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces)
-
-- [ ] **archery-rewards — Both unique horseback archery rewards** (Gerudo Fortress; Adult; Day)
-  - Where: Gerudo Fortress - Both unique horseback archery rewards.
-  - Requires: No additional item. At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver. At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house. Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded.
-  - [Route r32](walkthrough.md#r32). [ZeldaCentral remake — Upgrades](https://zeldacentral.com/games/ocarina-of-time-remake/equipment-upgrades/) · [QuestFern remake — Minigames](https://questfern.com/oot/guides/side-quests/) · [Nintendo Life — Epona](https://www.nintendolife.com/guides/zelda-ocarina-of-time-horse-epona-how-to-get-switch-2) · [RPG Site — remake minimalist 100% route](https://www.rpgsite.net/guide/21671-the-legend-zelda-ocarina-time-remake-minimalist-100-walkthrough-all-items-gold-skulltula-tokens-heart-pieces)
-
-- [ ] **Piece of Heart #35 of 36 - hp-033 — Horseback archery prize** (Gerudo Fortress; Adult; Day)
-  - Where: Gerudo Fortress - Horseback archery prize.
-  - Requires: Gerudo Token, Epona, Fairy Bow. Enter horseback archery with Epona after gaining Gerudo access. Shoot pots and bullseyes; target 1000 points for the heart-piece reward.
-  - Verification note: Threshold disputed (700/750/1000); 1000 clears all reported figures. Ask the attendant.
-  - [Route r32](walkthrough.md#r32). [Link Guide: all remake Heart Pieces](https://link-guide.app/en/ocarina-of-time/heart-pieces/)
-
-Expected finish: 99/100 tokens, 35/36 heart pieces, 8/8 boss containers, 19 hearts.
-
-## Episode 22: 100 Skulltulas Later... What Am I Still Missing?
-
-Estimated playtime: 15-45 minutes. Assumes earlier episode pickups are checked. Missing dungeon chests and remote rewards determine the length. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 20-40 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Dungeon and chest audit before the finale](walkthrough.md#r33)
 
@@ -2415,30 +2469,10 @@ Estimated playtime: 15-45 minutes. Assumes earlier episode pickups are checked. 
 
 4. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.
 
-- [ ] **echo-gem — Echo Gem** (Kakariko Village; Either; Any)
-  - Where: Kakariko Village - Echo Gem.
-  - Requires: No additional item. Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.
-  - [Route r34](walkthrough.md#r34). [Nintendo Life — Skull Rewards](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2) · [ZeldaCentral remake — Checklist](https://zeldacentral.com/games/ocarina-of-time-remake/100-completion-checklist/)
-
-- [ ] **giant-wallet — Giant’s Wallet: 1,000 rupees** (Kakariko Village; Either; Any)
-  - Where: Kakariko Village - Kakariko Village: House of Skulltula.
-  - Requires: No additional item. Enter the House of Skulltula after collecting 30 different Gold Skulltula tokens. Speak to the restored family member for the Giant's Wallet, raising this remake route's capacity to 1,000 rupees. Claim immediately on any visit after reaching 30; do not wait for the final audit if needed sooner.
-  - [Route r34](walkthrough.md#r34). [Nintendo Life — Skull Rewards](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2) · [ZeldaCentral remake — Checklist](https://zeldacentral.com/games/ocarina-of-time-remake/100-completion-checklist/)
-
-- [ ] **skulltula-bombchus — 40-token Bombchu reward** (Kakariko Village; Either; Any)
-  - Where: Kakariko Village - 40-token Bombchu reward.
-  - Requires: No additional item. Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. After all 100 distinct tokens are collected, speak to the restored father for the final rupee reward. Leave 200 rupees of wallet space before taking a Gold Rupee; spending excess money before the reward avoids wasting it. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.
-  - [Route r34](walkthrough.md#r34). [Nintendo Life — Skull Rewards](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2) · [ZeldaCentral remake — Checklist](https://zeldacentral.com/games/ocarina-of-time-remake/100-completion-checklist/)
-
 - [ ] **skulltula-family — 100-token family restoration and final reward** (Kakariko Village; Either; Any)
   - Where: Kakariko Village - 100-token family restoration and final reward.
   - Requires: No additional item. After all 100 distinct tokens are collected, speak to the restored father for the final rupee reward. Leave 200 rupees of wallet space before taking a Gold Rupee; spending excess money before the reward avoids wasting it.
   - [Route r34](walkthrough.md#r34). [Nintendo Life — Skull Rewards](https://www.nintendolife.com/guides/zelda-ocarina-of-time-gold-skulltula-locations-rewards-switch-2) · [ZeldaCentral remake — Checklist](https://zeldacentral.com/games/ocarina-of-time-remake/100-completion-checklist/)
-
-- [ ] **Piece of Heart #36 of 36 - hp-007 — 50-token reward** (Kakariko Village; Either; Any)
-  - Where: Kakariko Village - 50-token reward.
-  - Requires: 50 Gold Skulltula Tokens. At 50 collected tokens, enter the House of Skulltula and speak to the last freed son for the heart piece.
-  - [Route r34](walkthrough.md#r34). [QuestFern: all remake Heart Pieces](https://questfern.com/oot/guides/heart-pieces/)
 
 ### [Final cleanup: permanent rewards and optional encounters](walkthrough.md#r35)
 
@@ -2459,9 +2493,9 @@ Estimated playtime: 15-45 minutes. Assumes earlier episode pickups are checked. 
 
 Expected finish: 100/100 tokens, 36/36 heart pieces, 8/8 boss containers, 20 hearts.
 
-## Episode 23: Light Arrows, Golden Gauntlets... Time to Storm the Castle
+## Episode 24: Castle Trials and Doubled Defence
 
-Estimated playtime: 15-25 minutes. Story scenes, Shadow Barrier, Golden Gauntlets and the final Great Fairy detour. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
+Estimated playtime: 45-70 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Light and Darkness: Light Arrows and castle approach](walkthrough.md#r36)
 
@@ -2521,12 +2555,6 @@ Estimated playtime: 15-25 minutes. Story scenes, Shadow Barrier, Golden Gauntlet
   - Requires: No additional item. Enter the fountain, play Zelda’s Lullaby and pay 500 rupees for doubled defence. Check the white borders on the heart meter as evidence of the permanent enhancement. Return across the bridge to the castle hub. All six Great Fairy rewards should now be acquired: Din’s Fire/magic, enhanced spin, Farore’s Wind, double magic, Nayru’s Love and doubled defence.
   - [Route r38](walkthrough.md#r38). [Nintendo Life — Fairies](https://www.nintendolife.com/guides/zelda-ocarina-of-time-great-fairy-fountain-locations-all-switch-2) · [QuestFern remake — Fairies](https://questfern.com/oot/guides/great-fairy-fountains/) · [Nintendo Life — Castle Final](https://www.nintendolife.com/guides/zelda-ocarina-of-time-inside-ganondorfs-castle-walkthrough-final-dungeon-last-boss-switch-2) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
 
-Expected finish: 100/100 tokens, 36/36 heart pieces, 8/8 boss containers, 20 hearts.
-
-## Episode 24: Every Temple Led Here: The Final Fight With Ganon
-
-Estimated playtime: 35-50 minutes. Remaining five barriers, tower battles, both final bosses, escape and ending scenes. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
-
 ### [Ganondorf’s Castle: the other five barriers](walkthrough.md#r39)
 
 1. Spirit trial: bomb Beamos and collect all five Silver Crystals, using the ceiling target for the airborne one and moving Armos to clear the spike paths. Clear the next slugs for the Seed chest. Run a Bombchu through the wall’s high gap to its switch. Burn the ceiling cover with a Fire Arrow and reflect the shaft onto the sun left of the entrance; other suns summon Wallmasters. Light Arrow the core.
@@ -2570,6 +2598,12 @@ Estimated playtime: 35-50 minutes. Remaining five barriers, tower battles, both 
   - Where: Ganondorf’s Castle - Castle trial chest sweep.
   - Requires: No additional item. Spirit trial: bomb Beamos and collect all five Silver Crystals, using the ceiling target for the airborne one and moving Armos to clear the spike paths. Clear the next slugs for the Seed chest. Run a Bombchu through the wall’s high gap to its switch. Burn the ceiling cover with a Fire Arrow and reflect the shaft onto the sun left of the entrance; other suns summon Wallmasters. Light Arrow the core. Light trial: lift its entrance block. Lens and clear the invisible spider/Keese; open every small chest, including traps, and the enemy-clear rupee chest. In the next room play Lullaby for its rupee chest, then Lens the hidden left chest for the required key. Unlock, collect five boulder-room Silver Crystals with the central ceiling target and alcoves, Lens the false final passage and dispel the core. Water trial: defeat Freezards, open both first-room chests including the trap, bottle Blue Fire and thaw the exit. In the timed block room push the far block against its rock and into the hole; slide the other over the filled hole toward the ledge. Climb, thaw the red ice, hammer the rusty switch and enter to dispel the core. Forest trial: defeat Wolfos for the arrow chest; light the lower torch circle with Din’s Fire and the high door torch with Fire Arrow. In the fan room use Hover Boots and Time Blocks to gather the five Silver Crystals; the end-left switch reveals a post for the high rupee. Clear Beamos if it obstructs aiming, reach the door and dispel the final core.
   - [Route r39](walkthrough.md#r39). [Nintendo Life — Castle Final](https://www.nintendolife.com/guides/zelda-ocarina-of-time-inside-ganondorfs-castle-walkthrough-final-dungeon-last-boss-switch-2) · [ZeldaCentral remake — Castle](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ganondorfs-castle/) · [QuestFern remake — Castle](https://questfern.com/oot/guides/ganons-castle-walkthrough/) · [ZeldaSpeedRuns — remake differences](https://www.zsr.gg/oot2026/general/remake-changes)
+
+Expected finish: 100/100 tokens, 36/36 heart pieces, 8/8 boss containers, 20 hearts.
+
+## Episode 25: Ganon and the Hall of Fallen Foes
+
+Estimated playtime: 60-100 minutes. Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Tower, Ganondorf, escape and Ganon](walkthrough.md#r40)
 
@@ -2615,12 +2649,6 @@ Estimated playtime: 35-50 minutes. Remaining five barriers, tower battles, both 
   - Where: Ganondorf’s Castle - Ganon defeated and ending watched.
   - Requires: No additional item. Before the boss door, make a manual save. This begins the finale sequence; perform unresolved overworld checks first if you want them finished before the ending. Against Ganondorf remain on the outer floor, volley his energy ball with sword swings until it hits, then shoot Light Arrow and close in for sword damage. Later he forces you onto an outer corner: dodge the other projectiles, win the next volley, stun with Light Arrow and Hookshot the climbable wall beneath him to reach melee range. Follow Zelda closely down the collapsing tower. Defeat the Stalfos on the escape route; let Zelda stun the ReDeads near the end. Exit for Ganon. Bait a blade swing and circle to his tail as it sticks. Break the tail crystal with the Hammer or Biggoron Sword. Recover the Master Sword, strike the exposed glowing weak points and keep moving through the lightning. Save arrows and magic for the last opening. When Zelda exposes the forehead eye, hit it with Light Arrows until Ganon staggers. Move to his face and use the Master Sword for the finish. Watch the ending and return to your saved adventure for r41. Do not assume the ending creates an explorable child-era postgame or preserves the final scene as your current world position.
   - [Route r40](walkthrough.md#r40). [Nintendo Life — Castle Final](https://www.nintendolife.com/guides/zelda-ocarina-of-time-inside-ganondorfs-castle-walkthrough-final-dungeon-last-boss-switch-2) · [ZeldaCentral remake — Final](https://zeldacentral.com/games/ocarina-of-time-remake/walkthrough/ganondorf-and-ganon/) · [QuestFern remake — Castle](https://questfern.com/oot/guides/ganons-castle-walkthrough/)
-
-Expected finish: 100/100 tokens, 36/36 heart pieces, 8/8 boss containers, 20 hearts.
-
-## Episode 25: I Beat Ganon. Now Every Boss Wants a Rematch.
-
-Estimated playtime: 60-150 minutes. Optional Hall audit, individual rematches and all three gauntlets. Assumes most statues are already earned; split across sessions if needed. Experienced-player estimate based on your 9-15-hour OG/3DS 100% pace, including listed pickups. Unfamiliar remake changes, reading, commentary and breaks add time. This is gameplay/recording time, not edited video length.
 
 ### [Hall of Fallen Foes and optional completion records](walkthrough.md#r41)
 

@@ -77,6 +77,7 @@ window.GUIDE = {
     "researchDate": "2026-11-23",
     "standard": [
       "For the native Nintendo Switch 2 remake released November 5, 2026. Research date: November 23, 2026. Nintendo's latest listed update at research time is 1.1.1 (November 5); it adds ZELDA NOTES support and fixes unspecified issues. Check your title-screen version after updating. This companion is independent of Nintendo.",
+      "Sidequests first: finish every currently reachable listed reward before the next main dungeon. Ice Cavern is completed before Forest Temple to unlock Blue Fire, both adult tunics, Iron Boots and the early Biggoron trade. The route uses ordinary item access, without glitches or entering later main temples just to borrow their tools. Revisit the overworld as soon as the Bow, Hammer, Longshot or age travel unlocks more rewards.",
       "Remake-specific sources confirm 100 Gold Skulltulas, 36 Pieces of Heart, eight boss Heart Containers and five bottles. Expected maximum hearts = 3 starting hearts + 8 containers + floor(36/4) = 20. Songs include the player-composed Scarecrow Song, for 13 in this checklist. Earlier-version collectible routes are not interchangeable with this remake.",
       "Core progress includes individual permanent collectibles, inventory and upgrades, story rewards, named quests, unique minigame rewards, and Hall clear rewards. Each unique core objective has equal weight: checked core IDs / all core IDs × 100, rounded to a whole percent. Shared objectives use the same ID in every view. Browser checks are self-reported and never inspect a game save. Chest sweeps, aggregate audits, temporary objects and duplicate activity reminders are additional checks, outside the core denominator.",
       "This checklist percentage describes the published objectives only. It is not proof that your game is exhaustive. Known research conflicts and incomplete manifests are disclosed under Sources and Version Information and relevant route steps; a fully checked list cannot resolve those gaps. Expected totals follow the route; actual totals count only checked IDs, without assuming that you remembered to mark associated rewards.",
@@ -405,7 +406,7 @@ window.GUIDE = {
         "In the east Potion Shop accept the borrowed bottle, catch the shop’s crawling bug, and show it to the merchant. You keep the bottle, with Red Potion: this is the remake’s additional bottle.",
         "Talk to Malon in the market and then by the castle approach to receive the Weird Egg. Climb the vines behind her and bypass the gate along the upper path. Stay outside the guards’ view; cross the moat and use the hatched Cucco to wake Talon at the crates.",
         "Move the milk crates to reach the crawlspace. Cross the garden using hedges and moving guards as cover. Speak to Zelda, accept her Letter, then follow Impa to learn Zelda’s Lullaby.",
-        "Before departing at night, bring the white dog near the market stalls to its owner in the back alley for the associated Heart Piece. Do the daytime shooting game in r09 with the ranch visit."
+        "Before departing at night, bring the white dog near the market stalls to its owner in the back alley for the associated Heart Piece. Do the daytime shooting game in r45 with the ranch visit."
       ],
       "details": [
         {
@@ -528,7 +529,7 @@ window.GUIDE = {
         "From Kokiri Forest climb the northwest ledge and vines into the Lost Woods. At the first right, hit the hanging target’s centre three times; every shot must score 100. This grants a seed-capacity upgrade. Drop down and copy the Skull Kids’ increasingly long music phrases for their Heart Piece.",
         "From the forest entrance, follow right, left, right, left, straight, left, right to the Sacred Grove. Defeat the Wolfos, work through the hedge maze, and meet Saria at the far steps for Saria’s Song.",
         "Return to the Lost Woods entrance and take the first left. Play Saria’s Song for the lone Skull Kid’s Heart Piece. Continue left to the bridge overlook and defeat the Business Scrub by reflecting its seed; buy the stick-capacity upgrade for 40 rupees.",
-        "Keep a bottled bug for the soil patches listed with this visit. The Forest Stage mask rewards wait until r12, when the mask circuit and Boomerang pickups can be combined."
+        "Keep a bottled bug for the soil patches listed with this visit. The Forest Stage mask rewards follow in the post-bomb circuit once the mask chain is available."
       ],
       "details": [],
       "warnings": [
@@ -773,7 +774,7 @@ window.GUIDE = {
         "rpg-route"
       ],
       "dungeon": false,
-      "next": "r07",
+      "next": "r45",
       "start": "Death Mountain: Goron City",
       "number": 6,
       "objectiveIds": [
@@ -786,6 +787,108 @@ window.GUIDE = {
         "hp": 7,
         "boss": 1,
         "hearts": 5
+      },
+      "episode": "ep03",
+      "episodeNumber": 3
+    },
+    {
+      "id": "r45",
+      "title": "Before Dodongo: ranch, masks, fishing and valley hearts",
+      "region": "Hyrule",
+      "age": "Child",
+      "time": "Day for games; night for ranch tree if needed",
+      "requires": [
+        "Fairy Ocarina",
+        "Rupees",
+        "Bottle"
+      ],
+      "steps": [
+        "Before entering Dodongo Cavern, visit Lon Lon Ranch: learn Epona’s Song from Malon and win Talon’s Super Cucco game for the milk bottle. Take the storage-building crawlspace Heart Piece and roll into the ranch tree for its token.",
+        "Win Castle Town’s daytime Shooting Gallery for the next seed bag. Start the mask chain: sell Keaton Mask to Kakariko’s mountain gate guard, repay the shop and borrow Skull Mask. Keep it for the Forest Stage after the bomb route.",
+        "Walk through Hyrule Field to Lake Hylia and win the child fishing Heart Piece. In Gerudo Valley carry a Cucco down to both canyon Heart Pieces and release bugs into the cow-bank soil for its token. Plant that bean once the river seller becomes accessible after bombs.",
+        "Return to the already-open Dodongo Cavern entrance with these rewards checked. Bombchu Bowling, the bomb-grotto nut upgrade and bomb-blocked Great Fairies follow immediately after obtaining bombs."
+      ],
+      "details": [],
+      "warnings": [],
+      "rewards": [
+        {
+          "id": "bottle-talon",
+          "type": "bottle",
+          "name": "Talon’s milk bottle",
+          "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
+          "route": "r45",
+          "sources": [
+            "nl-epona",
+            "zc-minigames",
+            "vgc-bottles"
+          ],
+          "core": true
+        },
+        {
+          "id": "epona-song",
+          "type": "song",
+          "name": "Epona’s Song",
+          "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
+          "route": "r45",
+          "sources": [
+            "nl-epona",
+            "zc-minigames",
+            "vgc-bottles"
+          ],
+          "core": true
+        },
+        {
+          "id": "seed-bag-2",
+          "type": "upgrade",
+          "name": "Second Deku Seed Bag upgrade: 50",
+          "instructions": "In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.",
+          "route": "r45",
+          "sources": [
+            "nl-epona",
+            "zc-minigames",
+            "vgc-bottles"
+          ],
+          "core": true
+        },
+        {
+          "id": "mask-keaton",
+          "type": "mask",
+          "name": "Keaton Mask traded",
+          "instructions": "Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r09.",
+          "route": "r45",
+          "sources": [
+            "nl-epona",
+            "zc-minigames",
+            "vgc-bottles"
+          ],
+          "core": true
+        }
+      ],
+      "sources": [
+        "nl-epona",
+        "rpg-route"
+      ],
+      "dungeon": false,
+      "start": "Hyrule: child sidequests before Dodongo",
+      "next": "r07",
+      "number": 7,
+      "objectiveIds": [
+        "bottle-talon",
+        "epona-song",
+        "seed-bag-2",
+        "mask-keaton",
+        "hp-001",
+        "gs-024",
+        "hp-019",
+        "hp-020",
+        "hp-021",
+        "gs-025"
+      ],
+      "expected": {
+        "gs": 19,
+        "hp": 11,
+        "boss": 1,
+        "hearts": 6
       },
       "episode": "ep03",
       "episodeNumber": 3
@@ -907,7 +1010,7 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 7,
+      "number": 8,
       "objectiveIds": [
         "bomb-bag",
         "map-dodongo",
@@ -921,10 +1024,10 @@ window.GUIDE = {
         "gs-043"
       ],
       "expected": {
-        "gs": 21,
-        "hp": 7,
+        "gs": 23,
+        "hp": 11,
         "boss": 2,
-        "hearts": 6
+        "hearts": 7
       },
       "episode": "ep04",
       "episodeNumber": 4
@@ -943,7 +1046,7 @@ window.GUIDE = {
       "steps": [
         "From the trail junction bomb the boulders toward the summit. Equip the Hylian Shield against the falling-rock eruption, kill wall spiders with the Slingshot and climb in stages.",
         "Bomb the summit fountain entrance. Play Zelda’s Lullaby on its Triforce and pay the remake’s 25-rupee offering: receive the magic meter and Din’s Fire.",
-        "Quickly enter the crater only for its entrance-crate token if you want it now; leave the wall Heart Piece until r29 when the route has more hearts and a planned return. The remake applies heat damage after a grace period rather than the N64 countdown; healing can extend survival, but this route avoids unnecessary early exposure.",
+        "Enter the crater for its entrance-crate token, then take the listed Heart Piece rewards in this visit. The crater wall/net Heart Piece is scheduled with the adult tunic and Hookshot before Forest Temple; the remote bean flight waits for the child crater planting.",
         "The owl offers transport down to Kakariko. Use it if returning to the village; otherwise descend normally to finish any trail token. Keep the remaining fountain upgrades for their nearby route visits."
       ],
       "details": [],
@@ -986,7 +1089,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r09",
       "start": "Death Mountain: Death Mountain summit",
-      "number": 8,
+      "number": 9,
       "objectiveIds": [
         "magic-meter",
         "dins-fire",
@@ -1000,76 +1103,36 @@ window.GUIDE = {
         "hp-004"
       ],
       "expected": {
-        "gs": 25,
-        "hp": 9,
+        "gs": 27,
+        "hp": 13,
         "boss": 2,
-        "hearts": 7
+        "hearts": 8
       },
       "episode": "ep04",
       "episodeNumber": 4
     },
     {
       "id": "r09",
-      "title": "Ranch and Market: Epona’s Song and child games",
+      "title": "Before Jabu: Bombchu prizes and bomb-unlocked upgrades",
       "region": "Lon Lon Ranch",
       "age": "Child",
       "time": "Day; night for ranch tokens",
       "requires": [
-        "Fairy Ocarina",
         "Bomb Bag",
-        "Rupees"
+        "Rupees",
+        "Skull Mask"
       ],
       "steps": [
-        "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
-        "At the southwest ruined building move the crates to uncover the crawlspace and take its Heart Piece. Roll into the tree behind the ranch house for its token. Defer high exterior night tokens to the Boomerang sweep in r12.",
-        "In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.",
         "At Castle Town’s red-door Bombchu Bowling Alley pay 10 rupees per round. Clear all three lane targets using your ten Bombchus; steer toward the glowing target and wait for obstructing Cuccos to move before releasing. The remake’s unique prizes follow successive wins: Bombchus, Bomb Bag, then Heart Piece. Budget at least 30 rupees plus retries. Do not use the old random prize-cycle instructions.",
-        "Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r12."
+        "The ranch bottle, song, child fishing prize, valley hearts and shooting-gallery upgrade were obtained before Dodongo. Complete remaining bomb-unlocked side content now.",
+        "Before Jabu-Jabu, claim the 50-rupee Castle fountain spin upgrade, the Bomb Bag upgrade from the rolling Goron and the bomb-grotto nut upgrade outside the Sacred Grove. Complete the child fishing prize and both Cucco-access Gerudo Valley Heart Pieces now; bug the valley soil before planting.",
+        "Wear Skull Mask at the Lost Woods Forest Stage for the stick-capacity upgrade, then sell it to the first-left Skull Kid. Repay the shop, borrow Spooky Mask and sell it to the Graveyard child by day. Repay and borrow Bunny Hood; its Running Man sale waits until all three Stones."
       ],
       "details": [],
       "warnings": [
         "Bowling prize order and repeat attempts vary. Claim each unique reward once. The Skull Mask must be borrowed again if you sell it before showing the Forest Stage."
       ],
       "rewards": [
-        {
-          "id": "bottle-talon",
-          "type": "bottle",
-          "name": "Talon’s milk bottle",
-          "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
-          "route": "r09",
-          "sources": [
-            "nl-epona",
-            "zc-minigames",
-            "vgc-bottles"
-          ],
-          "core": true
-        },
-        {
-          "id": "epona-song",
-          "type": "song",
-          "name": "Epona’s Song",
-          "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
-          "route": "r09",
-          "sources": [
-            "nl-epona",
-            "zc-minigames",
-            "vgc-bottles"
-          ],
-          "core": true
-        },
-        {
-          "id": "seed-bag-2",
-          "type": "upgrade",
-          "name": "Second Deku Seed Bag upgrade: 50",
-          "instructions": "In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.",
-          "route": "r09",
-          "sources": [
-            "nl-epona",
-            "zc-minigames",
-            "vgc-bottles"
-          ],
-          "core": true
-        },
         {
           "id": "bomb-bag-bowling",
           "type": "upgrade",
@@ -1097,15 +1160,95 @@ window.GUIDE = {
           "core": true
         },
         {
-          "id": "mask-keaton",
-          "type": "mask",
-          "name": "Keaton Mask traded",
-          "instructions": "Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r12.",
+          "id": "magic-spin",
+          "type": "upgrade",
+          "name": "Enhanced magical spin attack",
+          "instructions": "Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible.",
           "route": "r09",
           "sources": [
-            "nl-epona",
-            "zc-minigames",
-            "vgc-bottles"
+            "nl-masks",
+            "nl-fairies",
+            "zc-upgrades",
+            "qf-beans",
+            "zsr-remake"
+          ],
+          "core": true
+        },
+        {
+          "id": "nut-bag-1",
+          "type": "upgrade",
+          "name": "Business Scrub nut capacity upgrade",
+          "instructions": "Bring bombs as a child. Bomb the boulder just outside the Sacred Grove entrance and enter the revealed grotto. Deflect the upgrade-selling Business Scrub's shot and buy its nut-capacity upgrade. Claim this before the Mask of Truth reward in this route.",
+          "route": "r09",
+          "sources": [
+            "nl-masks",
+            "nl-fairies",
+            "zc-upgrades",
+            "qf-beans",
+            "zsr-remake"
+          ],
+          "core": true,
+          "sublocation": "Lost Woods: grotto outside Sacred Grove"
+        },
+        {
+          "id": "bomb-bag-goron",
+          "type": "upgrade",
+          "name": "Rolling Goron Bomb Bag upgrade: 40 final",
+          "instructions": "Return as a child with bombs. Find the large rolling Goron and time a bomb to stop him inside his tunnel; speak to him for the Bomb Bag upgrade. After the Bowling upgrade, this finishes the route's 40-bomb capacity.",
+          "route": "r09",
+          "sources": [
+            "nl-masks",
+            "nl-fairies",
+            "zc-upgrades",
+            "qf-beans",
+            "zsr-remake"
+          ],
+          "core": true,
+          "sublocation": "Goron City: rolling Goron tunnel"
+        },
+        {
+          "id": "stick-bag-2",
+          "type": "upgrade",
+          "name": "Forest Stage stick capacity upgrade: 30",
+          "instructions": "As a child, enter Lost Woods from Kokiri Forest and take right, left, right, left, left. Drop into the butterfly-marked Forest Stage hole. Wear the Skull Mask before selling it to Skull Kid; approach the leader to claim the stick upgrade to 30. If already sold, borrow the mask again.",
+          "route": "r09",
+          "sources": [
+            "nl-masks",
+            "nl-fairies",
+            "zc-upgrades",
+            "qf-beans",
+            "zsr-remake"
+          ],
+          "core": true,
+          "sublocation": "Lost Woods: Forest Stage"
+        },
+        {
+          "id": "mask-skull",
+          "type": "mask",
+          "name": "Skull Mask traded",
+          "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
+          "route": "r09",
+          "sources": [
+            "nl-masks",
+            "nl-fairies",
+            "zc-upgrades",
+            "qf-beans",
+            "zsr-remake"
+          ],
+          "core": true
+        },
+        {
+          "id": "mask-spooky",
+          "type": "mask",
+          "name": "Spooky Mask traded",
+          "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
+          "route": "r09",
+          "sources": [
+            "nl-masks",
+            "nl-fairies",
+            "zc-upgrades",
+            "qf-beans",
+            "zsr-remake"
           ],
           "core": true
         }
@@ -1118,25 +1261,25 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r10",
       "start": "Lon Lon Ranch: Ranch and Market",
-      "number": 9,
+      "number": 10,
       "objectiveIds": [
-        "bottle-talon",
-        "epona-song",
-        "seed-bag-2",
         "bomb-bag-bowling",
         "bombchus",
-        "mask-keaton",
+        "magic-spin",
+        "nut-bag-1",
+        "bomb-bag-goron",
+        "stick-bag-2",
+        "mask-skull",
+        "mask-spooky",
         "thought-02",
         "thought-03",
-        "hp-001",
-        "gs-024",
         "hp-031"
       ],
       "expected": {
-        "gs": 26,
-        "hp": 11,
+        "gs": 27,
+        "hp": 14,
         "boss": 2,
-        "hearts": 7
+        "hearts": 8
       },
       "episode": "ep05",
       "episodeNumber": 5
@@ -1155,9 +1298,9 @@ window.GUIDE = {
       "steps": [
         "Bomb the river entrance rocks. Buy Magic Beans from the seated seller; prices rise with each purchase, so buy the beans needed for the current soil stops and the coming cleanup instead of emptying the wallet indiscriminately. Use a Cucco to reach the river’s elevated Heart Pieces.",
         "At the waterfall stand on the Triforce platform and play Zelda’s Lullaby. In the Domain climb to King Zora and pay the diving-game Zora. Jump from the waterfall and gather all marked rupees underwater for the Silver Scale.",
-        "Dive into the underwater tunnel opposite the Domain waterfall to Lake Hylia. With the scale, collect the submerged bottle containing Ruto’s Letter. Plant a bean outside the Lakeside Laboratory and visit the scarecrows: compose a memorable eight-note tune with Bonooru and record it exactly for the adult return.",
+        "Dive into the underwater tunnel opposite the Domain waterfall to Lake Hylia. With the scale, collect the submerged bottle containing Ruto’s Letter. Plant a bean outside the Lakeside Laboratory and visit the scarecrows: compose a memorable eight-note tune with Bonooru and record it exactly for the adult return. Release bugs before planting, and also plant the Zora River soil now for its adult flight.",
         "Return through the tunnel, show the letter to King Zora, and keep the emptied bottle. Light the Domain’s torch chain, ending behind the waterfall, for its Heart Piece; put away the stick between torches when necessary.",
-        "Catch a small fish in a bottle near the Domain shallows. Pass the king into Zora Fountain; offer the fish in front of Jabu-Jabu to enter. The nearby fountain and outdoor tokens are combined with the post-dungeon visit."
+        "Before entering Jabu-Jabu, visit the southeastern fountain wall for Farore’s Wind (bombs, Lullaby and 100 rupees). Finish the attached outdoor Heart Pieces and soil tokens, then bottle a fish in the Domain shallows and offer it at Jabu-Jabu’s mouth."
       ],
       "details": [],
       "warnings": [],
@@ -1213,6 +1356,21 @@ window.GUIDE = {
             "qf-beans"
           ],
           "core": true
+        },
+        {
+          "id": "farore-wind",
+          "type": "item",
+          "name": "Farore’s Wind",
+          "instructions": "Before offering the fish to Jabu-Jabu, bomb the southeastern fountain wall, play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind.",
+          "route": "r10",
+          "sources": [
+            "nl-masks",
+            "nl-fairies",
+            "zc-upgrades",
+            "qf-beans",
+            "zsr-remake"
+          ],
+          "core": true
         }
       ],
       "sources": [
@@ -1223,12 +1381,13 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r11",
       "start": "Zora’s Domain: Zora River, Domain and Lake Hylia",
-      "number": 10,
+      "number": 11,
       "objectiveIds": [
         "silver-scale",
         "bottle-ruto",
         "scarecrow-child",
         "magic-beans",
+        "farore-wind",
         "thought-08",
         "grotto-29",
         "grotto-30",
@@ -1242,10 +1401,10 @@ window.GUIDE = {
         "gs-054"
       ],
       "expected": {
-        "gs": 30,
-        "hp": 14,
+        "gs": 31,
+        "hp": 17,
         "boss": 2,
-        "hearts": 8
+        "hearts": 9
       },
       "episode": "ep05",
       "episodeNumber": 5
@@ -1355,7 +1514,7 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 11,
+      "number": 12,
       "objectiveIds": [
         "boomerang",
         "map-jabu",
@@ -1368,10 +1527,10 @@ window.GUIDE = {
         "gs-060"
       ],
       "expected": {
-        "gs": 34,
-        "hp": 14,
+        "gs": 35,
+        "hp": 17,
         "boss": 3,
-        "hearts": 9
+        "hearts": 10
       },
       "episode": "ep06",
       "episodeNumber": 6
@@ -1386,68 +1545,21 @@ window.GUIDE = {
         "Boomerang",
         "Bombs",
         "Epona’s Song",
-        "Skull Mask"
+        "Bunny Hood"
       ],
       "steps": [
-        "At Zora Fountain bomb the rear rock wall; play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind. Collect the high night token with the Boomerang before leaving.",
+        "Farore’s Wind was acquired before Jabu-Jabu. Return to the fountain for the high Boomerang night token, then sweep every newly reachable Boomerang reward before becoming adult.",
         "In the southeastern Hyrule Field marsh, bomb open the cracked-rock grotto and defeat the ordinary Skulltula inside while a child. This sets up an adult crate containing its Gold Skulltula; return in r24. Without the child kill, the adult crate will not appear.",
         "Sweep the Boomerang-only night pickups at Lake Hylia, Lon Lon Ranch and behind Dampe’s hut. Plant beans at the laboratory, Graveyard, Dodongo entrance, Kokiri shop soil and both Lost Woods soils after flushing their tokens with bugs.",
-        "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
+        "The Skull and Spooky Mask sales and Forest Stage stick reward were completed before Jabu-Jabu. Carry the borrowed Bunny Hood into the final child mask circuit.",
         "After all three Stones the Running Man is in Hyrule Field. Meet him when he stops to rest and sell Bunny Hood for the remake’s 200-rupee reward. Repay the mask shop to unlock Mask of Truth and the three cosmetic race masks. Borrow Mask of Truth, show it at the Forest Stage and speak to the leader for the nut-capacity reward.",
-        "Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible."
+        "Confirm the early bomb upgrades, spin magic, child fishing and valley hearts are checked. Claim every earned House of Skulltula reward on this child circuit: 20-token Echo Gem, 30-token Giant’s Wallet and 40-token Bombchus. Finish all eight mainland bean plots now, including Zora River and Gerudo Valley; keep two beans for the later crater and Colossus planting."
       ],
       "details": [],
       "warnings": [
         "Masks occupy one borrowed-mask slot; availability of every mask is the completion requirement, not simultaneous possession. The old Poacher’s Saw bug has not been verified for this remake; this route safely obtains the Forest Stage reward before adult trading anyway."
       ],
       "rewards": [
-        {
-          "id": "farore-wind",
-          "type": "item",
-          "name": "Farore’s Wind",
-          "instructions": "At Zora Fountain bomb the rear rock wall; play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind. Collect the high night token with the Boomerang before leaving.",
-          "route": "r12",
-          "sources": [
-            "nl-masks",
-            "nl-fairies",
-            "zc-upgrades",
-            "qf-beans",
-            "zsr-remake"
-          ],
-          "core": true
-        },
-        {
-          "id": "stick-bag-2",
-          "type": "upgrade",
-          "name": "Forest Stage stick capacity upgrade: 30",
-          "instructions": "As a child, enter Lost Woods from Kokiri Forest and take right, left, right, left, left. Drop into the butterfly-marked Forest Stage hole. Wear the Skull Mask before selling it to Skull Kid; approach the leader to claim the stick upgrade to 30. If already sold, borrow the mask again.",
-          "route": "r12",
-          "sources": [
-            "nl-masks",
-            "nl-fairies",
-            "zc-upgrades",
-            "qf-beans",
-            "zsr-remake"
-          ],
-          "core": true,
-          "sublocation": "Lost Woods: Forest Stage"
-        },
-        {
-          "id": "nut-bag-1",
-          "type": "upgrade",
-          "name": "Business Scrub nut capacity upgrade",
-          "instructions": "Bring bombs as a child. Bomb the boulder just outside the Sacred Grove entrance and enter the revealed grotto. Deflect the upgrade-selling Business Scrub's shot and buy its nut-capacity upgrade. Claim this before the Mask of Truth reward in this route.",
-          "route": "r12",
-          "sources": [
-            "nl-masks",
-            "nl-fairies",
-            "zc-upgrades",
-            "qf-beans",
-            "zsr-remake"
-          ],
-          "core": true,
-          "sublocation": "Lost Woods: grotto outside Sacred Grove"
-        },
         {
           "id": "nut-bag-2",
           "type": "upgrade",
@@ -1463,52 +1575,6 @@ window.GUIDE = {
           ],
           "core": true,
           "sublocation": "Lost Woods: Forest Stage"
-        },
-        {
-          "id": "bomb-bag-goron",
-          "type": "upgrade",
-          "name": "Rolling Goron Bomb Bag upgrade: 40 final",
-          "instructions": "Return as a child with bombs. Find the large rolling Goron and time a bomb to stop him inside his tunnel; speak to him for the Bomb Bag upgrade. After the Bowling upgrade, this finishes the route's 40-bomb capacity.",
-          "route": "r12",
-          "sources": [
-            "nl-masks",
-            "nl-fairies",
-            "zc-upgrades",
-            "qf-beans",
-            "zsr-remake"
-          ],
-          "core": true,
-          "sublocation": "Goron City: rolling Goron tunnel"
-        },
-        {
-          "id": "mask-skull",
-          "type": "mask",
-          "name": "Skull Mask traded",
-          "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
-          "route": "r12",
-          "sources": [
-            "nl-masks",
-            "nl-fairies",
-            "zc-upgrades",
-            "qf-beans",
-            "zsr-remake"
-          ],
-          "core": true
-        },
-        {
-          "id": "mask-spooky",
-          "type": "mask",
-          "name": "Spooky Mask traded",
-          "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
-          "route": "r12",
-          "sources": [
-            "nl-masks",
-            "nl-fairies",
-            "zc-upgrades",
-            "qf-beans",
-            "zsr-remake"
-          ],
-          "core": true
         },
         {
           "id": "mask-bunny",
@@ -1586,19 +1652,41 @@ window.GUIDE = {
           "core": true
         },
         {
-          "id": "magic-spin",
-          "type": "upgrade",
-          "name": "Enhanced magical spin attack",
-          "instructions": "Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible.",
+          "id": "echo-gem",
+          "type": "item",
+          "name": "Echo Gem",
+          "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
           "route": "r12",
           "sources": [
-            "nl-masks",
-            "nl-fairies",
-            "zc-upgrades",
-            "qf-beans",
-            "zsr-remake"
+            "nl-skull-rewards",
+            "zc-checklist"
           ],
           "core": true
+        },
+        {
+          "id": "giant-wallet",
+          "type": "upgrade",
+          "name": "Giant’s Wallet: 1,000 rupees",
+          "instructions": "Enter the House of Skulltula after collecting 30 different Gold Skulltula tokens. Speak to the restored family member for the Giant's Wallet, raising this remake route's capacity to 1,000 rupees. Claim immediately on any visit after reaching 30; do not wait for the final audit if needed sooner.",
+          "route": "r12",
+          "sources": [
+            "nl-skull-rewards",
+            "zc-checklist"
+          ],
+          "core": true,
+          "sublocation": "Kakariko Village: House of Skulltula"
+        },
+        {
+          "id": "skulltula-bombchus",
+          "type": "activity",
+          "name": "40-token Bombchu reward",
+          "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. After all 100 distinct tokens are collected, speak to the restored father for the final rupee reward. Leave 200 rupees of wallet space before taking a Gold Rupee; spending excess money before the reward avoids wasting it. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
+          "route": "r12",
+          "sources": [
+            "nl-skull-rewards",
+            "zc-checklist"
+          ],
+          "core": false
         }
       ],
       "sources": [
@@ -1611,21 +1699,17 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r13",
       "start": "Hyrule: Child circuit",
-      "number": 12,
+      "number": 13,
       "objectiveIds": [
-        "farore-wind",
-        "stick-bag-2",
-        "nut-bag-1",
         "nut-bag-2",
-        "bomb-bag-goron",
-        "mask-skull",
-        "mask-spooky",
         "mask-bunny",
         "mask-truth",
         "mask-goron",
         "mask-zora",
         "mask-gerudo",
-        "magic-spin",
+        "echo-gem",
+        "giant-wallet",
+        "skulltula-bombchus",
         "thought-04",
         "thought-05",
         "grotto-01",
@@ -1646,11 +1730,7 @@ window.GUIDE = {
         "gs-023",
         "gs-021",
         "gs-010",
-        "gs-026",
-        "hp-019",
-        "hp-020",
-        "gs-025",
-        "hp-021"
+        "gs-026"
       ],
       "expected": {
         "gs": 43,
@@ -1674,7 +1754,7 @@ window.GUIDE = {
       "steps": [
         "Approach the Castle Town drawbridge for Zelda’s escape scene. Dive in the moat for the Ocarina of Time and learn Song of Time during the scene.",
         "Finish any pending child purchases before the pedestal; this is a convenience checkpoint, not a claim those rewards become permanently unavailable. Enter the Temple of Time north of the market, play Song of Time before the altar, then pull the Master Sword.",
-        "Watch Rauru’s explanation and obtain the Light Medallion. Leave for the ranch and Kakariko. You cannot freely return to childhood until Forest Temple is complete, so that temple takes priority over broad adult cleanup."
+        "Watch Rauru’s explanation and obtain the Light Medallion. Before Forest Temple, complete the adult equipment circuit: Epona and Hookshot, mountain tunic and hearts, Ice Cavern, Biggoron Sword, fishing and available overworld rewards. Returning to childhood unlocks after Forest Temple, so finish the planned child planting before drawing the sword."
       ],
       "details": [],
       "warnings": [
@@ -1737,7 +1817,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r14",
       "start": "Temple of Time: Temple of Time",
-      "number": 13,
+      "number": 14,
       "objectiveIds": [
         "ocarina-time",
         "song-time",
@@ -1767,14 +1847,14 @@ window.GUIDE = {
       "steps": [
         "Before the next childhood visit, read both remake age-linked Fairy Thoughts in Hyrule Field: the tree to the east/right of Castle Town drawbridge by the nearby grotto teaches its Scrub password; inspect the chest and rock-overhang inscription near Gerudo Valley. These readings permit the child rewards collected during r17; merely knowing an online password is not the required in-game flag.",
         "At Lon Lon Ranch pay Ingo’s riding fee, play Epona’s Song and mount Epona. Speak to Ingo while riding to start his wager. Win twice by taking the inside line and using carrots one at a time, keeping one available for overtaking; when locked in, jump the fence with a straight run-up. Epona is now yours.",
-        "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.",
+        "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.",
         "In the Graveyard pull the tomb marked with a shovel/flowers and follow Dampe’s ghost through his race. Avoid his flames, cut tight corners and open the Hookshot chest. Play Song of Time at the blue blocks on the way out to emerge in the Windmill.",
         "Take the Windmill Heart Piece from the rotating platform and show Guru-Guru the ocarina to learn Song of Storms. Re-enter Dampe’s race for the timed Heart Piece attempt while the layout is fresh; the final straight can be shortened with the Hookshot target.",
-        "Visit Lake Hylia to replay your exact child composition to Bonooru: Scarecrow Song becomes usable for adult Hookshot points. Return to the woods for Forest Temple."
+        "Visit Lake Hylia and replay your exact child composition to Bonooru to activate adult Scarecrow Song. Continue to the pre-Forest mountain circuit, not directly into the temple."
       ],
       "details": [],
       "warnings": [
-        "Do not trade Cojiro yet; r23 groups the timed deliveries after the Domain has thawed. A failed Dampe race can be retried."
+        "Keep Cojiro for the pre-Forest trade sequence in r23. A failed Dampe race can be retried."
       ],
       "rewards": [
         {
@@ -1795,7 +1875,7 @@ window.GUIDE = {
           "id": "pocket-cucco",
           "type": "temporary",
           "name": "Pocket Egg and Pocket Cucco",
-          "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.",
+          "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.",
           "route": "r14",
           "sources": [
             "nl-epona",
@@ -1809,7 +1889,7 @@ window.GUIDE = {
           "id": "cojiro",
           "type": "temporary",
           "name": "Cojiro",
-          "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.",
+          "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.",
           "route": "r14",
           "sources": [
             "nl-epona",
@@ -1869,9 +1949,9 @@ window.GUIDE = {
         "nl-scarecrow"
       ],
       "dungeon": false,
-      "next": "r15",
+      "next": "r42",
       "start": "Kakariko Village: Adult essentials",
-      "number": 14,
+      "number": 15,
       "objectiveIds": [
         "epona",
         "pocket-cucco",
@@ -1894,6 +1974,492 @@ window.GUIDE = {
       },
       "episode": "ep08",
       "episodeNumber": 8
+    },
+    {
+      "id": "r42",
+      "title": "Before Forest: Goron Tunic, Bolero and mountain hearts",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": [
+        "Hookshot",
+        "Bombs"
+      ],
+      "steps": [
+        "In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.",
+        "Ride the bean planted outside Dodongo Cavern for its high Heart Piece. Collect the Goron City ceiling token with Hookshot, then the crater wall/net Heart Piece with the tunic and Hookshot. The Hammer-blocked fountain and red rocks must wait until Fire Temple.",
+        "Revisit Dodongo Cavern for the Scarecrow ledge token, ride the Lost Woods bean for its high token and the Graveyard bean for its Heart Piece. Collect the high Kakariko roof token using the Hookshot access in its record.",
+        "Planting before adulthood is essential: complete all eight mainland soils during the first child circuit so these flights are available before Forest Temple."
+      ],
+      "details": [],
+      "warnings": [],
+      "rewards": [
+        {
+          "id": "goron-tunic",
+          "type": "equipment",
+          "name": "Goron Tunic",
+          "instructions": "In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.",
+          "route": "r42",
+          "sources": [
+            "nl-fire",
+            "zc-fire",
+            "raider-fire",
+            "zc-upgrades"
+          ],
+          "core": true
+        },
+        {
+          "id": "bolero-fire",
+          "type": "song",
+          "name": "Bolero of Fire",
+          "instructions": "In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.",
+          "route": "r42",
+          "sources": [
+            "nl-fire",
+            "zc-fire",
+            "raider-fire",
+            "zc-upgrades"
+          ],
+          "core": true
+        }
+      ],
+      "sources": [
+        "rpg-route",
+        "nl-biggoron"
+      ],
+      "dungeon": false,
+      "start": "Hyrule: Before Forest: Goron Tunic, Bolero and mountain hearts",
+      "next": "r20",
+      "number": 16,
+      "objectiveIds": [
+        "goron-tunic",
+        "bolero-fire",
+        "grotto-24",
+        "grotto-25",
+        "grotto-26",
+        "hp-027",
+        "hp-024",
+        "gs-046",
+        "gs-044",
+        "gs-035",
+        "hp-010",
+        "gs-019"
+      ],
+      "expected": {
+        "gs": 47,
+        "hp": 22,
+        "boss": 3,
+        "hearts": 11
+      },
+      "episode": "ep08",
+      "episodeNumber": 8
+    },
+    {
+      "id": "r20",
+      "title": "Ice Cavern: Blue Fire and Iron Boots",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Hookshot",
+        "Song of Time",
+        "Two empty bottles"
+      ],
+      "steps": [
+        "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.",
+        "Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice.",
+        "Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.",
+        "In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.",
+        "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
+        "Use the boots’ submerged exit to Zora Fountain and collect its bottom Heart Piece. Thaw King Zora with Blue Fire for the free Zora Tunic. Keep extra Blue Fire for the shop. The Domain remains frozen until Water Temple, so the lake shortcut is unavailable during the early Biggoron delivery."
+      ],
+      "details": [],
+      "warnings": [
+        "Fill a Blue Fire bottle before using the exit; otherwise thawing King Zora requires returning through the cave. Source wording disagrees on Ice Cavern token subarea names; use the attached individual collectible records for each token."
+      ],
+      "rewards": [
+        {
+          "id": "map-ice",
+          "type": "dungeon-map",
+          "name": "Ice Cavern Map",
+          "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.",
+          "route": "r20",
+          "sources": [
+            "nl-ice",
+            "zc-ice",
+            "zsr-remake"
+          ],
+          "core": true
+        },
+        {
+          "id": "compass-ice",
+          "type": "compass",
+          "name": "Ice Cavern Compass",
+          "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.",
+          "route": "r20",
+          "sources": [
+            "nl-ice",
+            "zc-ice",
+            "zsr-remake"
+          ],
+          "core": true
+        },
+        {
+          "id": "iron-boots",
+          "type": "equipment",
+          "name": "Iron Boots",
+          "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
+          "route": "r20",
+          "sources": [
+            "nl-ice",
+            "zc-ice",
+            "zsr-remake"
+          ],
+          "core": true
+        },
+        {
+          "id": "serenade-water",
+          "type": "song",
+          "name": "Serenade of Water",
+          "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
+          "route": "r20",
+          "sources": [
+            "nl-ice",
+            "zc-ice",
+            "zsr-remake"
+          ],
+          "core": true
+        },
+        {
+          "id": "zora-tunic",
+          "type": "equipment",
+          "name": "Zora Tunic",
+          "instructions": "Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia.",
+          "route": "r20",
+          "sources": [
+            "nl-ice",
+            "zc-ice",
+            "zsr-remake"
+          ],
+          "core": true
+        },
+        {
+          "id": "chests-ice",
+          "type": "chest",
+          "name": "Ice Cavern chest sweep",
+          "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.",
+          "route": "r20",
+          "sources": [
+            "nl-ice",
+            "zc-ice",
+            "zsr-remake"
+          ],
+          "core": false
+        }
+      ],
+      "sources": [
+        "nl-ice",
+        "zc-ice",
+        "zsr-remake"
+      ],
+      "dungeon": true,
+      "next": "r23",
+      "start": "Ice Cavern: Ice Cavern",
+      "number": 17,
+      "objectiveIds": [
+        "map-ice",
+        "compass-ice",
+        "iron-boots",
+        "serenade-water",
+        "zora-tunic",
+        "chests-ice",
+        "thought-11",
+        "gs-051",
+        "gs-052",
+        "hp-017",
+        "gs-073",
+        "gs-074",
+        "gs-075",
+        "hp-018"
+      ],
+      "expected": {
+        "gs": 52,
+        "hp": 24,
+        "boss": 3,
+        "hearts": 12
+      },
+      "episode": "ep12",
+      "episodeNumber": 9
+    },
+    {
+      "id": "r23",
+      "title": "Before Forest: complete the Biggoron Sword trade",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [
+        "Cojiro",
+        "Epona",
+        "Hookshot",
+        "King Zora thawed",
+        "Planted Dodongo entrance bean"
+      ],
+      "steps": [
+        "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.",
+        "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
+        "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora.",
+        "Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups.",
+        "For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt.",
+        "Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed."
+      ],
+      "details": [],
+      "warnings": [
+        "Early delivery uses the river and field, not the frozen Domain shortcut. Rehearse both runs before accepting timed objects. Follow the displayed timer; sources disagree on some timer lengths."
+      ],
+      "rewards": [
+        {
+          "id": "odd-mushroom",
+          "type": "temporary",
+          "name": "Odd Mushroom",
+          "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "odd-poultice",
+          "type": "temporary",
+          "name": "Odd Poultice",
+          "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "poacher-saw",
+          "type": "temporary",
+          "name": "Poacher’s Saw",
+          "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "broken-goron-sword",
+          "type": "temporary",
+          "name": "Broken Goron Sword",
+          "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "prescription",
+          "type": "temporary",
+          "name": "Prescription",
+          "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "eyeball-frog",
+          "type": "temporary",
+          "name": "Eyeball Frog",
+          "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "eye-drops",
+          "type": "temporary",
+          "name": "Speciality Eye Drops",
+          "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "biggoron-receipt",
+          "type": "temporary",
+          "name": "Biggoron Sword Receipt",
+          "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": false
+        },
+        {
+          "id": "biggoron-sword",
+          "type": "equipment",
+          "name": "Biggoron Sword",
+          "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+          "route": "r23",
+          "sources": [
+            "nl-biggoron",
+            "raider-biggoron",
+            "raider-early-trade"
+          ],
+          "core": true
+        }
+      ],
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "dungeon": false,
+      "next": "r43",
+      "start": "Hyrule: Biggoron Sword",
+      "number": 18,
+      "objectiveIds": [
+        "odd-mushroom",
+        "odd-poultice",
+        "poacher-saw",
+        "broken-goron-sword",
+        "prescription",
+        "eyeball-frog",
+        "eye-drops",
+        "biggoron-receipt",
+        "biggoron-sword"
+      ],
+      "expected": {
+        "gs": 52,
+        "hp": 24,
+        "boss": 3,
+        "hearts": 12
+      },
+      "episode": "ep14",
+      "episodeNumber": 10
+    },
+    {
+      "id": "r43",
+      "title": "Before Forest: fishing, diving and Hookshot rewards",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": [
+        "Epona",
+        "Hookshot",
+        "Iron Boots",
+        "Zora Tunic",
+        "Scarecrow Song"
+      ],
+      "steps": [
+        "At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.",
+        "Dive unaided in the laboratory using Golden Scale and speak to the scientist for the diving Heart Piece. Separately equip Iron Boots to roll into its submerged crate for the token; using boots does not satisfy the diving test.",
+        "Sweep the Hookshot-accessible forest, Sacred Grove, river and ruined-castle exterior tokens listed here. Use Song of Storms at accessible adult field grottos. Keep the lake treetop, desert and other Longshot entries for the next equipment sweep.",
+        "Complete Malon’s obstacle course on Epona after waking Talon in r14; verify the cow at Link’s house. Return to Kakariko for every currently earned Skulltula milestone, including the 50-token Heart Piece once your actual token count reaches 50.",
+        "Before entering Forest Temple, confirm all three tunics (the starting Kokiri Tunic plus Goron and Zora), Biggoron Sword, Iron Boots, Golden Scale and every Heart Piece listed through this section. Ice Cavern is deliberately completed early as the side dungeon supplying Blue Fire and boots."
+      ],
+      "details": [],
+      "warnings": [],
+      "rewards": [
+        {
+          "id": "golden-scale",
+          "type": "upgrade",
+          "name": "Golden Scale",
+          "instructions": "At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.",
+          "route": "r43",
+          "sources": [
+            "nl-fishing",
+            "nl-scale",
+            "nl-arrows",
+            "nl-loach"
+          ],
+          "core": true
+        },
+        {
+          "id": "fishing-adult",
+          "type": "activity",
+          "name": "Adult fishing record rewarded",
+          "instructions": "At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.",
+          "route": "r43",
+          "sources": [
+            "nl-fishing",
+            "nl-scale",
+            "nl-arrows",
+            "nl-loach"
+          ],
+          "core": false
+        },
+        {
+          "id": "cow-link-house",
+          "type": "quest",
+          "name": "Lon Lon cow in Link’s house",
+          "instructions": "Complete Malon’s obstacle course on Epona after waking Talon in r14; verify the cow at Link’s house. Return to Kakariko for every currently earned Skulltula milestone, including the 50-token Heart Piece once your actual token count reaches 50.",
+          "route": "r43",
+          "sources": [
+            "zc-upgrades",
+            "qf-minigames",
+            "nl-epona",
+            "rpg-route"
+          ],
+          "core": true
+        }
+      ],
+      "sources": [
+        "rpg-route",
+        "nl-biggoron"
+      ],
+      "dungeon": false,
+      "start": "Hyrule: Before Forest: fishing, diving and Hookshot rewards",
+      "next": "r15",
+      "number": 19,
+      "objectiveIds": [
+        "golden-scale",
+        "fishing-adult",
+        "cow-link-house",
+        "grotto-07",
+        "gs-002",
+        "gs-062",
+        "hp-022",
+        "hp-023",
+        "gs-076",
+        "gs-009",
+        "gs-061",
+        "hp-007"
+      ],
+      "expected": {
+        "gs": 57,
+        "hp": 27,
+        "boss": 3,
+        "hearts": 12
+      },
+      "episode": "ep21",
+      "episodeNumber": 11
     },
     {
       "id": "r15",
@@ -2036,7 +2602,7 @@ window.GUIDE = {
         "raider-forest"
       ],
       "dungeon": true,
-      "next": "r16",
+      "next": "r44",
       "start": "Forest Temple: Forest Temple",
       "bossPlans": [
         {
@@ -2048,7 +2614,7 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 15,
+      "number": 20,
       "objectiveIds": [
         "minuet-forest",
         "fairy-bow",
@@ -2061,8 +2627,6 @@ window.GUIDE = {
         "thought-09",
         "grotto-20",
         "grotto-22",
-        "gs-002",
-        "gs-062",
         "gs-063",
         "gs-064",
         "gs-065",
@@ -2070,13 +2634,139 @@ window.GUIDE = {
         "gs-067"
       ],
       "expected": {
-        "gs": 50,
-        "hp": 19,
+        "gs": 62,
+        "hp": 27,
         "boss": 4,
-        "hearts": 11
+        "hearts": 13
       },
       "episode": "ep09",
-      "episodeNumber": 9
+      "episodeNumber": 12
+    },
+    {
+      "id": "r44",
+      "title": "Before Fire: Bow games, Big Poes and quiver upgrades",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": [
+        "Fairy Bow",
+        "Epona"
+      ],
+      "steps": [
+        "Immediately after Forest Temple, win Kakariko’s adult Shooting Gallery for the 40-arrow quiver. Complete the Big Poe hunt in the following route part before entering another main temple.",
+        "After the Well and child Storms circuit, return as an adult and finish any unchecked Bow or Hookshot reward. The Fire Temple is the next main dungeon; reserve Hammer-blocked mountain rewards for immediately after it."
+      ],
+      "details": [],
+      "warnings": [],
+      "rewards": [
+        {
+          "id": "quiver-gallery",
+          "type": "upgrade",
+          "name": "Bigger Quiver: 40 arrows",
+          "instructions": "Before entering Fire Temple, visit Kakariko's Shooting Gallery as an adult with the Fairy Bow. Hit all ten targets using the fifteen provided arrows. Claim the Bigger Quiver and check that capacity is now 40 arrows.",
+          "route": "r44",
+          "sources": [
+            "nl-fire",
+            "zc-fire",
+            "raider-fire",
+            "zc-upgrades"
+          ],
+          "core": true,
+          "sublocation": "Kakariko Village: adult Shooting Gallery"
+        }
+      ],
+      "sources": [
+        "rpg-route",
+        "nl-biggoron"
+      ],
+      "dungeon": false,
+      "start": "Hyrule: Before Fire: Bow games, Big Poes and quiver upgrades",
+      "next": "r24",
+      "number": 21,
+      "objectiveIds": [
+        "quiver-gallery"
+      ],
+      "expected": {
+        "gs": 62,
+        "hp": 27,
+        "boss": 4,
+        "hearts": 13
+      },
+      "episode": "ep15",
+      "episodeNumber": 13
+    },
+    {
+      "id": "r24",
+      "title": "Big Poes: all ten haunted obstacles",
+      "region": "Hyrule Field",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Epona",
+        "Fairy Bow",
+        "Four empty bottles"
+      ],
+      "steps": [
+        "Start outside Castle Town. Each remake Big Poe is marked by a purple lantern and glowing obstacle. Jump it on Epona with a straight run-up, land two arrow hits, dismount and bottle the soul. If it escapes, repeat the jump.",
+        "First loop: jump the large rock west of the drawbridge; the broken wall south of the bridge beside the ranch signpost; the fence on the road north of Lon Lon Ranch; then the lone branch northwest of the ranch hill. Sell these four at the Ghost Shop just inside Castle Town’s right-hand entrance door.",
+        "Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.",
+        "Final loop: jump the creek-end hillside branch southwest of Kokiri’s entrance, then the broken long wall east of the ranch. Sell both. At 1,000 points claim the 200-rupee Gold Rupee.",
+        "Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.",
+        "While crossing the southeast field, enter the marsh grotto prepared by the child ordinary-Skulltula kill in r12. Roll into the new crate, defeat the Gold Skulltula and take its token."
+      ],
+      "details": [],
+      "warnings": [
+        "Old automatic N64 spawn points and the 1,000-point bottle requirement are obsolete. In the remake: jump haunted obstacles, 30 rupees and 100 points per sale; bottle at 500, Gold Rupee at 1,000."
+      ],
+      "rewards": [
+        {
+          "id": "bottle-poes",
+          "type": "bottle",
+          "name": "Big Poe bottle: fifth bottle",
+          "instructions": "Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.",
+          "route": "r24",
+          "sources": [
+            "qf-poes",
+            "vgc-bottles",
+            "zx-bottles"
+          ],
+          "core": true
+        },
+        {
+          "id": "big-poes-ten",
+          "type": "quest",
+          "name": "All ten Big Poes sold",
+          "instructions": "Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.",
+          "route": "r24",
+          "sources": [
+            "qf-poes",
+            "vgc-bottles",
+            "zx-bottles"
+          ],
+          "core": true
+        }
+      ],
+      "sources": [
+        "qf-poes",
+        "vgc-bottles",
+        "zx-bottles"
+      ],
+      "dungeon": false,
+      "next": "r16",
+      "start": "Hyrule Field: Big Poes",
+      "number": 22,
+      "objectiveIds": [
+        "bottle-poes",
+        "big-poes-ten"
+      ],
+      "expected": {
+        "gs": 62,
+        "hp": 27,
+        "boss": 4,
+        "hearts": 13
+      },
+      "episode": "ep15",
+      "episodeNumber": 13
     },
     {
       "id": "r16",
@@ -2225,7 +2915,7 @@ window.GUIDE = {
       "dungeon": true,
       "next": "r17",
       "start": "Bottom of the Well: Return to childhood",
-      "number": 16,
+      "number": 23,
       "objectiveIds": [
         "prelude-light",
         "lenses-truth",
@@ -2240,13 +2930,13 @@ window.GUIDE = {
         "gs-082"
       ],
       "expected": {
-        "gs": 53,
-        "hp": 19,
+        "gs": 65,
+        "hp": 27,
         "boss": 4,
-        "hearts": 11
+        "hearts": 13
       },
       "episode": "ep10",
-      "episodeNumber": 10
+      "episodeNumber": 14
     },
     {
       "id": "r17",
@@ -2325,7 +3015,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r18",
       "start": "Hyrule: Child cleanup",
-      "number": 17,
+      "number": 24,
       "objectiveIds": [
         "treasure-game-complete",
         "frogs-complete",
@@ -2342,13 +3032,13 @@ window.GUIDE = {
         "hp-015"
       ],
       "expected": {
-        "gs": 54,
-        "hp": 24,
+        "gs": 66,
+        "hp": 32,
         "boss": 4,
-        "hearts": 13
+        "hearts": 15
       },
       "episode": "ep10",
-      "episodeNumber": 10
+      "episodeNumber": 14
     },
     {
       "id": "r18",
@@ -2363,7 +3053,7 @@ window.GUIDE = {
         "Bombs"
       ],
       "steps": [
-        "In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.",
+        "With the pre-Forest Goron Tunic and Bolero already collected, warp to the crater and descend to Fire Temple. The adult Shooting Gallery reward belongs to the post-Forest sidequest sweep.",
         "Take the western Darunia room’s platform switch and cell key. Back at entrance unlock east. In the rope-bridge hall free the northern cell for a key; take the raised platform and move the Time Block for the tile/Like Like token room. Bomb the south wall for another cell key.",
         "Unlock the east route, then its inner door; push the block onto the flame column and ride it up. Move the upper block beneath the climbable wall, hit the distant switch and climb while flames are off.",
         "In the boulder maze take the south Map chest, northeast bombable-wall token and northwest cell key. Unlock the west exit; shoot the eye for Compass. Follow the chasing-flame platforms to the upper maze. Bomb the cracked floor for a cell key; the upper southwest switch frees another key cell.",
@@ -2382,49 +3072,6 @@ window.GUIDE = {
         "The remake’s first Flare Dancer requires a Bomb to expose its body; do not depend on the original Hookshot-only method. This route’s keys follow its changed cells and doors."
       ],
       "rewards": [
-        {
-          "id": "quiver-gallery",
-          "type": "upgrade",
-          "name": "Bigger Quiver: 40 arrows",
-          "instructions": "Before entering Fire Temple, visit Kakariko's Shooting Gallery as an adult with the Fairy Bow. Hit all ten targets using the fifteen provided arrows. Claim the Bigger Quiver and check that capacity is now 40 arrows.",
-          "route": "r18",
-          "sources": [
-            "nl-fire",
-            "zc-fire",
-            "raider-fire",
-            "zc-upgrades"
-          ],
-          "core": true,
-          "sublocation": "Kakariko Village: adult Shooting Gallery"
-        },
-        {
-          "id": "goron-tunic",
-          "type": "equipment",
-          "name": "Goron Tunic",
-          "instructions": "In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.",
-          "route": "r18",
-          "sources": [
-            "nl-fire",
-            "zc-fire",
-            "raider-fire",
-            "zc-upgrades"
-          ],
-          "core": true
-        },
-        {
-          "id": "bolero-fire",
-          "type": "song",
-          "name": "Bolero of Fire",
-          "instructions": "In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.",
-          "route": "r18",
-          "sources": [
-            "nl-fire",
-            "zc-fire",
-            "raider-fire",
-            "zc-upgrades"
-          ],
-          "core": true
-        },
         {
           "id": "megaton-hammer",
           "type": "item",
@@ -2543,11 +3190,8 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 18,
+      "number": 25,
       "objectiveIds": [
-        "quiver-gallery",
-        "goron-tunic",
-        "bolero-fire",
         "megaton-hammer",
         "map-fire",
         "compass-fire",
@@ -2556,8 +3200,6 @@ window.GUIDE = {
         "fire-medallion",
         "chests-fire",
         "thought-10",
-        "grotto-24",
-        "grotto-25",
         "gs-068",
         "gs-069",
         "gs-070",
@@ -2565,13 +3207,13 @@ window.GUIDE = {
         "gs-072"
       ],
       "expected": {
-        "gs": 59,
-        "hp": 24,
+        "gs": 71,
+        "hp": 32,
         "boss": 5,
-        "hearts": 14
+        "hearts": 16
       },
       "episode": "ep11",
-      "episodeNumber": 11
+      "episodeNumber": 15
     },
     {
       "id": "r19",
@@ -2588,7 +3230,7 @@ window.GUIDE = {
       "steps": [
         "From the Fire Temple warp area return toward Goron City’s entrance. Cross the southern bridge, hammer the blocking rocks and enter the Great Fairy Fountain. Play Zelda’s Lullaby and pay 200 rupees to double the magic meter.",
         "Ride the child-planted bean outside Dodongo Cavern for the relocated high Heart Piece. Gather the hammer-access trail token and Hookshot the high Goron City platform token now, while the mountain equipment is ready.",
-        "The crater bean flight waits until r30 because it is planted during r29’s child warp circuit. Use Minuet of Forest and the woods–river shortcut to reach the frozen Zora region next."
+        "Complete every Hammer-access mountain token and grotto now. Ice Cavern and the first adult bean flights are already complete. Head to Water Temple only after this mountain sweep."
       ],
       "details": [],
       "warnings": [],
@@ -2613,165 +3255,23 @@ window.GUIDE = {
         "zc-fire"
       ],
       "dungeon": false,
-      "next": "r20",
+      "next": "r21",
       "start": "Death Mountain Crater: Crater magic and the adult mountain sweep",
-      "number": 19,
+      "number": 26,
       "objectiveIds": [
         "double-magic",
-        "grotto-26",
         "grotto-27",
-        "hp-027",
-        "hp-024",
         "gs-038",
-        "gs-039",
-        "gs-046"
+        "gs-039"
       ],
       "expected": {
-        "gs": 62,
-        "hp": 26,
+        "gs": 73,
+        "hp": 32,
         "boss": 5,
-        "hearts": 14
+        "hearts": 16
       },
       "episode": "ep11",
-      "episodeNumber": 11
-    },
-    {
-      "id": "r20",
-      "title": "Ice Cavern: Blue Fire and Iron Boots",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Hookshot",
-        "Fairy Bow",
-        "Song of Time",
-        "Two empty bottles"
-      ],
-      "steps": [
-        "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.",
-        "Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice.",
-        "Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.",
-        "In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.",
-        "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
-        "Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia."
-      ],
-      "details": [],
-      "warnings": [
-        "Fill a Blue Fire bottle before using the exit; otherwise thawing King Zora requires returning through the cave. Source wording disagrees on Ice Cavern token subarea names; use the attached individual collectible records for each token."
-      ],
-      "rewards": [
-        {
-          "id": "map-ice",
-          "type": "dungeon-map",
-          "name": "Ice Cavern Map",
-          "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.",
-          "route": "r20",
-          "sources": [
-            "nl-ice",
-            "zc-ice",
-            "zsr-remake"
-          ],
-          "core": true
-        },
-        {
-          "id": "compass-ice",
-          "type": "compass",
-          "name": "Ice Cavern Compass",
-          "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.",
-          "route": "r20",
-          "sources": [
-            "nl-ice",
-            "zc-ice",
-            "zsr-remake"
-          ],
-          "core": true
-        },
-        {
-          "id": "iron-boots",
-          "type": "equipment",
-          "name": "Iron Boots",
-          "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
-          "route": "r20",
-          "sources": [
-            "nl-ice",
-            "zc-ice",
-            "zsr-remake"
-          ],
-          "core": true
-        },
-        {
-          "id": "serenade-water",
-          "type": "song",
-          "name": "Serenade of Water",
-          "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
-          "route": "r20",
-          "sources": [
-            "nl-ice",
-            "zc-ice",
-            "zsr-remake"
-          ],
-          "core": true
-        },
-        {
-          "id": "zora-tunic",
-          "type": "equipment",
-          "name": "Zora Tunic",
-          "instructions": "Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia.",
-          "route": "r20",
-          "sources": [
-            "nl-ice",
-            "zc-ice",
-            "zsr-remake"
-          ],
-          "core": true
-        },
-        {
-          "id": "chests-ice",
-          "type": "chest",
-          "name": "Ice Cavern chest sweep",
-          "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.",
-          "route": "r20",
-          "sources": [
-            "nl-ice",
-            "zc-ice",
-            "zsr-remake"
-          ],
-          "core": false
-        }
-      ],
-      "sources": [
-        "nl-ice",
-        "zc-ice",
-        "zsr-remake"
-      ],
-      "dungeon": true,
-      "next": "r21",
-      "start": "Ice Cavern: Ice Cavern",
-      "number": 20,
-      "objectiveIds": [
-        "map-ice",
-        "compass-ice",
-        "iron-boots",
-        "serenade-water",
-        "zora-tunic",
-        "chests-ice",
-        "thought-11",
-        "gs-051",
-        "gs-052",
-        "hp-017",
-        "gs-073",
-        "gs-074",
-        "gs-075",
-        "hp-018"
-      ],
-      "expected": {
-        "gs": 67,
-        "hp": 28,
-        "boss": 5,
-        "hearts": 15
-      },
-      "episode": "ep12",
-      "episodeNumber": 12
+      "episodeNumber": 15
     },
     {
       "id": "r21",
@@ -2934,7 +3434,7 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 21,
+      "number": 27,
       "objectiveIds": [
         "longshot",
         "map-water",
@@ -2951,17 +3451,17 @@ window.GUIDE = {
         "gs-081"
       ],
       "expected": {
-        "gs": 72,
-        "hp": 28,
+        "gs": 78,
+        "hp": 32,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
       },
       "episode": "ep13",
-      "episodeNumber": 13
+      "episodeNumber": 16
     },
     {
       "id": "r22",
-      "title": "Restored Lake Hylia: Fire Arrows and Golden Scale",
+      "title": "After Water: Fire Arrows and remaining lake token",
       "region": "Lake Hylia",
       "age": "Adult",
       "time": "Dawn for Fire Arrows",
@@ -2973,10 +3473,7 @@ window.GUIDE = {
       ],
       "steps": [
         "At the warp-island plaque, face the morning sun and fire an ordinary arrow into its halo while the lake is full. Swim to the small platform and collect Fire Arrows. If dawn has passed, use Sun’s Song to cycle to the next sunrise.",
-        "Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches.",
-        "Fishing method: aim and cast beyond the fish, guide the lure into view with short stick movements, then reel once it bites. Steer with the resisting fish rather than hauling constantly in the opposite direction. Keep the record fish until the keeper accepts it.",
-        "At the Lakeside Laboratory dive unaided using Golden Scale to the bottom and speak to the scientist for the diving Heart Piece. Use Iron Boots separately to roll into the underwater crate for its token; boots do not count as the unaided diving feat.",
-        "At night collect the high tree token using Longshot/Scarecrow access. After Water Temple the Domain thaws, making its Lake Hylia underwater shortcut useful for the timed trade sequence next."
+        "The Golden Scale, laboratory diving Heart Piece, bean roof Heart Piece and submerged crate were routed before Forest Temple. Use this restored-lake visit for Fire Arrows and the Longshot treetop token, then complete the regional Longshot circuit before travelling to Spirit Temple."
       ],
       "details": [
         {
@@ -2999,34 +3496,6 @@ window.GUIDE = {
             "nl-loach"
           ],
           "core": true
-        },
-        {
-          "id": "golden-scale",
-          "type": "upgrade",
-          "name": "Golden Scale",
-          "instructions": "Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches. At the Lakeside Laboratory dive unaided using Golden Scale to the bottom and speak to the scientist for the diving Heart Piece. Use Iron Boots separately to roll into the underwater crate for its token; boots do not count as the unaided diving feat. After a record, leave and re-enter to look for the Sinking Lure. It is not required for the Heart Piece or Golden Scale; secure both fair-lure prizes first. The Hylian Loach is a rare optional catch with a rupee reward; keeper-hat pranks can cost money and have no core upgrade value.",
-          "route": "r22",
-          "sources": [
-            "nl-fishing",
-            "nl-scale",
-            "nl-arrows",
-            "nl-loach"
-          ],
-          "core": true
-        },
-        {
-          "id": "fishing-adult",
-          "type": "activity",
-          "name": "Adult fishing record rewarded",
-          "instructions": "Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches. Fishing method: aim and cast beyond the fish, guide the lure into view with short stick movements, then reel once it bites. Steer with the resisting fish rather than hauling constantly in the opposite direction. Keep the record fish until the keeper accepts it.",
-          "route": "r22",
-          "sources": [
-            "nl-fishing",
-            "nl-scale",
-            "nl-arrows",
-            "nl-loach"
-          ],
-          "core": false
         }
       ],
       "sources": [
@@ -3036,264 +3505,82 @@ window.GUIDE = {
         "nl-loach"
       ],
       "dungeon": false,
-      "next": "r23",
+      "next": "r26",
       "start": "Lake Hylia: Restored Lake Hylia",
-      "number": 22,
+      "number": 28,
       "objectiveIds": [
         "fire-arrows",
-        "golden-scale",
-        "fishing-adult",
-        "hp-022",
-        "hp-023",
-        "gs-076",
         "gs-032"
       ],
       "expected": {
-        "gs": 74,
-        "hp": 30,
+        "gs": 79,
+        "hp": 32,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
       },
-      "episode": "ep14",
-      "episodeNumber": 14
+      "episode": "ep13",
+      "episodeNumber": 16
     },
     {
-      "id": "r23",
-      "title": "Biggoron Sword: finish all timed deliveries together",
+      "id": "r26",
+      "title": "Adult regional circuit: Longshot, Hammer and beans",
       "region": "Hyrule",
       "age": "Adult",
-      "time": "Day for Kakariko shops",
+      "time": "Night for outdoor tokens",
       "requires": [
-        "Cojiro",
-        "Epona",
-        "Water Medallion",
-        "Bolero of Fire",
-        "King Zora thawed"
+        "Longshot",
+        "Megaton Hammer",
+        "Scarecrow Song",
+        "Song of Storms"
       ],
       "steps": [
-        "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.",
-        "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
-        "Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
-        "You have two and a half minutes for the frog. Immediately use the thawed Domain’s underwater tunnel to Lake Hylia, leave the water and enter the north laboratory. Give the frog to the scientist for Speciality Eye Drops.",
-        "You have three and a half minutes for the drops. Ride Epona to Kakariko; climb to Goron City, take Darunia’s opened statue passage into the crater and follow its summit exit to Biggoron. Deliver for the Receipt.",
-        "Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed."
+        "Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern.",
+        "The Scarecrow/high-ledge Dodongo token was collected before Forest Temple. Revisit only if its existing objective is unchecked; this circuit concentrates on newly reachable Longshot entries.",
+        "Confirm the pre-Forest Lost Woods and Graveyard bean rewards and Kakariko roof token are checked. Use the Longshot for any remaining listed high targets; do not count an earlier reward twice.",
+        "Confirm the adult Shooting Gallery and Hammer mountain rewards were completed immediately after their equipment unlocked. This visit is for the remaining Longshot-access entries.",
+        "At Hyrule Field’s spinning-leaf holes use Song of Storms; in bomb-marked holes bomb the entrance. Open the listed local grotto chests and free any unique cow encounter before riding west to Gerudo Valley. The remote crater and Colossus bean flights remain intentionally scheduled after r29.",
+        "The ruined-castle exterior token was collected with Hookshot before Forest Temple. Confirm it remains checked; finish all remaining Longshot tokens before entering the next main dungeon."
       ],
       "details": [],
       "warnings": [
-        "Do not accept the frog before confirming the Domain–lake tunnel is thawed and accessible. Timed goods are successive traded states; do not try to retain them all. The Giant’s Knife is a separate breakable purchase and is not a substitute for Biggoron Sword.",
-        "Published remake guides disagree on trade timer values. Follow the live countdown; this route targets under 3:00 for mushroom, 2:30 for frog and 3:30 for drops, so it works under the shorter reported limits."
+        "This is a region circuit tied to individual collectible records, not permission to check unvisited pickups. Leave crater/Colossus bean rewards unchecked until the child planting trip."
       ],
       "rewards": [
         {
-          "id": "odd-mushroom",
-          "type": "temporary",
-          "name": "Odd Mushroom",
-          "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "odd-poultice",
-          "type": "temporary",
-          "name": "Odd Poultice",
-          "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "poacher-saw",
-          "type": "temporary",
-          "name": "Poacher’s Saw",
-          "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "broken-goron-sword",
-          "type": "temporary",
-          "name": "Broken Goron Sword",
-          "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "prescription",
-          "type": "temporary",
-          "name": "Prescription",
-          "instructions": "Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "eyeball-frog",
-          "type": "temporary",
-          "name": "Eyeball Frog",
-          "instructions": "Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "eye-drops",
-          "type": "temporary",
-          "name": "Speciality Eye Drops",
-          "instructions": "You have two and a half minutes for the frog. Immediately use the thawed Domain’s underwater tunnel to Lake Hylia, leave the water and enter the north laboratory. Give the frog to the scientist for Speciality Eye Drops.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "biggoron-receipt",
-          "type": "temporary",
-          "name": "Biggoron Sword Receipt",
-          "instructions": "Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": false
-        },
-        {
-          "id": "biggoron-sword",
-          "type": "equipment",
-          "name": "Biggoron Sword",
-          "instructions": "Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
-          "route": "r23",
-          "sources": [
-            "nl-biggoron",
-            "raider-biggoron"
-          ],
-          "core": true
-        }
-      ],
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "dungeon": false,
-      "next": "r24",
-      "start": "Hyrule: Biggoron Sword",
-      "number": 23,
-      "objectiveIds": [
-        "odd-mushroom",
-        "odd-poultice",
-        "poacher-saw",
-        "broken-goron-sword",
-        "prescription",
-        "eyeball-frog",
-        "eye-drops",
-        "biggoron-receipt",
-        "biggoron-sword"
-      ],
-      "expected": {
-        "gs": 74,
-        "hp": 30,
-        "boss": 6,
-        "hearts": 16
-      },
-      "episode": "ep14",
-      "episodeNumber": 14
-    },
-    {
-      "id": "r24",
-      "title": "Big Poes: all ten haunted obstacles",
-      "region": "Hyrule Field",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Epona",
-        "Fairy Bow",
-        "Four empty bottles"
-      ],
-      "steps": [
-        "Start outside Castle Town. Each remake Big Poe is marked by a purple lantern and glowing obstacle. Jump it on Epona with a straight run-up, land two arrow hits, dismount and bottle the soul. If it escapes, repeat the jump.",
-        "First loop: jump the large rock west of the drawbridge; the broken wall south of the bridge beside the ranch signpost; the fence on the road north of Lon Lon Ranch; then the lone branch northwest of the ranch hill. Sell these four at the Ghost Shop just inside Castle Town’s right-hand entrance door.",
-        "Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.",
-        "Final loop: jump the creek-end hillside branch southwest of Kokiri’s entrance, then the broken long wall east of the ranch. Sell both. At 1,000 points claim the 200-rupee Gold Rupee.",
-        "Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.",
-        "While crossing the southeast field, enter the marsh grotto prepared by the child ordinary-Skulltula kill in r12. Roll into the new crate, defeat the Gold Skulltula and take its token."
-      ],
-      "details": [],
-      "warnings": [
-        "Old automatic N64 spawn points and the 1,000-point bottle requirement are obsolete. In the remake: jump haunted obstacles, 30 rupees and 100 points per sale; bottle at 500, Gold Rupee at 1,000."
-      ],
-      "rewards": [
-        {
-          "id": "bottle-poes",
-          "type": "bottle",
-          "name": "Big Poe bottle: fifth bottle",
-          "instructions": "Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.",
-          "route": "r24",
-          "sources": [
-            "qf-poes",
-            "vgc-bottles",
-            "zx-bottles"
-          ],
-          "core": true
-        },
-        {
-          "id": "big-poes-ten",
+          "id": "adult-mainland-sweep",
           "type": "quest",
-          "name": "All ten Big Poes sold",
-          "instructions": "Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.",
-          "route": "r24",
+          "name": "Adult mainland circuit completed",
+          "instructions": "Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern. The Scarecrow/high-ledge Dodongo token was collected before Forest Temple. Revisit only if its existing objective is unchecked; this circuit concentrates on newly reachable Longshot entries. Confirm the pre-Forest Lost Woods and Graveyard bean rewards and Kakariko roof token are checked. Use the Longshot for any remaining listed high targets; do not count an earlier reward twice. Confirm the adult Shooting Gallery and Hammer mountain rewards were completed immediately after their equipment unlocked. This visit is for the remaining Longshot-access entries. At Hyrule Field’s spinning-leaf holes use Song of Storms; in bomb-marked holes bomb the entrance. Open the listed local grotto chests and free any unique cow encounter before riding west to Gerudo Valley. The remote crater and Colossus bean flights remain intentionally scheduled after r29. The ruined-castle exterior token was collected with Hookshot before Forest Temple. Confirm it remains checked; finish all remaining Longshot tokens before entering the next main dungeon.",
+          "route": "r26",
           "sources": [
-            "qf-poes",
-            "vgc-bottles",
-            "zx-bottles"
+            "rpg-route",
+            "zc-nocturne",
+            "zc-maps"
           ],
           "core": true
         }
       ],
       "sources": [
-        "qf-poes",
-        "vgc-bottles",
-        "zx-bottles"
+        "rpg-route",
+        "zc-nocturne",
+        "zc-maps"
       ],
       "dungeon": false,
       "next": "r27",
-      "start": "Hyrule Field: Big Poes",
-      "number": 24,
+      "start": "Hyrule: Adult regional circuit",
+      "number": 29,
       "objectiveIds": [
-        "bottle-poes",
-        "big-poes-ten",
-        "gs-009"
+        "adult-mainland-sweep",
+        "gs-053"
       ],
       "expected": {
-        "gs": 75,
-        "hp": 30,
+        "gs": 80,
+        "hp": 32,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
       },
-      "episode": "ep15",
-      "episodeNumber": 15
+      "episode": "ep25",
+      "episodeNumber": 17
     },
     {
       "id": "r27",
@@ -3311,7 +3598,7 @@ window.GUIDE = {
         "Enter the ground-level jail door and speak to the first carpenter to trigger the sword-fighting guard. Keep moving around her, dodge the leaping spin strike and attack after her combination; pick up her key and unlock the cell.",
         "For Saburo, leave Shiro’s cell exit and immediately enter left. Stun the stairway guard, climb, turn right twice and exit upstairs; turn left outside and enter the nearest door. Free him after the guard fight. For Jiro, take his opposite stairs exit, then the outside right door. Hookshot across the guarded room’s upper level, climb out and drop to the east-facing door; stun its corner patrol, then turn left to the cell. For Ichiro, return outside from Jiro, drop to ground level and enter the right door; descend to the final cell and win its guard key.",
         "After the fourth rescue accept Gerudo Pass, which ends patrol arrests and opens the desert gate. Collect the fortress rooftop chest and wall token entries using Longshot. At night go to the archery range’s far target wall for its token.",
-        "Leave Proving Grounds until r31, after Silver Gauntlets and Mirror Shield, so its paid admission can cover every room in one visit. The horseback rewards follow in r32 after the desert temples."
+        "Complete horseback archery in the next part now that you have Epona, the Bow and Gerudo Pass. Leave the all-room Proving Grounds clear until after Silver Gauntlets and Hover Boots."
       ],
       "details": [],
       "warnings": [
@@ -3351,9 +3638,9 @@ window.GUIDE = {
         "qf-fortress"
       ],
       "dungeon": false,
-      "next": "r28",
+      "next": "r32",
       "start": "Gerudo Fortress: Gerudo Fortress",
-      "number": 25,
+      "number": 30,
       "objectiveIds": [
         "gerudo-pass",
         "carpenters-four",
@@ -3366,13 +3653,88 @@ window.GUIDE = {
         "gs-090"
       ],
       "expected": {
-        "gs": 79,
-        "hp": 31,
+        "gs": 84,
+        "hp": 33,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
       },
       "episode": "ep17",
-      "episodeNumber": 16
+      "episodeNumber": 18
+    },
+    {
+      "id": "r32",
+      "title": "Horseback archery and Malon’s obstacle course",
+      "region": "Gerudo Fortress",
+      "age": "Adult",
+      "time": "Day",
+      "requires": [
+        "Epona",
+        "Fairy Bow",
+        "Gerudo Pass"
+      ],
+      "steps": [
+        "At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited.",
+        "Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver.",
+        "The ranch obstacle-course cow was obtained before Forest Temple. Confirm it remains checked, then continue into the desert."
+      ],
+      "details": [],
+      "warnings": [
+        "Exact remake archery thresholds remain disputed between inspected sources. The ≥1,500 target is a conservative route goal, not a claim that the N64 thresholds are unchanged."
+      ],
+      "rewards": [
+        {
+          "id": "quiver-archery",
+          "type": "upgrade",
+          "name": "Biggest Quiver: 50 arrows",
+          "instructions": "After freeing the carpenters and gaining access, ride Epona to the horseback archery range. Aim for at least 1,500 points; claim the Heart Piece and repeat for the quiver if necessary. Verify the 50-arrow capacity in the reward dialogue. Exact remake prize thresholds are disputed; see the section warning.",
+          "route": "r32",
+          "sources": [
+            "zc-upgrades",
+            "qf-minigames",
+            "nl-epona",
+            "rpg-route"
+          ],
+          "core": true,
+          "sublocation": "Gerudo Fortress: horseback archery range"
+        },
+        {
+          "id": "archery-rewards",
+          "type": "activity",
+          "name": "Both unique horseback archery rewards",
+          "instructions": "At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver.",
+          "route": "r32",
+          "sources": [
+            "zc-upgrades",
+            "qf-minigames",
+            "nl-epona",
+            "rpg-route"
+          ],
+          "core": false
+        }
+      ],
+      "sources": [
+        "zc-upgrades",
+        "qf-minigames",
+        "nl-epona",
+        "rpg-route"
+      ],
+      "dungeon": false,
+      "next": "r28",
+      "start": "Gerudo Fortress: Horseback archery and Malon’s obstacle course",
+      "number": 31,
+      "objectiveIds": [
+        "quiver-archery",
+        "archery-rewards",
+        "hp-033"
+      ],
+      "expected": {
+        "gs": 84,
+        "hp": 34,
+        "boss": 6,
+        "hearts": 17
+      },
+      "episode": "ep17",
+      "episodeNumber": 18
     },
     {
       "id": "r28",
@@ -3467,7 +3829,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r29",
       "start": "Evil Desert Colossus: Mirage Desert and Evil Desert Colossus",
-      "number": 26,
+      "number": 32,
       "objectiveIds": [
         "requiem-spirit",
         "nayru-love",
@@ -3477,13 +3839,13 @@ window.GUIDE = {
         "gs-095"
       ],
       "expected": {
-        "gs": 81,
-        "hp": 31,
+        "gs": 86,
+        "hp": 34,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
       },
-      "episode": "ep17",
-      "episodeNumber": 16
+      "episode": "ep18",
+      "episodeNumber": 19
     },
     {
       "id": "r29",
@@ -3551,7 +3913,7 @@ window.GUIDE = {
       "dungeon": true,
       "next": "r30",
       "start": "Spirit Temple: Child Spirit Temple and the two remote beans",
-      "number": 27,
+      "number": 33,
       "objectiveIds": [
         "silver-gauntlets",
         "beans-remote",
@@ -3562,13 +3924,13 @@ window.GUIDE = {
         "gs-098"
       ],
       "expected": {
-        "gs": 86,
-        "hp": 31,
+        "gs": 91,
+        "hp": 34,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
       },
       "episode": "ep18",
-      "episodeNumber": 17
+      "episodeNumber": 19
     },
     {
       "id": "r30",
@@ -3727,7 +4089,7 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 28,
+      "number": 34,
       "objectiveIds": [
         "mirror-shield",
         "map-spirit",
@@ -3744,13 +4106,13 @@ window.GUIDE = {
         "hp-026"
       ],
       "expected": {
-        "gs": 89,
-        "hp": 33,
+        "gs": 94,
+        "hp": 36,
         "boss": 7,
-        "hearts": 18
+        "hearts": 19
       },
       "episode": "ep19",
-      "episodeNumber": 18
+      "episodeNumber": 20
     },
     {
       "id": "r25",
@@ -3897,7 +4259,7 @@ window.GUIDE = {
         "qf-shadow"
       ],
       "dungeon": true,
-      "next": "r26",
+      "next": "r31",
       "start": "Shadow Temple: Shadow Temple",
       "bossPlans": [
         {
@@ -3909,7 +4271,7 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 29,
+      "number": 35,
       "objectiveIds": [
         "nocturne-shadow",
         "hover-boots",
@@ -3927,80 +4289,13 @@ window.GUIDE = {
         "gs-085"
       ],
       "expected": {
-        "gs": 94,
-        "hp": 33,
-        "boss": 8,
-        "hearts": 19
-      },
-      "episode": "ep16",
-      "episodeNumber": 19
-    },
-    {
-      "id": "r26",
-      "title": "Adult regional circuit: Longshot, Hammer and beans",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Night for outdoor tokens",
-      "requires": [
-        "Longshot",
-        "Megaton Hammer",
-        "Scarecrow Song",
-        "Song of Storms"
-      ],
-      "steps": [
-        "Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern.",
-        "Return to Dodongo Cavern for the Scarecrow/high-ledge token and the adult-access remainder listed in the tracker. The Bomb Bag and story reward are already complete; do not replay the boss.",
-        "Ride the child-planted Lost Woods beans and Graveyard bean for high ledges and their collectibles. Use Longshot from the roof access in Kakariko for the high night token, and speak to the rooftop man if his Heart Piece was deferred.",
-        "Finish the Kakariko shooting-gallery reward if missed earlier, and use Hammer on red rocks hiding tokens and grottos along Death Mountain. Prefer warp-and-local loops over repeatedly riding across the whole field.",
-        "At Hyrule Field’s spinning-leaf holes use Song of Storms; in bomb-marked holes bomb the entrance. Open the listed local grotto chests and free any unique cow encounter before riding west to Gerudo Valley. The remote crater and Colossus bean flights remain intentionally scheduled after r29.",
-        "Visit the ruined castle exterior while an adult: Longshot the token on the ruined building wall now. This makes the full 100-token reward claim in r34 possible before the final-castle story sequence."
-      ],
-      "details": [],
-      "warnings": [
-        "This is a region circuit tied to individual collectible records, not permission to check unvisited pickups. Leave crater/Colossus bean rewards unchecked until the child planting trip."
-      ],
-      "rewards": [
-        {
-          "id": "adult-mainland-sweep",
-          "type": "quest",
-          "name": "Adult mainland circuit completed",
-          "instructions": "Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern. Return to Dodongo Cavern for the Scarecrow/high-ledge token and the adult-access remainder listed in the tracker. The Bomb Bag and story reward are already complete; do not replay the boss. Visit the ruined castle exterior while an adult: Longshot the token on the ruined building wall now. This makes the full 100-token reward claim in r34 possible before the final-castle story sequence.",
-          "route": "r26",
-          "sources": [
-            "rpg-route",
-            "zc-nocturne",
-            "zc-maps"
-          ],
-          "core": true
-        }
-      ],
-      "sources": [
-        "rpg-route",
-        "zc-nocturne",
-        "zc-maps"
-      ],
-      "dungeon": false,
-      "next": "r31",
-      "start": "Hyrule: Adult regional circuit",
-      "number": 30,
-      "objectiveIds": [
-        "adult-mainland-sweep",
-        "grotto-07",
-        "gs-053",
-        "gs-044",
-        "gs-035",
-        "hp-010",
-        "gs-019",
-        "gs-061"
-      ],
-      "expected": {
         "gs": 99,
-        "hp": 34,
+        "hp": 36,
         "boss": 8,
-        "hearts": 19
+        "hearts": 20
       },
       "episode": "ep16",
-      "episodeNumber": 19
+      "episodeNumber": 21
     },
     {
       "id": "r31",
@@ -4082,9 +4377,9 @@ window.GUIDE = {
         "zsr-remake"
       ],
       "dungeon": true,
-      "next": "r32",
+      "next": "r33",
       "start": "Gerudo Proving Grounds: Gerudo Proving Grounds",
-      "number": 31,
+      "number": 36,
       "objectiveIds": [
         "ice-arrows",
         "proving-nine-keys",
@@ -4092,104 +4387,12 @@ window.GUIDE = {
       ],
       "expected": {
         "gs": 99,
-        "hp": 34,
+        "hp": 36,
         "boss": 8,
-        "hearts": 19
+        "hearts": 20
       },
       "episode": "ep20",
-      "episodeNumber": 20
-    },
-    {
-      "id": "r32",
-      "title": "Horseback archery and Malon’s obstacle course",
-      "region": "Gerudo Fortress",
-      "age": "Adult",
-      "time": "Day",
-      "requires": [
-        "Epona",
-        "Fairy Bow",
-        "Gerudo Pass",
-        "Shadow Medallion"
-      ],
-      "steps": [
-        "At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited.",
-        "Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver.",
-        "At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house.",
-        "Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded."
-      ],
-      "details": [],
-      "warnings": [
-        "Exact remake archery thresholds remain disputed between inspected sources. The ≥1,500 target is a conservative route goal, not a claim that the N64 thresholds are unchanged."
-      ],
-      "rewards": [
-        {
-          "id": "quiver-archery",
-          "type": "upgrade",
-          "name": "Biggest Quiver: 50 arrows",
-          "instructions": "After freeing the carpenters and gaining access, ride Epona to the horseback archery range. Aim for at least 1,500 points; claim the Heart Piece and repeat for the quiver if necessary. Verify the 50-arrow capacity in the reward dialogue. Exact remake prize thresholds are disputed; see the section warning.",
-          "route": "r32",
-          "sources": [
-            "zc-upgrades",
-            "qf-minigames",
-            "nl-epona",
-            "rpg-route"
-          ],
-          "core": true,
-          "sublocation": "Gerudo Fortress: horseback archery range"
-        },
-        {
-          "id": "cow-link-house",
-          "type": "quest",
-          "name": "Lon Lon cow in Link’s house",
-          "instructions": "At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house. Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded.",
-          "route": "r32",
-          "sources": [
-            "zc-upgrades",
-            "qf-minigames",
-            "nl-epona",
-            "rpg-route"
-          ],
-          "core": true
-        },
-        {
-          "id": "archery-rewards",
-          "type": "activity",
-          "name": "Both unique horseback archery rewards",
-          "instructions": "At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver. At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house. Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded.",
-          "route": "r32",
-          "sources": [
-            "zc-upgrades",
-            "qf-minigames",
-            "nl-epona",
-            "rpg-route"
-          ],
-          "core": false
-        }
-      ],
-      "sources": [
-        "zc-upgrades",
-        "qf-minigames",
-        "nl-epona",
-        "rpg-route"
-      ],
-      "dungeon": false,
-      "next": "r33",
-      "start": "Gerudo Fortress: Horseback archery and Malon’s obstacle course",
-      "number": 32,
-      "objectiveIds": [
-        "quiver-archery",
-        "cow-link-house",
-        "archery-rewards",
-        "hp-033"
-      ],
-      "expected": {
-        "gs": 99,
-        "hp": 35,
-        "boss": 8,
-        "hearts": 19
-      },
-      "episode": "ep21",
-      "episodeNumber": 21
+      "episodeNumber": 22
     },
     {
       "id": "r33",
@@ -4244,7 +4447,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r34",
       "start": "Hyrule: Dungeon and chest audit before the finale",
-      "number": 33,
+      "number": 37,
       "objectiveIds": [
         "dungeon-audit",
         "grotto-34",
@@ -4252,12 +4455,12 @@ window.GUIDE = {
       ],
       "expected": {
         "gs": 100,
-        "hp": 35,
+        "hp": 36,
         "boss": 8,
-        "hearts": 19
+        "hearts": 20
       },
       "episode": "ep22",
-      "episodeNumber": 22
+      "episodeNumber": 23
     },
     {
       "id": "r34",
@@ -4278,43 +4481,6 @@ window.GUIDE = {
       "warnings": [],
       "rewards": [
         {
-          "id": "echo-gem",
-          "type": "item",
-          "name": "Echo Gem",
-          "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
-          "route": "r34",
-          "sources": [
-            "nl-skull-rewards",
-            "zc-checklist"
-          ],
-          "core": true
-        },
-        {
-          "id": "giant-wallet",
-          "type": "upgrade",
-          "name": "Giant’s Wallet: 1,000 rupees",
-          "instructions": "Enter the House of Skulltula after collecting 30 different Gold Skulltula tokens. Speak to the restored family member for the Giant's Wallet, raising this remake route's capacity to 1,000 rupees. Claim immediately on any visit after reaching 30; do not wait for the final audit if needed sooner.",
-          "route": "r34",
-          "sources": [
-            "nl-skull-rewards",
-            "zc-checklist"
-          ],
-          "core": true,
-          "sublocation": "Kakariko Village: House of Skulltula"
-        },
-        {
-          "id": "skulltula-bombchus",
-          "type": "activity",
-          "name": "40-token Bombchu reward",
-          "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. After all 100 distinct tokens are collected, speak to the restored father for the final rupee reward. Leave 200 rupees of wallet space before taking a Gold Rupee; spending excess money before the reward avoids wasting it. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
-          "route": "r34",
-          "sources": [
-            "nl-skull-rewards",
-            "zc-checklist"
-          ],
-          "core": false
-        },
-        {
           "id": "skulltula-family",
           "type": "quest",
           "name": "100-token family restoration and final reward",
@@ -4334,13 +4500,9 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r35",
       "start": "Kakariko Village: House of Skulltula",
-      "number": 34,
+      "number": 38,
       "objectiveIds": [
-        "echo-gem",
-        "giant-wallet",
-        "skulltula-bombchus",
-        "skulltula-family",
-        "hp-007"
+        "skulltula-family"
       ],
       "expected": {
         "gs": 100,
@@ -4349,7 +4511,7 @@ window.GUIDE = {
         "hearts": 20
       },
       "episode": "ep22",
-      "episodeNumber": 22
+      "episodeNumber": 23
     },
     {
       "id": "r35",
@@ -4394,7 +4556,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r36",
       "start": "Hyrule: Final cleanup",
-      "number": 35,
+      "number": 39,
       "objectiveIds": [
         "pre-final-audit"
       ],
@@ -4405,7 +4567,7 @@ window.GUIDE = {
         "hearts": 20
       },
       "episode": "ep22",
-      "episodeNumber": 22
+      "episodeNumber": 23
     },
     {
       "id": "r36",
@@ -4457,7 +4619,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r37",
       "start": "Temple of Time: Light and Darkness",
-      "number": 36,
+      "number": 40,
       "objectiveIds": [
         "light-arrows",
         "rainbow-bridge"
@@ -4469,7 +4631,7 @@ window.GUIDE = {
         "hearts": 20
       },
       "episode": "ep23",
-      "episodeNumber": 23
+      "episodeNumber": 24
     },
     {
       "id": "r37",
@@ -4541,7 +4703,7 @@ window.GUIDE = {
       "dungeon": true,
       "next": "r38",
       "start": "Ganondorf’s Castle: Ganondorf’s Castle",
-      "number": 37,
+      "number": 41,
       "objectiveIds": [
         "golden-gauntlets",
         "barrier-shadow",
@@ -4554,7 +4716,7 @@ window.GUIDE = {
         "hearts": 20
       },
       "episode": "ep23",
-      "episodeNumber": 23
+      "episodeNumber": 24
     },
     {
       "id": "r38",
@@ -4599,7 +4761,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "r39",
       "start": "Ganondorf’s Castle exterior: Great Fairy of Courage",
-      "number": 38,
+      "number": 42,
       "objectiveIds": [
         "double-defence"
       ],
@@ -4610,7 +4772,7 @@ window.GUIDE = {
         "hearts": 20
       },
       "episode": "ep23",
-      "episodeNumber": 23
+      "episodeNumber": 24
     },
     {
       "id": "r39",
@@ -4733,7 +4895,7 @@ window.GUIDE = {
       "dungeon": true,
       "next": "r40",
       "start": "Ganondorf’s Castle: Ganondorf’s Castle",
-      "number": 39,
+      "number": 43,
       "objectiveIds": [
         "barrier-spirit",
         "barrier-light",
@@ -4748,7 +4910,7 @@ window.GUIDE = {
         "boss": 8,
         "hearts": 20
       },
-      "episode": "ep24",
+      "episode": "ep23",
       "episodeNumber": 24
     },
     {
@@ -4847,7 +5009,7 @@ window.GUIDE = {
           ]
         }
       ],
-      "number": 40,
+      "number": 44,
       "objectiveIds": [
         "boss-key-final",
         "ganondorf-defeated",
@@ -4860,7 +5022,7 @@ window.GUIDE = {
         "hearts": 20
       },
       "episode": "ep24",
-      "episodeNumber": 24
+      "episodeNumber": 25
     },
     {
       "id": "r41",
@@ -4958,7 +5120,7 @@ window.GUIDE = {
       "dungeon": false,
       "next": "Save, export progress, and review optional records.",
       "start": "Hall of Fallen Foes: Hall of Fallen Foes and optional completion records",
-      "number": 41,
+      "number": 45,
       "objectiveIds": [
         "hall-statues",
         "hall-rematches",
@@ -4972,14 +5134,14 @@ window.GUIDE = {
         "boss": 8,
         "hearts": 20
       },
-      "episode": "ep25",
+      "episode": "ep24",
       "episodeNumber": 25
     }
   ],
   "episodes": [
     {
       "id": "ep01",
-      "title": "One Sword, One Shield... Let's Save Hyrule",
+      "title": "One Sword, One Shield... Let’s Save Hyrule",
       "sections": [
         "r01",
         "r02"
@@ -4988,7 +5150,7 @@ window.GUIDE = {
         "min": 20,
         "max": 30
       },
-      "durationNote": "Includes starting equipment, the full Deku Tree sweep and Gohma.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 1,
       "expected": {
         "gs": 4,
@@ -4999,16 +5161,16 @@ window.GUIDE = {
     },
     {
       "id": "ep02",
-      "title": "Sneaking Into Hyrule Castle Changes Everything",
+      "title": "Castle Secrets and Lost Woods Rewards",
       "sections": [
         "r03",
         "r04"
       ],
       "durationMinutes": {
-        "min": 20,
-        "max": 35
+        "min": 25,
+        "max": 40
       },
-      "durationNote": "Castle stealth, story dialogue, Lost Woods games and soil tokens; memory-game retries can add time.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 2,
       "expected": {
         "gs": 11,
@@ -5019,95 +5181,96 @@ window.GUIDE = {
     },
     {
       "id": "ep03",
-      "title": "Kakariko Is Hiding More Than You Think",
+      "title": "Before Dodongo: Ranch, Fishing and Every Open Heart",
       "sections": [
         "r05",
-        "r06"
+        "r06",
+        "r45"
       ],
       "durationMinutes": {
-        "min": 25,
-        "max": 40
+        "min": 60,
+        "max": 100
       },
-      "durationNote": "Cucco gathering, village night tokens, grave digging and the Goron City visit; digging luck varies.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 3,
       "expected": {
-        "gs": 17,
-        "hp": 7,
+        "gs": 19,
+        "hp": 11,
         "boss": 1,
-        "hearts": 5
+        "hearts": 6
       }
     },
     {
       "id": "ep04",
-      "title": "Bombs, Dodongos and a Trip Up Death Mountain",
+      "title": "Bombs Unlock a Mountain of Side Quests",
       "sections": [
         "r07",
         "r08"
       ],
       "durationMinutes": {
-        "min": 25,
-        "max": 40
-      },
-      "durationNote": "Full Dodongo Cavern route, boss, summit fountain and mountain pickups.",
-      "number": 4,
-      "expected": {
-        "gs": 25,
-        "hp": 9,
-        "boss": 2,
-        "hearts": 7
-      }
-    },
-    {
-      "id": "ep05",
-      "title": "Hyrule Has a Minigame Problem... and I Need Every Prize",
-      "sections": [
-        "r09",
-        "r10"
-      ],
-      "durationMinutes": {
         "min": 30,
         "max": 45
       },
-      "durationNote": "Ranch games, shooting, bowling, river traversal and diving; allow extra time for perfect scores.",
-      "number": 5,
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 4,
       "expected": {
-        "gs": 30,
-        "hp": 14,
+        "gs": 27,
+        "hp": 13,
         "boss": 2,
         "hearts": 8
       }
     },
     {
-      "id": "ep06",
-      "title": "Swallowed by Jabu-Jabu, Stuck With Ruto",
+      "id": "ep05",
+      "title": "Before Jabu: Games, Hearts and Fairy Magic",
       "sections": [
-        "r11"
+        "r09",
+        "r10"
       ],
       "durationMinutes": {
-        "min": 20,
-        "max": 30
+        "min": 50,
+        "max": 85
       },
-      "durationNote": "Full Jabu-Jabu clear with Ruto, all four tokens and Barinade.",
-      "number": 6,
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 5,
       "expected": {
-        "gs": 34,
-        "hp": 14,
-        "boss": 3,
+        "gs": 31,
+        "hp": 17,
+        "boss": 2,
         "hearts": 9
       }
     },
     {
+      "id": "ep06",
+      "title": "Jabu-Jabu and the Boomerang",
+      "sections": [
+        "r11"
+      ],
+      "durationMinutes": {
+        "min": 25,
+        "max": 40
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 6,
+      "expected": {
+        "gs": 35,
+        "hp": 17,
+        "boss": 3,
+        "hearts": 10
+      }
+    },
+    {
       "id": "ep07",
-      "title": "One Last Childhood Adventure Before Everything Changes",
+      "title": "Finish Childhood Before Drawing the Sword",
       "sections": [
         "r12",
         "r13"
       ],
       "durationMinutes": {
-        "min": 35,
-        "max": 55
+        "min": 45,
+        "max": 75
       },
-      "durationNote": "Long child cleanup circuit, mask trades, upgrades, fishing and the Door of Time scenes.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 7,
       "expected": {
         "gs": 43,
@@ -5118,309 +5281,309 @@ window.GUIDE = {
     },
     {
       "id": "ep08",
-      "title": "Seven Years Later... What Happened to Hyrule?",
+      "title": "Epona, Hookshot and the Goron Tunic",
       "sections": [
-        "r14"
+        "r14",
+        "r42"
       ],
       "durationMinutes": {
-        "min": 20,
-        "max": 30
+        "min": 45,
+        "max": 70
       },
-      "durationNote": "Epona races, adult readings, Hookshot race, windmill and Scarecrow Song setup.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 8,
       "expected": {
-        "gs": 43,
-        "hp": 19,
+        "gs": 47,
+        "hp": 22,
         "boss": 3,
-        "hearts": 10
-      }
-    },
-    {
-      "id": "ep09",
-      "title": "The Forest Temple Is Haunted by More Than Ghosts",
-      "sections": [
-        "r15"
-      ],
-      "durationMinutes": {
-        "min": 30,
-        "max": 45
-      },
-      "durationNote": "Forest approach, all four Poes, dungeon collectibles and Phantom Ganon.",
-      "number": 9,
-      "expected": {
-        "gs": 50,
-        "hp": 19,
-        "boss": 4,
         "hearts": 11
       }
     },
     {
-      "id": "ep10",
-      "title": "Back to Childhood, Straight Into the Well of Nightmares",
-      "sections": [
-        "r16",
-        "r17"
-      ],
-      "durationMinutes": {
-        "min": 30,
-        "max": 45
-      },
-      "durationNote": "Bottom of the Well plus child field rewards, frogs, chest game and remaining bean planting.",
-      "number": 10,
-      "expected": {
-        "gs": 54,
-        "hp": 24,
-        "boss": 4,
-        "hearts": 13
-      }
-    },
-    {
-      "id": "ep11",
-      "title": "The Fire Temple Has a Dragon Problem",
-      "sections": [
-        "r18",
-        "r19"
-      ],
-      "durationMinutes": {
-        "min": 35,
-        "max": 55
-      },
-      "durationNote": "Adult shooting reward, full Fire Temple, Volvagia and mountain cleanup.",
-      "number": 11,
-      "expected": {
-        "gs": 62,
-        "hp": 26,
-        "boss": 5,
-        "hearts": 14
-      }
-    },
-    {
       "id": "ep12",
-      "title": "Zora's Domain Froze. The Answer Is in the Ice Cavern.",
+      "title": "Before Forest: Ice Cavern and the Zora Tunic",
       "sections": [
         "r20"
-      ],
-      "durationMinutes": {
-        "min": 20,
-        "max": 35
-      },
-      "durationNote": "Zora region traversal, Ice Cavern sweep, Blue Fire errands and underwater rewards.",
-      "number": 12,
-      "expected": {
-        "gs": 67,
-        "hp": 28,
-        "boss": 5,
-        "hearts": 15
-      }
-    },
-    {
-      "id": "ep13",
-      "title": "The Water Temple Has a Reputation. Let's Find Out Why.",
-      "sections": [
-        "r21"
-      ],
-      "durationMinutes": {
-        "min": 30,
-        "max": 45
-      },
-      "durationNote": "Planned water-level route, all five tokens, Dark Link and Morpha; puzzle backtracking can extend this.",
-      "number": 13,
-      "expected": {
-        "gs": 72,
-        "hp": 28,
-        "boss": 6,
-        "hearts": 16
-      }
-    },
-    {
-      "id": "ep14",
-      "title": "How Far Will I Go for Biggoron's Sword?",
-      "sections": [
-        "r22",
-        "r23"
-      ],
-      "durationMinutes": {
-        "min": 30,
-        "max": 45
-      },
-      "durationNote": "Lake rewards, adult fishing and the entire Biggoron delivery chain; fishing is the main variable.",
-      "number": 14,
-      "expected": {
-        "gs": 74,
-        "hp": 30,
-        "boss": 6,
-        "hearts": 16
-      }
-    },
-    {
-      "id": "ep15",
-      "title": "Ten Ghosts, One Horse, a Whole Lot of Bottles",
-      "sections": [
-        "r24"
-      ],
-      "durationMinutes": {
-        "min": 20,
-        "max": 40
-      },
-      "durationNote": "Ten Big Poes, riding between spawn points, bottle turn-ins and retries.",
-      "number": 15,
-      "expected": {
-        "gs": 75,
-        "hp": 30,
-        "boss": 6,
-        "hearts": 16
-      }
-    },
-    {
-      "id": "ep17",
-      "title": "Breaking Into Gerudo Fortress, Then Chasing a Ghost",
-      "sections": [
-        "r27",
-        "r28"
       ],
       "durationMinutes": {
         "min": 25,
         "max": 40
       },
-      "durationNote": "Four carpenter rescues, fortress and valley collectibles, desert crossing and Colossus setup.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 9,
+      "expected": {
+        "gs": 52,
+        "hp": 24,
+        "boss": 3,
+        "hearts": 12
+      }
+    },
+    {
+      "id": "ep14",
+      "title": "Biggoron Sword Before Forest Temple",
+      "sections": [
+        "r23"
+      ],
+      "durationMinutes": {
+        "min": 30,
+        "max": 50
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 10,
+      "expected": {
+        "gs": 52,
+        "hp": 24,
+        "boss": 3,
+        "hearts": 12
+      }
+    },
+    {
+      "id": "ep21",
+      "title": "Before Forest: Fishing, Hearts and Every Open Reward",
+      "sections": [
+        "r43"
+      ],
+      "durationMinutes": {
+        "min": 35,
+        "max": 60
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 11,
+      "expected": {
+        "gs": 57,
+        "hp": 27,
+        "boss": 3,
+        "hearts": 12
+      }
+    },
+    {
+      "id": "ep09",
+      "title": "Fully Equipped for the Forest Temple",
+      "sections": [
+        "r15"
+      ],
+      "durationMinutes": {
+        "min": 35,
+        "max": 50
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 12,
+      "expected": {
+        "gs": 62,
+        "hp": 27,
+        "boss": 4,
+        "hearts": 13
+      }
+    },
+    {
+      "id": "ep15",
+      "title": "The Bow Opens Hyrule: Quivers and Ten Big Poes",
+      "sections": [
+        "r44",
+        "r24"
+      ],
+      "durationMinutes": {
+        "min": 35,
+        "max": 60
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 13,
+      "expected": {
+        "gs": 62,
+        "hp": 27,
+        "boss": 4,
+        "hearts": 13
+      }
+    },
+    {
+      "id": "ep10",
+      "title": "Back to Childhood: Well, Frogs and Storms",
+      "sections": [
+        "r16",
+        "r17"
+      ],
+      "durationMinutes": {
+        "min": 45,
+        "max": 70
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 14,
+      "expected": {
+        "gs": 66,
+        "hp": 32,
+        "boss": 4,
+        "hearts": 15
+      }
+    },
+    {
+      "id": "ep11",
+      "title": "Fire Temple, Then Every Hammer Reward",
+      "sections": [
+        "r18",
+        "r19"
+      ],
+      "durationMinutes": {
+        "min": 45,
+        "max": 65
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 15,
+      "expected": {
+        "gs": 73,
+        "hp": 32,
+        "boss": 5,
+        "hearts": 16
+      }
+    },
+    {
+      "id": "ep13",
+      "title": "Water Temple, Then Fire Arrows",
+      "sections": [
+        "r21",
+        "r22"
+      ],
+      "durationMinutes": {
+        "min": 40,
+        "max": 65
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 16,
       "expected": {
-        "gs": 81,
-        "hp": 31,
+        "gs": 79,
+        "hp": 32,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
+      }
+    },
+    {
+      "id": "ep25",
+      "title": "Longshot Sweep Before the Desert",
+      "sections": [
+        "r26"
+      ],
+      "durationMinutes": {
+        "min": 25,
+        "max": 45
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 17,
+      "expected": {
+        "gs": 80,
+        "hp": 32,
+        "boss": 6,
+        "hearts": 17
+      }
+    },
+    {
+      "id": "ep17",
+      "title": "Gerudo Rescue and Horseback Archery",
+      "sections": [
+        "r27",
+        "r32"
+      ],
+      "durationMinutes": {
+        "min": 40,
+        "max": 65
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 18,
+      "expected": {
+        "gs": 84,
+        "hp": 34,
+        "boss": 6,
+        "hearts": 17
       }
     },
     {
       "id": "ep18",
-      "title": "The Spirit Temple Needs a Hero Half My Size",
+      "title": "Desert Magic and Child Spirit Temple",
       "sections": [
+        "r28",
         "r29"
       ],
       "durationMinutes": {
-        "min": 20,
-        "max": 30
+        "min": 45,
+        "max": 70
       },
-      "durationNote": "Two remote child bean stops, child Spirit Temple collectibles and Silver Gauntlets.",
-      "number": 17,
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 19,
       "expected": {
-        "gs": 86,
-        "hp": 31,
+        "gs": 91,
+        "hp": 34,
         "boss": 6,
-        "hearts": 16
+        "hearts": 17
       }
     },
     {
       "id": "ep19",
-      "title": "Twinrova Brought Fire and Ice. I Brought a Mirror.",
+      "title": "Twinrova and the Last Bean Flights",
       "sections": [
         "r30"
-      ],
-      "durationMinutes": {
-        "min": 30,
-        "max": 45
-      },
-      "durationNote": "Adult Spirit Temple, Mirror Shield, Twinrova and the delayed crater bean reward.",
-      "number": 18,
-      "expected": {
-        "gs": 89,
-        "hp": 33,
-        "boss": 7,
-        "hearts": 18
-      }
-    },
-    {
-      "id": "ep16",
-      "title": "I Saved the Shadow Temple for Last... Here We Go",
-      "sections": [
-        "r25",
-        "r26"
       ],
       "durationMinutes": {
         "min": 35,
         "max": 55
       },
-      "durationNote": "The final main temple, Bongo Bongo and the adult regional cleanup circuit; Spirit Temple is already complete.",
-      "number": 19,
-      "expected": {
-        "gs": 99,
-        "hp": 34,
-        "boss": 8,
-        "hearts": 19
-      }
-    },
-    {
-      "id": "ep20",
-      "title": "Nine Keys Stand Between Me and the Ice Arrows",
-      "sections": [
-        "r31"
-      ],
-      "durationMinutes": {
-        "min": 20,
-        "max": 35
-      },
-      "durationNote": "All nine keys, Ice Arrows and the complete Proving Grounds chest sweep.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 20,
       "expected": {
-        "gs": 99,
-        "hp": 34,
-        "boss": 8,
+        "gs": 94,
+        "hp": 36,
+        "boss": 7,
         "hearts": 19
       }
     },
     {
-      "id": "ep21",
-      "title": "Epona Carries This 100% Run",
+      "id": "ep16",
+      "title": "Shadow Temple: The Last Main Temple",
       "sections": [
-        "r32"
+        "r25"
       ],
       "durationMinutes": {
-        "min": 15,
-        "max": 30
+        "min": 35,
+        "max": 55
       },
-      "durationNote": "Both horseback archery prizes, Malon race and cow verification; retries can extend this.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 21,
       "expected": {
         "gs": 99,
-        "hp": 35,
-        "boss": 8,
-        "hearts": 19
-      }
-    },
-    {
-      "id": "ep22",
-      "title": "100 Skulltulas Later... What Am I Still Missing?",
-      "sections": [
-        "r33",
-        "r34",
-        "r35"
-      ],
-      "durationMinutes": {
-        "min": 15,
-        "max": 45
-      },
-      "durationNote": "Assumes earlier episode pickups are checked. Missing dungeon chests and remote rewards determine the length.",
-      "number": 22,
-      "expected": {
-        "gs": 100,
         "hp": 36,
         "boss": 8,
         "hearts": 20
       }
     },
     {
-      "id": "ep23",
-      "title": "Light Arrows, Golden Gauntlets... Time to Storm the Castle",
+      "id": "ep20",
+      "title": "All Nine Keys in the Proving Grounds",
       "sections": [
-        "r36",
-        "r37",
-        "r38"
+        "r31"
       ],
       "durationMinutes": {
-        "min": 15,
-        "max": 25
+        "min": 30,
+        "max": 50
       },
-      "durationNote": "Story scenes, Shadow Barrier, Golden Gauntlets and the final Great Fairy detour.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
+      "number": 22,
+      "expected": {
+        "gs": 99,
+        "hp": 36,
+        "boss": 8,
+        "hearts": 20
+      }
+    },
+    {
+      "id": "ep22",
+      "title": "Final Chests, Tokens and Inventory Audit",
+      "sections": [
+        "r33",
+        "r34",
+        "r35"
+      ],
+      "durationMinutes": {
+        "min": 20,
+        "max": 40
+      },
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 23,
       "expected": {
         "gs": 100,
@@ -5430,17 +5593,19 @@ window.GUIDE = {
       }
     },
     {
-      "id": "ep24",
-      "title": "Every Temple Led Here: The Final Fight With Ganon",
+      "id": "ep23",
+      "title": "Castle Trials and Doubled Defence",
       "sections": [
-        "r39",
-        "r40"
+        "r36",
+        "r37",
+        "r38",
+        "r39"
       ],
       "durationMinutes": {
-        "min": 35,
-        "max": 50
+        "min": 45,
+        "max": 70
       },
-      "durationNote": "Remaining five barriers, tower battles, both final bosses, escape and ending scenes.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 24,
       "expected": {
         "gs": 100,
@@ -5450,16 +5615,17 @@ window.GUIDE = {
       }
     },
     {
-      "id": "ep25",
-      "title": "I Beat Ganon. Now Every Boss Wants a Rematch.",
+      "id": "ep24",
+      "title": "Ganon and the Hall of Fallen Foes",
       "sections": [
+        "r40",
         "r41"
       ],
       "durationMinutes": {
         "min": 60,
-        "max": 150
+        "max": 100
       },
-      "durationNote": "Optional Hall audit, individual rematches and all three gauntlets. Assumes most statues are already earned; split across sessions if needed.",
+      "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time.",
       "number": 25,
       "expected": {
         "gs": 100,
@@ -6657,6 +6823,242 @@ window.GUIDE = {
       "collectionNumber": 7
     },
     {
+      "id": "bottle-talon",
+      "type": "bottle",
+      "name": "Talon’s milk bottle",
+      "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
+      "route": "r45",
+      "sources": [
+        "nl-epona",
+        "zc-minigames",
+        "vgc-bottles"
+      ],
+      "core": true,
+      "section": "r45",
+      "region": "Hyrule",
+      "age": "Child",
+      "time": "Day for games; night for ranch tree if needed",
+      "requires": [],
+      "routeNumber": 3,
+      "collectionTotal": 5,
+      "catalogueNumber": 3,
+      "collectionNumber": 3
+    },
+    {
+      "id": "epona-song",
+      "type": "song",
+      "name": "Epona’s Song",
+      "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
+      "route": "r45",
+      "sources": [
+        "nl-epona",
+        "zc-minigames",
+        "vgc-bottles"
+      ],
+      "core": true,
+      "section": "r45",
+      "region": "Hyrule",
+      "age": "Child",
+      "time": "Day for games; night for ranch tree if needed",
+      "requires": []
+    },
+    {
+      "id": "seed-bag-2",
+      "type": "upgrade",
+      "name": "Second Deku Seed Bag upgrade: 50",
+      "instructions": "In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.",
+      "route": "r45",
+      "sources": [
+        "nl-epona",
+        "zc-minigames",
+        "vgc-bottles"
+      ],
+      "core": true,
+      "section": "r45",
+      "region": "Hyrule",
+      "age": "Child",
+      "time": "Day for games; night for ranch tree if needed",
+      "requires": []
+    },
+    {
+      "id": "mask-keaton",
+      "type": "mask",
+      "name": "Keaton Mask traded",
+      "instructions": "Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r09.",
+      "route": "r45",
+      "sources": [
+        "nl-epona",
+        "zc-minigames",
+        "vgc-bottles"
+      ],
+      "core": true,
+      "section": "r45",
+      "region": "Hyrule",
+      "age": "Child",
+      "time": "Day for games; night for ranch tree if needed",
+      "requires": []
+    },
+    {
+      "id": "hp-001",
+      "type": "hp",
+      "number": 1,
+      "name": "Storage crawlspace",
+      "region": "Lon Lon Ranch",
+      "sublocation": "Storage crawlspace",
+      "age": "Child",
+      "time": "Any",
+      "requires": [],
+      "suggestedStage": "ranch-child",
+      "instructions": "Enter the rear ruined storage building. Move the blocking crates, crawl through the low rear opening, and collect the heart piece.",
+      "sourceIds": [
+        "c-keen-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r45",
+      "sources": [
+        "c-keen-hp"
+      ],
+      "routeNumber": 8,
+      "collectionTotal": 36,
+      "catalogueNumber": 1,
+      "collectionNumber": 8
+    },
+    {
+      "id": "gs-024",
+      "type": "gs",
+      "number": 24,
+      "name": "Garden tree",
+      "region": "Lon Lon Ranch",
+      "sublocation": "Garden tree",
+      "age": "Child",
+      "time": "Any",
+      "requires": [],
+      "suggestedStage": "ranch-child",
+      "instructions": "From the entrance take the left path behind the buildings; roll into the thin garden tree.",
+      "sourceIds": [
+        "c-vgc-ranch"
+      ],
+      "verification": "remake-source",
+      "section": "r45",
+      "sources": [
+        "c-vgc-ranch"
+      ],
+      "routeNumber": 18,
+      "collectionTotal": 100,
+      "catalogueNumber": 24,
+      "collectionNumber": 18
+    },
+    {
+      "id": "hp-019",
+      "type": "hp",
+      "number": 19,
+      "name": "Waterfall chamber",
+      "region": "Gerudo Valley",
+      "sublocation": "Waterfall chamber",
+      "age": "Child",
+      "time": "Any",
+      "requires": [
+        "Cucco"
+      ],
+      "suggestedStage": "child-valley",
+      "instructions": "Glide to the lower cow-side riverbank with the Cucco. Walk behind the large waterfall and climb the newly added stone steps to the piece.",
+      "sourceIds": [
+        "c-vgc-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r45",
+      "sources": [
+        "c-vgc-hp"
+      ],
+      "routeNumber": 9,
+      "collectionTotal": 36,
+      "catalogueNumber": 19,
+      "collectionNumber": 9
+    },
+    {
+      "id": "hp-020",
+      "type": "hp",
+      "number": 20,
+      "name": "Canyon ledge chest",
+      "region": "Gerudo Valley",
+      "sublocation": "Canyon ledge chest",
+      "age": "Child",
+      "time": "Any",
+      "requires": [
+        "Cucco"
+      ],
+      "suggestedStage": "child-valley",
+      "instructions": "At the entrance bridge, locate the narrow opposite ledge with a chest. Carry the Cucco across the gap and open the chest.",
+      "sourceIds": [
+        "c-vgc-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r45",
+      "sources": [
+        "c-vgc-hp"
+      ],
+      "routeNumber": 10,
+      "collectionTotal": 36,
+      "catalogueNumber": 20,
+      "collectionNumber": 10
+    },
+    {
+      "id": "hp-021",
+      "type": "hp",
+      "number": 21,
+      "name": "Child fishing prize",
+      "region": "Lake Hylia",
+      "sublocation": "Child fishing prize",
+      "age": "Child",
+      "time": "Any",
+      "requires": [
+        "Fishing fee"
+      ],
+      "suggestedStage": "lake-child",
+      "instructions": "Rent a rod, catch a large fish with the normal lure, keep it, and ask the owner to measure it. Target at least 60 cm.",
+      "sourceIds": [
+        "c-nl-fishing"
+      ],
+      "verification": "source-conflict",
+      "note": "Published thresholds conflict: VGC says over 50 cm; RPG Site says at least 55 cm; Nintendo Life obtained its prize with 59 cm. A 60 cm target clears all reported figures.",
+      "section": "r45",
+      "sources": [
+        "c-nl-fishing"
+      ],
+      "routeNumber": 11,
+      "collectionTotal": 36,
+      "catalogueNumber": 21,
+      "collectionNumber": 11
+    },
+    {
+      "id": "gs-025",
+      "type": "gs",
+      "number": 25,
+      "name": "Cow-bank soil",
+      "region": "Gerudo Valley",
+      "sublocation": "Cow-bank soil",
+      "age": "Child",
+      "time": "Any",
+      "requires": [
+        "Bottled Bug",
+        "Cucco"
+      ],
+      "suggestedStage": "child-valley",
+      "instructions": "Glide down with the entrance Cucco to the riverbank beside the Gerudo and cow. Release a bug into its soil.",
+      "sourceIds": [
+        "c-vgc-gerudo"
+      ],
+      "verification": "remake-source",
+      "section": "r45",
+      "sources": [
+        "c-vgc-gerudo"
+      ],
+      "routeNumber": 19,
+      "collectionTotal": 100,
+      "catalogueNumber": 25,
+      "collectionNumber": 19
+    },
+    {
       "id": "bomb-bag",
       "type": "item",
       "name": "Bomb Bag: 20 bombs",
@@ -6785,10 +7187,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-dodongo"
       ],
-      "routeNumber": 18,
+      "routeNumber": 20,
       "collectionTotal": 100,
       "catalogueNumber": 40,
-      "collectionNumber": 18
+      "collectionNumber": 20
     },
     {
       "id": "gs-041",
@@ -6812,10 +7214,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-dodongo"
       ],
-      "routeNumber": 19,
+      "routeNumber": 21,
       "collectionTotal": 100,
       "catalogueNumber": 41,
-      "collectionNumber": 19
+      "collectionNumber": 21
     },
     {
       "id": "gs-042",
@@ -6837,10 +7239,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-dodongo"
       ],
-      "routeNumber": 20,
+      "routeNumber": 22,
       "collectionTotal": 100,
       "catalogueNumber": 42,
-      "collectionNumber": 20
+      "collectionNumber": 22
     },
     {
       "id": "gs-043",
@@ -6864,10 +7266,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-dodongo"
       ],
-      "routeNumber": 21,
+      "routeNumber": 23,
       "collectionTotal": 100,
       "catalogueNumber": 43,
-      "collectionNumber": 21
+      "collectionNumber": 23
     },
     {
       "id": "magic-meter",
@@ -6967,10 +7369,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-mountain"
       ],
-      "routeNumber": 22,
+      "routeNumber": 24,
       "collectionTotal": 100,
       "catalogueNumber": 45,
-      "collectionNumber": 22
+      "collectionNumber": 24
     },
     {
       "id": "gs-036",
@@ -6994,10 +7396,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-mountain"
       ],
-      "routeNumber": 23,
+      "routeNumber": 25,
       "collectionTotal": 100,
       "catalogueNumber": 36,
-      "collectionNumber": 23
+      "collectionNumber": 25
     },
     {
       "id": "gs-037",
@@ -7021,10 +7423,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-mountain"
       ],
-      "routeNumber": 24,
+      "routeNumber": 26,
       "collectionTotal": 100,
       "catalogueNumber": 37,
-      "collectionNumber": 24
+      "collectionNumber": 26
     },
     {
       "id": "gs-047",
@@ -7046,10 +7448,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-crater"
       ],
-      "routeNumber": 25,
+      "routeNumber": 27,
       "collectionTotal": 100,
       "catalogueNumber": 47,
-      "collectionNumber": 25
+      "collectionNumber": 27
     },
     {
       "id": "hp-028",
@@ -7074,10 +7476,10 @@ window.GUIDE = {
       "sources": [
         "c-link-hp"
       ],
-      "routeNumber": 8,
+      "routeNumber": 12,
       "collectionTotal": 36,
       "catalogueNumber": 28,
-      "collectionNumber": 8
+      "collectionNumber": 12
     },
     {
       "id": "hp-004",
@@ -7101,68 +7503,10 @@ window.GUIDE = {
       "sources": [
         "c-keen-hp"
       ],
-      "routeNumber": 9,
+      "routeNumber": 13,
       "collectionTotal": 36,
       "catalogueNumber": 4,
-      "collectionNumber": 9
-    },
-    {
-      "id": "bottle-talon",
-      "type": "bottle",
-      "name": "Talon’s milk bottle",
-      "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
-      "route": "r09",
-      "sources": [
-        "nl-epona",
-        "zc-minigames",
-        "vgc-bottles"
-      ],
-      "core": true,
-      "section": "r09",
-      "region": "Lon Lon Ranch",
-      "age": "Child",
-      "time": "Day; night for ranch tokens",
-      "requires": [],
-      "routeNumber": 3,
-      "collectionTotal": 5,
-      "catalogueNumber": 3,
-      "collectionNumber": 3
-    },
-    {
-      "id": "epona-song",
-      "type": "song",
-      "name": "Epona’s Song",
-      "instructions": "At Lon Lon Ranch talk to Malon in the paddock; show the ocarina, copy her tune and play with her again for Epona’s Song and the Malon’s Friend thread. In the house, win Talon’s three-Super-Cucco search for a milk bottle. Super Cuccos hold their heads higher; track the three he throws rather than grabbing random birds.",
-      "route": "r09",
-      "sources": [
-        "nl-epona",
-        "zc-minigames",
-        "vgc-bottles"
-      ],
-      "core": true,
-      "section": "r09",
-      "region": "Lon Lon Ranch",
-      "age": "Child",
-      "time": "Day; night for ranch tokens",
-      "requires": []
-    },
-    {
-      "id": "seed-bag-2",
-      "type": "upgrade",
-      "name": "Second Deku Seed Bag upgrade: 50",
-      "instructions": "In Castle Town win a perfect round of the basic Shooting Gallery for the next seed-bag upgrade. Keep the reticle at the target’s spawning height and move horizontally; do not chase missed targets.",
-      "route": "r09",
-      "sources": [
-        "nl-epona",
-        "zc-minigames",
-        "vgc-bottles"
-      ],
-      "core": true,
-      "section": "r09",
-      "region": "Lon Lon Ranch",
-      "age": "Child",
-      "time": "Day; night for ranch tokens",
-      "requires": []
+      "collectionNumber": 13
     },
     {
       "id": "bomb-bag-bowling",
@@ -7201,15 +7545,120 @@ window.GUIDE = {
       "requires": []
     },
     {
-      "id": "mask-keaton",
-      "type": "mask",
-      "name": "Keaton Mask traded",
-      "instructions": "Use the market visit to borrow Keaton Mask, sell it to the Kakariko north gate guard, then repay and borrow Skull Mask. Keep Skull Mask for the Forest Stage before selling it in r12.",
+      "id": "magic-spin",
+      "type": "upgrade",
+      "name": "Enhanced magical spin attack",
+      "instructions": "Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible.",
       "route": "r09",
       "sources": [
-        "nl-epona",
-        "zc-minigames",
-        "vgc-bottles"
+        "nl-masks",
+        "nl-fairies",
+        "zc-upgrades",
+        "qf-beans",
+        "zsr-remake"
+      ],
+      "core": true,
+      "section": "r09",
+      "region": "Lon Lon Ranch",
+      "age": "Child",
+      "time": "Day; night for ranch tokens",
+      "requires": []
+    },
+    {
+      "id": "nut-bag-1",
+      "type": "upgrade",
+      "name": "Business Scrub nut capacity upgrade",
+      "instructions": "Bring bombs as a child. Bomb the boulder just outside the Sacred Grove entrance and enter the revealed grotto. Deflect the upgrade-selling Business Scrub's shot and buy its nut-capacity upgrade. Claim this before the Mask of Truth reward in this route.",
+      "route": "r09",
+      "sources": [
+        "nl-masks",
+        "nl-fairies",
+        "zc-upgrades",
+        "qf-beans",
+        "zsr-remake"
+      ],
+      "core": true,
+      "sublocation": "Lost Woods: grotto outside Sacred Grove",
+      "section": "r09",
+      "region": "Lon Lon Ranch",
+      "age": "Child",
+      "time": "Day; night for ranch tokens",
+      "requires": []
+    },
+    {
+      "id": "bomb-bag-goron",
+      "type": "upgrade",
+      "name": "Rolling Goron Bomb Bag upgrade: 40 final",
+      "instructions": "Return as a child with bombs. Find the large rolling Goron and time a bomb to stop him inside his tunnel; speak to him for the Bomb Bag upgrade. After the Bowling upgrade, this finishes the route's 40-bomb capacity.",
+      "route": "r09",
+      "sources": [
+        "nl-masks",
+        "nl-fairies",
+        "zc-upgrades",
+        "qf-beans",
+        "zsr-remake"
+      ],
+      "core": true,
+      "sublocation": "Goron City: rolling Goron tunnel",
+      "section": "r09",
+      "region": "Lon Lon Ranch",
+      "age": "Child",
+      "time": "Day; night for ranch tokens",
+      "requires": []
+    },
+    {
+      "id": "stick-bag-2",
+      "type": "upgrade",
+      "name": "Forest Stage stick capacity upgrade: 30",
+      "instructions": "As a child, enter Lost Woods from Kokiri Forest and take right, left, right, left, left. Drop into the butterfly-marked Forest Stage hole. Wear the Skull Mask before selling it to Skull Kid; approach the leader to claim the stick upgrade to 30. If already sold, borrow the mask again.",
+      "route": "r09",
+      "sources": [
+        "nl-masks",
+        "nl-fairies",
+        "zc-upgrades",
+        "qf-beans",
+        "zsr-remake"
+      ],
+      "core": true,
+      "sublocation": "Lost Woods: Forest Stage",
+      "section": "r09",
+      "region": "Lon Lon Ranch",
+      "age": "Child",
+      "time": "Day; night for ranch tokens",
+      "requires": []
+    },
+    {
+      "id": "mask-skull",
+      "type": "mask",
+      "name": "Skull Mask traded",
+      "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
+      "route": "r09",
+      "sources": [
+        "nl-masks",
+        "nl-fairies",
+        "zc-upgrades",
+        "qf-beans",
+        "zsr-remake"
+      ],
+      "core": true,
+      "section": "r09",
+      "region": "Lon Lon Ranch",
+      "age": "Child",
+      "time": "Day; night for ranch tokens",
+      "requires": []
+    },
+    {
+      "id": "mask-spooky",
+      "type": "mask",
+      "name": "Spooky Mask traded",
+      "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
+      "route": "r09",
+      "sources": [
+        "nl-masks",
+        "nl-fairies",
+        "zc-upgrades",
+        "qf-beans",
+        "zsr-remake"
       ],
       "core": true,
       "section": "r09",
@@ -7253,56 +7702,6 @@ window.GUIDE = {
       "note": "Source-listed location; exhaustive Thought total remains disputed."
     },
     {
-      "id": "hp-001",
-      "type": "hp",
-      "number": 1,
-      "name": "Storage crawlspace",
-      "region": "Lon Lon Ranch",
-      "sublocation": "Storage crawlspace",
-      "age": "Child",
-      "time": "Any",
-      "requires": [],
-      "suggestedStage": "ranch-child",
-      "instructions": "Enter the rear ruined storage building. Move the blocking crates, crawl through the low rear opening, and collect the heart piece.",
-      "sourceIds": [
-        "c-keen-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r09",
-      "sources": [
-        "c-keen-hp"
-      ],
-      "routeNumber": 10,
-      "collectionTotal": 36,
-      "catalogueNumber": 1,
-      "collectionNumber": 10
-    },
-    {
-      "id": "gs-024",
-      "type": "gs",
-      "number": 24,
-      "name": "Garden tree",
-      "region": "Lon Lon Ranch",
-      "sublocation": "Garden tree",
-      "age": "Child",
-      "time": "Any",
-      "requires": [],
-      "suggestedStage": "ranch-child",
-      "instructions": "From the entrance take the left path behind the buildings; roll into the thin garden tree.",
-      "sourceIds": [
-        "c-vgc-ranch"
-      ],
-      "verification": "remake-source",
-      "section": "r09",
-      "sources": [
-        "c-vgc-ranch"
-      ],
-      "routeNumber": 26,
-      "collectionTotal": 100,
-      "catalogueNumber": 24,
-      "collectionNumber": 26
-    },
-    {
       "id": "hp-031",
       "type": "hp",
       "number": 31,
@@ -7325,10 +7724,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-hp"
       ],
-      "routeNumber": 11,
+      "routeNumber": 14,
       "collectionTotal": 36,
       "catalogueNumber": 31,
-      "collectionNumber": 11
+      "collectionNumber": 14
     },
     {
       "id": "silver-scale",
@@ -7398,6 +7797,26 @@ window.GUIDE = {
         "nl-zora",
         "nl-scarecrow",
         "qf-beans"
+      ],
+      "core": true,
+      "section": "r10",
+      "region": "Zora’s Domain",
+      "age": "Child",
+      "time": "Day; night for outdoor tokens",
+      "requires": []
+    },
+    {
+      "id": "farore-wind",
+      "type": "item",
+      "name": "Farore’s Wind",
+      "instructions": "Before offering the fish to Jabu-Jabu, bomb the southeastern fountain wall, play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind.",
+      "route": "r10",
+      "sources": [
+        "nl-masks",
+        "nl-fairies",
+        "zc-upgrades",
+        "qf-beans",
+        "zsr-remake"
       ],
       "core": true,
       "section": "r10",
@@ -7519,10 +7938,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-zora"
       ],
-      "routeNumber": 27,
+      "routeNumber": 28,
       "collectionTotal": 100,
       "catalogueNumber": 49,
-      "collectionNumber": 27
+      "collectionNumber": 28
     },
     {
       "id": "hp-012",
@@ -7547,10 +7966,10 @@ window.GUIDE = {
       "sources": [
         "c-link-hp"
       ],
-      "routeNumber": 12,
+      "routeNumber": 15,
       "collectionTotal": 36,
       "catalogueNumber": 12,
-      "collectionNumber": 12
+      "collectionNumber": 15
     },
     {
       "id": "hp-013",
@@ -7574,10 +7993,10 @@ window.GUIDE = {
       "sources": [
         "c-rpg-hp"
       ],
-      "routeNumber": 13,
+      "routeNumber": 16,
       "collectionTotal": 36,
       "catalogueNumber": 13,
-      "collectionNumber": 13
+      "collectionNumber": 16
     },
     {
       "id": "gs-029",
@@ -7601,10 +8020,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-lake"
       ],
-      "routeNumber": 28,
+      "routeNumber": 29,
       "collectionTotal": 100,
       "catalogueNumber": 29,
-      "collectionNumber": 28
+      "collectionNumber": 29
     },
     {
       "id": "gs-030",
@@ -7626,10 +8045,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-lake"
       ],
-      "routeNumber": 29,
+      "routeNumber": 30,
       "collectionTotal": 100,
       "catalogueNumber": 30,
-      "collectionNumber": 29
+      "collectionNumber": 30
     },
     {
       "id": "hp-016",
@@ -7653,10 +8072,10 @@ window.GUIDE = {
       "sources": [
         "c-rpg-hp"
       ],
-      "routeNumber": 14,
+      "routeNumber": 17,
       "collectionTotal": 36,
       "catalogueNumber": 16,
-      "collectionNumber": 14
+      "collectionNumber": 17
     },
     {
       "id": "gs-054",
@@ -7678,10 +8097,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-zora"
       ],
-      "routeNumber": 30,
+      "routeNumber": 31,
       "collectionTotal": 100,
       "catalogueNumber": 54,
-      "collectionNumber": 30
+      "collectionNumber": 31
     },
     {
       "id": "boomerang",
@@ -7794,10 +8213,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-jabu"
       ],
-      "routeNumber": 31,
+      "routeNumber": 32,
       "collectionTotal": 100,
       "catalogueNumber": 57,
-      "collectionNumber": 31
+      "collectionNumber": 32
     },
     {
       "id": "gs-058",
@@ -7821,10 +8240,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-jabu"
       ],
-      "routeNumber": 32,
+      "routeNumber": 33,
       "collectionTotal": 100,
       "catalogueNumber": 58,
-      "collectionNumber": 32
+      "collectionNumber": 33
     },
     {
       "id": "gs-059",
@@ -7848,10 +8267,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-jabu"
       ],
-      "routeNumber": 33,
+      "routeNumber": 34,
       "collectionTotal": 100,
       "catalogueNumber": 59,
-      "collectionNumber": 33
+      "collectionNumber": 34
     },
     {
       "id": "gs-060",
@@ -7875,72 +8294,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-jabu"
       ],
-      "routeNumber": 34,
+      "routeNumber": 35,
       "collectionTotal": 100,
       "catalogueNumber": 60,
-      "collectionNumber": 34
-    },
-    {
-      "id": "farore-wind",
-      "type": "item",
-      "name": "Farore’s Wind",
-      "instructions": "At Zora Fountain bomb the rear rock wall; play Zelda’s Lullaby and pay 100 rupees for Farore’s Wind. Collect the high night token with the Boomerang before leaving.",
-      "route": "r12",
-      "sources": [
-        "nl-masks",
-        "nl-fairies",
-        "zc-upgrades",
-        "qf-beans",
-        "zsr-remake"
-      ],
-      "core": true,
-      "section": "r12",
-      "region": "Hyrule",
-      "age": "Child",
-      "time": "Day and night as specified per collectible",
-      "requires": []
-    },
-    {
-      "id": "stick-bag-2",
-      "type": "upgrade",
-      "name": "Forest Stage stick capacity upgrade: 30",
-      "instructions": "As a child, enter Lost Woods from Kokiri Forest and take right, left, right, left, left. Drop into the butterfly-marked Forest Stage hole. Wear the Skull Mask before selling it to Skull Kid; approach the leader to claim the stick upgrade to 30. If already sold, borrow the mask again.",
-      "route": "r12",
-      "sources": [
-        "nl-masks",
-        "nl-fairies",
-        "zc-upgrades",
-        "qf-beans",
-        "zsr-remake"
-      ],
-      "core": true,
-      "sublocation": "Lost Woods: Forest Stage",
-      "section": "r12",
-      "region": "Hyrule",
-      "age": "Child",
-      "time": "Day and night as specified per collectible",
-      "requires": []
-    },
-    {
-      "id": "nut-bag-1",
-      "type": "upgrade",
-      "name": "Business Scrub nut capacity upgrade",
-      "instructions": "Bring bombs as a child. Bomb the boulder just outside the Sacred Grove entrance and enter the revealed grotto. Deflect the upgrade-selling Business Scrub's shot and buy its nut-capacity upgrade. Claim this before the Mask of Truth reward in this route.",
-      "route": "r12",
-      "sources": [
-        "nl-masks",
-        "nl-fairies",
-        "zc-upgrades",
-        "qf-beans",
-        "zsr-remake"
-      ],
-      "core": true,
-      "sublocation": "Lost Woods: grotto outside Sacred Grove",
-      "section": "r12",
-      "region": "Hyrule",
-      "age": "Child",
-      "time": "Day and night as specified per collectible",
-      "requires": []
+      "collectionNumber": 35
     },
     {
       "id": "nut-bag-2",
@@ -7957,67 +8314,6 @@ window.GUIDE = {
       ],
       "core": true,
       "sublocation": "Lost Woods: Forest Stage",
-      "section": "r12",
-      "region": "Hyrule",
-      "age": "Child",
-      "time": "Day and night as specified per collectible",
-      "requires": []
-    },
-    {
-      "id": "bomb-bag-goron",
-      "type": "upgrade",
-      "name": "Rolling Goron Bomb Bag upgrade: 40 final",
-      "instructions": "Return as a child with bombs. Find the large rolling Goron and time a bomb to stop him inside his tunnel; speak to him for the Bomb Bag upgrade. After the Bowling upgrade, this finishes the route's 40-bomb capacity.",
-      "route": "r12",
-      "sources": [
-        "nl-masks",
-        "nl-fairies",
-        "zc-upgrades",
-        "qf-beans",
-        "zsr-remake"
-      ],
-      "core": true,
-      "sublocation": "Goron City: rolling Goron tunnel",
-      "section": "r12",
-      "region": "Hyrule",
-      "age": "Child",
-      "time": "Day and night as specified per collectible",
-      "requires": []
-    },
-    {
-      "id": "mask-skull",
-      "type": "mask",
-      "name": "Skull Mask traded",
-      "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
-      "route": "r12",
-      "sources": [
-        "nl-masks",
-        "nl-fairies",
-        "zc-upgrades",
-        "qf-beans",
-        "zsr-remake"
-      ],
-      "core": true,
-      "section": "r12",
-      "region": "Hyrule",
-      "age": "Child",
-      "time": "Day and night as specified per collectible",
-      "requires": []
-    },
-    {
-      "id": "mask-spooky",
-      "type": "mask",
-      "name": "Spooky Mask traded",
-      "instructions": "From the Lost Woods entrance go right, left, right, left, left; enter the butterfly-marked Forest Stage hole. Wear Skull Mask for the stick upgrade. Return to the entrance’s first-left Skull Kid, sell the mask, repay the shop and borrow Spooky Mask. Sell that to the Graveyard child by day, repay and borrow Bunny Hood.",
-      "route": "r12",
-      "sources": [
-        "nl-masks",
-        "nl-fairies",
-        "zc-upgrades",
-        "qf-beans",
-        "zsr-remake"
-      ],
-      "core": true,
       "section": "r12",
       "region": "Hyrule",
       "age": "Child",
@@ -8125,17 +8421,14 @@ window.GUIDE = {
       "requires": []
     },
     {
-      "id": "magic-spin",
-      "type": "upgrade",
-      "name": "Enhanced magical spin attack",
-      "instructions": "Bomb the boulder just outside the Sacred Grove for the other nut upgrade. In Goron City stop the large rolling Goron with a bomb in his tunnel for the other Bomb Bag upgrade. In Castle grounds visit the bombable fountain and pay 50 rupees for the magical spin enhancement, and complete the child fishing reward described in the attached collectible.",
+      "id": "echo-gem",
+      "type": "item",
+      "name": "Echo Gem",
+      "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
       "route": "r12",
       "sources": [
-        "nl-masks",
-        "nl-fairies",
-        "zc-upgrades",
-        "qf-beans",
-        "zsr-remake"
+        "nl-skull-rewards",
+        "zc-checklist"
       ],
       "core": true,
       "section": "r12",
@@ -8143,6 +8436,42 @@ window.GUIDE = {
       "age": "Child",
       "time": "Day and night as specified per collectible",
       "requires": []
+    },
+    {
+      "id": "giant-wallet",
+      "type": "upgrade",
+      "name": "Giant’s Wallet: 1,000 rupees",
+      "instructions": "Enter the House of Skulltula after collecting 30 different Gold Skulltula tokens. Speak to the restored family member for the Giant's Wallet, raising this remake route's capacity to 1,000 rupees. Claim immediately on any visit after reaching 30; do not wait for the final audit if needed sooner.",
+      "route": "r12",
+      "sources": [
+        "nl-skull-rewards",
+        "zc-checklist"
+      ],
+      "core": true,
+      "sublocation": "Kakariko Village: House of Skulltula",
+      "section": "r12",
+      "region": "Hyrule",
+      "age": "Child",
+      "time": "Day and night as specified per collectible",
+      "requires": []
+    },
+    {
+      "id": "skulltula-bombchus",
+      "type": "activity",
+      "name": "40-token Bombchu reward",
+      "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. After all 100 distinct tokens are collected, speak to the restored father for the final rupee reward. Leave 200 rupees of wallet space before taking a Gold Rupee; spending excess money before the reward avoids wasting it. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
+      "route": "r12",
+      "sources": [
+        "nl-skull-rewards",
+        "zc-checklist"
+      ],
+      "core": false,
+      "section": "r12",
+      "region": "Hyrule",
+      "age": "Child",
+      "time": "Day and night as specified per collectible",
+      "requires": [],
+      "optional": true
     },
     {
       "id": "thought-04",
@@ -8464,10 +8793,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-zora"
       ],
-      "routeNumber": 35,
+      "routeNumber": 36,
       "collectionTotal": 100,
       "catalogueNumber": 55,
-      "collectionNumber": 35
+      "collectionNumber": 36
     },
     {
       "id": "gs-050",
@@ -8491,10 +8820,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-zora"
       ],
-      "routeNumber": 36,
+      "routeNumber": 37,
       "collectionTotal": 100,
       "catalogueNumber": 50,
-      "collectionNumber": 36
+      "collectionNumber": 37
     },
     {
       "id": "gs-031",
@@ -8518,10 +8847,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-lake"
       ],
-      "routeNumber": 37,
+      "routeNumber": 38,
       "collectionTotal": 100,
       "catalogueNumber": 31,
-      "collectionNumber": 37
+      "collectionNumber": 38
     },
     {
       "id": "gs-022",
@@ -8545,10 +8874,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-ranch"
       ],
-      "routeNumber": 38,
+      "routeNumber": 39,
       "collectionTotal": 100,
       "catalogueNumber": 22,
-      "collectionNumber": 38
+      "collectionNumber": 39
     },
     {
       "id": "gs-023",
@@ -8573,10 +8902,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-ranch"
       ],
-      "routeNumber": 39,
+      "routeNumber": 40,
       "collectionTotal": 100,
       "catalogueNumber": 23,
-      "collectionNumber": 39
+      "collectionNumber": 40
     },
     {
       "id": "gs-021",
@@ -8600,10 +8929,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-kakariko"
       ],
-      "routeNumber": 40,
+      "routeNumber": 41,
       "collectionTotal": 100,
       "catalogueNumber": 21,
-      "collectionNumber": 40
+      "collectionNumber": 41
     },
     {
       "id": "gs-010",
@@ -8628,10 +8957,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-field"
       ],
-      "routeNumber": 41,
+      "routeNumber": 42,
       "collectionTotal": 100,
       "catalogueNumber": 10,
-      "collectionNumber": 41
+      "collectionNumber": 42
     },
     {
       "id": "gs-026",
@@ -8655,120 +8984,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-gerudo"
       ],
-      "routeNumber": 42,
-      "collectionTotal": 100,
-      "catalogueNumber": 26,
-      "collectionNumber": 42
-    },
-    {
-      "id": "hp-019",
-      "type": "hp",
-      "number": 19,
-      "name": "Waterfall chamber",
-      "region": "Gerudo Valley",
-      "sublocation": "Waterfall chamber",
-      "age": "Child",
-      "time": "Any",
-      "requires": [
-        "Cucco"
-      ],
-      "suggestedStage": "child-valley",
-      "instructions": "Glide to the lower cow-side riverbank with the Cucco. Walk behind the large waterfall and climb the newly added stone steps to the piece.",
-      "sourceIds": [
-        "c-vgc-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r12",
-      "sources": [
-        "c-vgc-hp"
-      ],
-      "routeNumber": 15,
-      "collectionTotal": 36,
-      "catalogueNumber": 19,
-      "collectionNumber": 15
-    },
-    {
-      "id": "hp-020",
-      "type": "hp",
-      "number": 20,
-      "name": "Canyon ledge chest",
-      "region": "Gerudo Valley",
-      "sublocation": "Canyon ledge chest",
-      "age": "Child",
-      "time": "Any",
-      "requires": [
-        "Cucco"
-      ],
-      "suggestedStage": "child-valley",
-      "instructions": "At the entrance bridge, locate the narrow opposite ledge with a chest. Carry the Cucco across the gap and open the chest.",
-      "sourceIds": [
-        "c-vgc-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r12",
-      "sources": [
-        "c-vgc-hp"
-      ],
-      "routeNumber": 16,
-      "collectionTotal": 36,
-      "catalogueNumber": 20,
-      "collectionNumber": 16
-    },
-    {
-      "id": "gs-025",
-      "type": "gs",
-      "number": 25,
-      "name": "Cow-bank soil",
-      "region": "Gerudo Valley",
-      "sublocation": "Cow-bank soil",
-      "age": "Child",
-      "time": "Any",
-      "requires": [
-        "Bottled Bug",
-        "Cucco"
-      ],
-      "suggestedStage": "child-valley",
-      "instructions": "Glide down with the entrance Cucco to the riverbank beside the Gerudo and cow. Release a bug into its soil.",
-      "sourceIds": [
-        "c-vgc-gerudo"
-      ],
-      "verification": "remake-source",
-      "section": "r12",
-      "sources": [
-        "c-vgc-gerudo"
-      ],
       "routeNumber": 43,
       "collectionTotal": 100,
-      "catalogueNumber": 25,
+      "catalogueNumber": 26,
       "collectionNumber": 43
-    },
-    {
-      "id": "hp-021",
-      "type": "hp",
-      "number": 21,
-      "name": "Child fishing prize",
-      "region": "Lake Hylia",
-      "sublocation": "Child fishing prize",
-      "age": "Child",
-      "time": "Any",
-      "requires": [
-        "Fishing fee"
-      ],
-      "suggestedStage": "lake-child",
-      "instructions": "Rent a rod, catch a large fish with the normal lure, keep it, and ask the owner to measure it. Target at least 60 cm.",
-      "sourceIds": [
-        "c-nl-fishing"
-      ],
-      "verification": "source-conflict",
-      "note": "Published thresholds conflict: VGC says over 50 cm; RPG Site says at least 55 cm; Nintendo Life obtained its prize with 59 cm. A 60 cm target clears all reported figures.",
-      "section": "r12",
-      "sources": [
-        "c-nl-fishing"
-      ],
-      "routeNumber": 17,
-      "collectionTotal": 36,
-      "catalogueNumber": 21,
-      "collectionNumber": 17
     },
     {
       "id": "ocarina-time",
@@ -8861,7 +9080,7 @@ window.GUIDE = {
       "id": "pocket-cucco",
       "type": "temporary",
       "name": "Pocket Egg and Pocket Cucco",
-      "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.",
+      "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.",
       "route": "r14",
       "sources": [
         "nl-epona",
@@ -8882,7 +9101,7 @@ window.GUIDE = {
       "id": "cojiro",
       "type": "temporary",
       "name": "Cojiro",
-      "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the planned full trade chain in r23.",
+      "instructions": "In Kakariko accept the Pocket Egg, wait for dawn or use Sun’s Song, then use the Pocket Cucco on Talon in the central house. Return the happy bird for Cojiro; keep Cojiro until the pre-Forest trade chain in r23.",
       "route": "r14",
       "sources": [
         "nl-epona",
@@ -9098,6 +9317,1100 @@ window.GUIDE = {
       "collectionNumber": 19
     },
     {
+      "id": "goron-tunic",
+      "type": "equipment",
+      "name": "Goron Tunic",
+      "instructions": "In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.",
+      "route": "r42",
+      "sources": [
+        "nl-fire",
+        "zc-fire",
+        "raider-fire",
+        "zc-upgrades"
+      ],
+      "core": true,
+      "section": "r42",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": []
+    },
+    {
+      "id": "bolero-fire",
+      "type": "song",
+      "name": "Bolero of Fire",
+      "instructions": "In Goron City stop the small rolling Goron with a bomb, speak through both topics and accept the free Goron Tunic. Equip it, pull Darunia’s statue and Hookshot across the broken crater bridge to meet Sheik for Bolero of Fire. Stop outside Fire Temple; this trip collects outdoor equipment first.",
+      "route": "r42",
+      "sources": [
+        "nl-fire",
+        "zc-fire",
+        "raider-fire",
+        "zc-upgrades"
+      ],
+      "core": true,
+      "section": "r42",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": []
+    },
+    {
+      "id": "grotto-24",
+      "type": "optional",
+      "category": "Grotto visits",
+      "number": 24,
+      "name": "Goron-side Baby Dodongo hole",
+      "region": "Death Mountain Trail",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Song of Storms"
+      ],
+      "section": "r42",
+      "instructions": "Exit Goron City onto the trail, move ahead-left toward the cliff edge and play Storms at the leafy plant. Below, avoid the dying Baby Dodongos' explosions while gathering rupees.",
+      "sourceIds": [
+        "g-nexzy-24"
+      ],
+      "verification": "reported-remake",
+      "note": "Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.",
+      "sources": [
+        "g-nexzy-24"
+      ]
+    },
+    {
+      "id": "grotto-25",
+      "type": "optional",
+      "category": "Grotto visits",
+      "number": 25,
+      "name": "Reported lava-tunnel sign challenge",
+      "region": "Goron City",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Hookshot"
+      ],
+      "section": "r42",
+      "instructions": "Check the city's side tunnel toward a lava gap; the reported route crosses with Hookshot. Read every sign before cutting any. The reported reward is a purple-rupee chest; exact sign sequence is unverified.",
+      "sourceIds": [
+        "g-quest-list"
+      ],
+      "verification": "unconfirmed-remake",
+      "note": "QuestFern explicitly marks this location as not yet confirmed in its remake research; treat the directions and contents as provisional. Do not assume an older-game location proves it.",
+      "sources": [
+        "g-quest-list"
+      ]
+    },
+    {
+      "id": "grotto-26",
+      "type": "optional",
+      "category": "Grotto visits",
+      "number": 26,
+      "name": "Summit-side seed cave",
+      "region": "Death Mountain Crater",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Bombs",
+        "Goron Tunic"
+      ],
+      "section": "r42",
+      "instructions": "From the summit entrance go straight, then left to the rock-covered hole. Break the cracked rock, descend, inspect the Gossip Stone and open the chest reported to contain a Business Scrub Seed.",
+      "sourceIds": [
+        "g-quest-mountain"
+      ],
+      "verification": "reported-remake",
+      "note": "Source does not identify the covering rock precisely. Use Bombs on a cracked rock; if it is a dark volcanic boulder, use the Hammer already carried on this adult visit.",
+      "sources": [
+        "g-quest-mountain"
+      ]
+    },
+    {
+      "id": "hp-027",
+      "type": "hp",
+      "number": 27,
+      "name": "Climbable-net alcove",
+      "region": "Death Mountain Crater",
+      "sublocation": "Climbable-net alcove",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Goron Tunic",
+        "Hookshot"
+      ],
+      "suggestedStage": "post-fire",
+      "instructions": "Near the summit-side crater entrance, face the central lava. Climb down the hanging grating to the lower alcove and collect the piece.",
+      "sourceIds": [
+        "c-link-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r42",
+      "sources": [
+        "c-link-hp"
+      ],
+      "routeNumber": 20,
+      "collectionTotal": 36,
+      "catalogueNumber": 27,
+      "collectionNumber": 20
+    },
+    {
+      "id": "hp-024",
+      "type": "hp",
+      "number": 24,
+      "name": "Ledge above Dodongo",
+      "region": "Death Mountain Trail",
+      "sublocation": "Ledge above Dodongo",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Planted Dodongo entrance bean"
+      ],
+      "suggestedStage": "adult-mountain",
+      "instructions": "Ride the bean planted beside Dodongo's Cavern as a child. Jump from its platform to the ledge above the entrance.",
+      "sourceIds": [
+        "c-vgc-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r42",
+      "sources": [
+        "c-vgc-hp"
+      ],
+      "routeNumber": 21,
+      "collectionTotal": 36,
+      "catalogueNumber": 24,
+      "collectionNumber": 21
+    },
+    {
+      "id": "gs-046",
+      "type": "gs",
+      "number": 46,
+      "name": "Ceiling by entrance",
+      "region": "Goron City",
+      "sublocation": "Ceiling by entrance",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-mountain",
+      "instructions": "From the city entrance move north, turn around, and aim up. Hookshot the gold spider on the ceiling.",
+      "sourceIds": [
+        "c-vgc-mountain"
+      ],
+      "verification": "remake-source",
+      "section": "r42",
+      "sources": [
+        "c-vgc-mountain"
+      ],
+      "routeNumber": 44,
+      "collectionTotal": 100,
+      "catalogueNumber": 46,
+      "collectionNumber": 44
+    },
+    {
+      "id": "gs-044",
+      "type": "gs",
+      "number": 44,
+      "name": "Scarecrow corridor ledge",
+      "region": "Dodongo's Cavern",
+      "sublocation": "Scarecrow corridor ledge",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Scarecrow's Song",
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-mountain",
+      "instructions": "Return to the southeast Baby Dodongo corridor. At the high balcony's summon swirl, play Scarecrow's Song and Hookshot up.",
+      "sourceIds": [
+        "c-vgc-dodongo"
+      ],
+      "verification": "remake-source",
+      "section": "r42",
+      "sources": [
+        "c-vgc-dodongo"
+      ],
+      "routeNumber": 45,
+      "collectionTotal": 100,
+      "catalogueNumber": 44,
+      "collectionNumber": 45
+    },
+    {
+      "id": "gs-035",
+      "type": "gs",
+      "number": 35,
+      "name": "Bean clearing ledge",
+      "region": "Lost Woods",
+      "sublocation": "Bean clearing ledge",
+      "age": "Adult",
+      "time": "Night",
+      "requires": [
+        "Planted Lost Woods bean"
+      ],
+      "suggestedStage": "adult-forest",
+      "instructions": "Return to the right-left-right-left-left clearing at night. Ride its previously planted bean to the high ledge spider.",
+      "sourceIds": [
+        "c-vgc-kokiri"
+      ],
+      "verification": "remake-source",
+      "section": "r42",
+      "sources": [
+        "c-vgc-kokiri"
+      ],
+      "routeNumber": 46,
+      "collectionTotal": 100,
+      "catalogueNumber": 35,
+      "collectionNumber": 46
+    },
+    {
+      "id": "hp-010",
+      "type": "hp",
+      "number": 10,
+      "name": "Bean-raised platform",
+      "region": "Graveyard",
+      "sublocation": "Bean-raised platform",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Planted Graveyard bean"
+      ],
+      "suggestedStage": "adult-kakariko",
+      "instructions": "Ride the bean planted on the graveyard's west side in childhood. Step onto the raised stone platform and collect the piece.",
+      "sourceIds": [
+        "c-quest-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r42",
+      "sources": [
+        "c-quest-hp"
+      ],
+      "routeNumber": 22,
+      "collectionTotal": 36,
+      "catalogueNumber": 10,
+      "collectionNumber": 22
+    },
+    {
+      "id": "gs-019",
+      "type": "gs",
+      "number": 19,
+      "name": "Cliff beside Impa's roof",
+      "region": "Kakariko Village",
+      "sublocation": "Cliff beside Impa's roof",
+      "age": "Adult",
+      "time": "Night",
+      "requires": [
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-kakariko",
+      "instructions": "Hookshot the vines left of Impa's house, jump onto its roof, then Hookshot the spider on the adjoining cliff.",
+      "sourceIds": [
+        "c-nl-gs"
+      ],
+      "verification": "remake-source",
+      "section": "r42",
+      "sources": [
+        "c-nl-gs"
+      ],
+      "routeNumber": 47,
+      "collectionTotal": 100,
+      "catalogueNumber": 19,
+      "collectionNumber": 47
+    },
+    {
+      "id": "map-ice",
+      "type": "dungeon-map",
+      "name": "Ice Cavern Map",
+      "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.",
+      "route": "r20",
+      "sources": [
+        "nl-ice",
+        "zc-ice",
+        "zsr-remake"
+      ],
+      "core": true,
+      "section": "r20",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "requires": []
+    },
+    {
+      "id": "compass-ice",
+      "type": "compass",
+      "name": "Ice Cavern Compass",
+      "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.",
+      "route": "r20",
+      "sources": [
+        "nl-ice",
+        "zc-ice",
+        "zsr-remake"
+      ],
+      "core": true,
+      "section": "r20",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "requires": []
+    },
+    {
+      "id": "iron-boots",
+      "type": "equipment",
+      "name": "Iron Boots",
+      "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
+      "route": "r20",
+      "sources": [
+        "nl-ice",
+        "zc-ice",
+        "zsr-remake"
+      ],
+      "core": true,
+      "section": "r20",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "requires": []
+    },
+    {
+      "id": "serenade-water",
+      "type": "song",
+      "name": "Serenade of Water",
+      "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
+      "route": "r20",
+      "sources": [
+        "nl-ice",
+        "zc-ice",
+        "zsr-remake"
+      ],
+      "core": true,
+      "section": "r20",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "requires": []
+    },
+    {
+      "id": "zora-tunic",
+      "type": "equipment",
+      "name": "Zora Tunic",
+      "instructions": "Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia.",
+      "route": "r20",
+      "sources": [
+        "nl-ice",
+        "zc-ice",
+        "zsr-remake"
+      ],
+      "core": true,
+      "section": "r20",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "requires": []
+    },
+    {
+      "id": "chests-ice",
+      "type": "chest",
+      "name": "Ice Cavern chest sweep",
+      "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.",
+      "route": "r20",
+      "sources": [
+        "nl-ice",
+        "zc-ice",
+        "zsr-remake"
+      ],
+      "core": false,
+      "section": "r20",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [],
+      "optional": true
+    },
+    {
+      "id": "thought-11",
+      "name": "Ice: thawed passage",
+      "type": "optional",
+      "category": "Fairy Thoughts",
+      "region": "Ice Cavern",
+      "age": "Adult",
+      "time": "Any",
+      "section": "r20",
+      "requires": [],
+      "instructions": "Melt red ice; inspect wall ahead.",
+      "optional": true,
+      "sources": [
+        "fairy-thoughts"
+      ],
+      "note": "Source-listed location; exhaustive Thought total remains disputed."
+    },
+    {
+      "id": "gs-051",
+      "type": "gs",
+      "number": 51,
+      "name": "Bean-route high cliff",
+      "region": "Zora River",
+      "sublocation": "Bean-route high cliff",
+      "age": "Adult",
+      "time": "Night",
+      "requires": [
+        "Planted River bean",
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-zora",
+      "instructions": "At night ride the river-entrance bean to the high island by the grotto and Gossip Stone; Hookshot the nearby cliff spider.",
+      "sourceIds": [
+        "c-rpg-gs"
+      ],
+      "verification": "source-conflict",
+      "note": "VGC requires the planted bean; Nintendo Life only lists Hookshot. This route uses the confirmed bean approach.",
+      "section": "r20",
+      "sources": [
+        "c-rpg-gs"
+      ],
+      "routeNumber": 48,
+      "collectionTotal": 100,
+      "catalogueNumber": 51,
+      "collectionNumber": 48
+    },
+    {
+      "id": "gs-052",
+      "type": "gs",
+      "number": 52,
+      "name": "Final bridge wall",
+      "region": "Zora River",
+      "sublocation": "Final bridge wall",
+      "age": "Adult",
+      "time": "Night",
+      "requires": [
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-zora",
+      "instructions": "Cross the last bridge before Domain at night. Look high on the rock wall and Hookshot the spider.",
+      "sourceIds": [
+        "c-vgc-zora"
+      ],
+      "verification": "remake-source",
+      "section": "r20",
+      "sources": [
+        "c-vgc-zora"
+      ],
+      "routeNumber": 49,
+      "collectionTotal": 100,
+      "catalogueNumber": 52,
+      "collectionNumber": 49
+    },
+    {
+      "id": "hp-017",
+      "type": "hp",
+      "number": 17,
+      "name": "Ice-floe piece",
+      "region": "Zora's Fountain",
+      "sublocation": "Ice-floe piece",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [],
+      "suggestedStage": "ice-cavern",
+      "instructions": "On the way to Ice Cavern, jump across the floating ice, branching onto the floe holding the heart piece.",
+      "sourceIds": [
+        "c-rpg-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r20",
+      "sources": [
+        "c-rpg-hp"
+      ],
+      "routeNumber": 23,
+      "collectionTotal": 36,
+      "catalogueNumber": 17,
+      "collectionNumber": 23
+    },
+    {
+      "id": "gs-073",
+      "type": "gs",
+      "number": 73,
+      "name": "Spinning blade wall",
+      "region": "Ice Cavern",
+      "sublocation": "Spinning blade wall",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Hookshot"
+      ],
+      "suggestedStage": "ice-cavern",
+      "instructions": "In the spinning-blade silver-rupee room, look high on the southwest wall; Hookshot the spider and token.",
+      "sourceIds": [
+        "c-vgc-ice"
+      ],
+      "verification": "remake-source",
+      "section": "r20",
+      "sources": [
+        "c-vgc-ice"
+      ],
+      "routeNumber": 50,
+      "collectionTotal": 100,
+      "catalogueNumber": 73,
+      "collectionNumber": 50
+    },
+    {
+      "id": "gs-074",
+      "type": "gs",
+      "number": 74,
+      "name": "Compass chamber wall",
+      "region": "Ice Cavern",
+      "sublocation": "Compass chamber wall",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Blue Fire",
+        "Hookshot"
+      ],
+      "suggestedStage": "ice-cavern",
+      "instructions": "Melt the eastern red-ice passage. In the compass chamber, aim northwest above the chest for the wall spider.",
+      "sourceIds": [
+        "c-vgc-ice"
+      ],
+      "verification": "remake-source",
+      "section": "r20",
+      "sources": [
+        "c-vgc-ice"
+      ],
+      "routeNumber": 51,
+      "collectionTotal": 100,
+      "catalogueNumber": 74,
+      "collectionNumber": 51
+    },
+    {
+      "id": "gs-075",
+      "type": "gs",
+      "number": 75,
+      "name": "Sliding block ceiling",
+      "region": "Ice Cavern",
+      "sublocation": "Sliding block ceiling",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Blue Fire",
+        "Hookshot"
+      ],
+      "suggestedStage": "ice-cavern",
+      "instructions": "In the large sliding-ice-block puzzle room, look at the ceiling near the entrance; Hookshot the gold spider.",
+      "sourceIds": [
+        "c-vgc-ice"
+      ],
+      "verification": "remake-source",
+      "section": "r20",
+      "sources": [
+        "c-vgc-ice"
+      ],
+      "routeNumber": 52,
+      "collectionTotal": 100,
+      "catalogueNumber": 75,
+      "collectionNumber": 52
+    },
+    {
+      "id": "hp-018",
+      "type": "hp",
+      "number": 18,
+      "name": "Pool bottom",
+      "region": "Zora's Fountain",
+      "sublocation": "Pool bottom",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Iron Boots"
+      ],
+      "suggestedStage": "ice-cavern",
+      "instructions": "After Ice Cavern, equip Iron Boots in the fountain pool. Sink to the piece surrounded by green rupees; remove boots to surface.",
+      "sourceIds": [
+        "c-rpg-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r20",
+      "sources": [
+        "c-rpg-hp"
+      ],
+      "routeNumber": 24,
+      "collectionTotal": 36,
+      "catalogueNumber": 18,
+      "collectionNumber": 24
+    },
+    {
+      "id": "odd-mushroom",
+      "type": "temporary",
+      "name": "Odd Mushroom",
+      "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "odd-poultice",
+      "type": "temporary",
+      "name": "Odd Poultice",
+      "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "poacher-saw",
+      "type": "temporary",
+      "name": "Poacher’s Saw",
+      "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "broken-goron-sword",
+      "type": "temporary",
+      "name": "Broken Goron Sword",
+      "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "prescription",
+      "type": "temporary",
+      "name": "Prescription",
+      "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "eyeball-frog",
+      "type": "temporary",
+      "name": "Eyeball Frog",
+      "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "eye-drops",
+      "type": "temporary",
+      "name": "Speciality Eye Drops",
+      "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "biggoron-receipt",
+      "type": "temporary",
+      "name": "Biggoron Sword Receipt",
+      "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": false,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": [],
+      "optional": true,
+      "category": "Temporary trade objects"
+    },
+    {
+      "id": "biggoron-sword",
+      "type": "equipment",
+      "name": "Biggoron Sword",
+      "instructions": "Before starting the timed trades, buy the Giant’s Knife from Medigoron if pursuing that historical equipment acquisition. Ride the Dodongo entrance bean to the high trail ledge and rehearse the summit climb, clearing climbable-wall spiders. Bring Broken Goron Sword to Biggoron at the summit for Prescription, then take it to the Blue-Fire-thawed King Zora. Accept Eyeball Frog only when ready to move. Aim to deliver within two and a half minutes: leave through the Domain waterfall, descend Zora River, ride Epona across Hyrule Field to Lake Hylia and enter the laboratory. The frozen underwater tunnel is blocked before Water Temple. Do not warp or stop for pickups. For the eye drops aim under three minutes to accommodate conflicting timer reports. Ride Epona from the laboratory to Kakariko, run up Death Mountain Trail, ride the planted Dodongo entrance bean to the upper ledge and climb directly to Biggoron. Use the rehearsed surface route; no warp songs during a timed delivery. Exchange the drops for the Receipt. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
+      "route": "r23",
+      "sources": [
+        "nl-biggoron",
+        "raider-biggoron",
+        "raider-early-trade"
+      ],
+      "core": true,
+      "section": "r23",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Day for Kakariko shops",
+      "requires": []
+    },
+    {
+      "id": "golden-scale",
+      "type": "upgrade",
+      "name": "Golden Scale",
+      "instructions": "At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.",
+      "route": "r43",
+      "sources": [
+        "nl-fishing",
+        "nl-scale",
+        "nl-arrows",
+        "nl-loach"
+      ],
+      "core": true,
+      "section": "r43",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": []
+    },
+    {
+      "id": "fishing-adult",
+      "type": "activity",
+      "name": "Adult fishing record rewarded",
+      "instructions": "At Lake Hylia ride the laboratory bean for the roof Heart Piece. Play the adult fishing session, retain a fish at least 60 cm and show the keeper for Golden Scale. Cast beyond the large fish near the submerged log, twitch the lure into view and steer with its resistance while reeling.",
+      "route": "r43",
+      "sources": [
+        "nl-fishing",
+        "nl-scale",
+        "nl-arrows",
+        "nl-loach"
+      ],
+      "core": false,
+      "section": "r43",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": [],
+      "optional": true
+    },
+    {
+      "id": "cow-link-house",
+      "type": "quest",
+      "name": "Lon Lon cow in Link’s house",
+      "instructions": "Complete Malon’s obstacle course on Epona after waking Talon in r14; verify the cow at Link’s house. Return to Kakariko for every currently earned Skulltula milestone, including the 50-token Heart Piece once your actual token count reaches 50.",
+      "route": "r43",
+      "sources": [
+        "zc-upgrades",
+        "qf-minigames",
+        "nl-epona",
+        "rpg-route"
+      ],
+      "core": true,
+      "section": "r43",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": []
+    },
+    {
+      "id": "grotto-07",
+      "type": "optional",
+      "category": "Grotto visits",
+      "number": 7,
+      "name": "West moat Tektite pool",
+      "region": "Hyrule Field",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Song of Storms",
+        "Iron Boots"
+      ],
+      "section": "r43",
+      "instructions": "West of Castle Town, cross the little river to the grass along the north moat bank. Play Storms at its leafy marker. Defeat the Blue Tektite; sink with Iron Boots to break the rupee crates.",
+      "sourceIds": [
+        "g-nexzy-07"
+      ],
+      "verification": "reported-remake",
+      "note": "Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.",
+      "sources": [
+        "g-nexzy-07"
+      ]
+    },
+    {
+      "id": "gs-002",
+      "type": "gs",
+      "number": 2,
+      "name": "Twins' House branch",
+      "region": "Kokiri Forest",
+      "sublocation": "Twins' House branch",
+      "age": "Adult",
+      "time": "Night",
+      "requires": [
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-forest",
+      "instructions": "Aim above the southeast Twins' House at its rear branch; Hookshot the spider and token.",
+      "sourceIds": [
+        "c-vgc-kokiri"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-vgc-kokiri"
+      ],
+      "routeNumber": 53,
+      "collectionTotal": 100,
+      "catalogueNumber": 2,
+      "collectionNumber": 53
+    },
+    {
+      "id": "gs-062",
+      "type": "gs",
+      "number": 62,
+      "name": "East maze wall",
+      "region": "Sacred Forest Grove",
+      "sublocation": "East maze wall",
+      "age": "Adult",
+      "time": "Night",
+      "requires": [
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-forest",
+      "instructions": "Climb the ladder from the Moblin maze to its upper walkway at night; Hookshot the spider on the east wall.",
+      "sourceIds": [
+        "c-vgc-kokiri"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-vgc-kokiri"
+      ],
+      "routeNumber": 54,
+      "collectionTotal": 100,
+      "catalogueNumber": 62,
+      "collectionNumber": 54
+    },
+    {
+      "id": "hp-022",
+      "type": "hp",
+      "number": 22,
+      "name": "Laboratory tower roof",
+      "region": "Lake Hylia",
+      "sublocation": "Laboratory tower roof",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Planted Lake Hylia bean"
+      ],
+      "suggestedStage": "adult-lake",
+      "instructions": "Ride the bean planted beside the laboratory as a child. Jump onto the tower balcony and climb to the rooftop heart piece.",
+      "sourceIds": [
+        "c-vgc-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-vgc-hp"
+      ],
+      "routeNumber": 25,
+      "collectionTotal": 36,
+      "catalogueNumber": 22,
+      "collectionNumber": 25
+    },
+    {
+      "id": "hp-023",
+      "type": "hp",
+      "number": 23,
+      "name": "Laboratory diving test",
+      "region": "Lake Hylia",
+      "sublocation": "Laboratory diving test",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Golden Scale"
+      ],
+      "suggestedStage": "adult-lake",
+      "instructions": "With Golden Scale, dive to the bottom of the laboratory tank without Iron Boots. Surface and speak to the scientist for the piece.",
+      "sourceIds": [
+        "c-vgc-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-vgc-hp"
+      ],
+      "routeNumber": 26,
+      "collectionTotal": 36,
+      "catalogueNumber": 23,
+      "collectionNumber": 26
+    },
+    {
+      "id": "gs-076",
+      "type": "gs",
+      "number": 76,
+      "name": "Laboratory submerged crate",
+      "region": "Lake Hylia",
+      "sublocation": "Laboratory submerged crate",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Iron Boots",
+        "Hookshot"
+      ],
+      "suggestedStage": "adult-lake",
+      "instructions": "Sink in the laboratory tank with Iron Boots. Roll through the bottom crate; Hookshot the released spider and token, then surface.",
+      "sourceIds": [
+        "c-vgc-lake"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-vgc-lake"
+      ],
+      "routeNumber": 55,
+      "collectionTotal": 100,
+      "catalogueNumber": 76,
+      "collectionNumber": 55
+    },
+    {
+      "id": "gs-009",
+      "type": "gs",
+      "number": 9,
+      "name": "Southeast marsh grotto crate",
+      "region": "Hyrule Field",
+      "sublocation": "Southeast marsh grotto crate",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [
+        "Bombs",
+        "Child grotto cleared"
+      ],
+      "suggestedStage": "adult-field",
+      "instructions": "First bomb this marsh grotto and kill its ordinary spider as a child. Return as an adult; break the crate for the gold spider.",
+      "sourceIds": [
+        "c-vgc-field"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-vgc-field"
+      ],
+      "routeNumber": 56,
+      "collectionTotal": 100,
+      "catalogueNumber": 9,
+      "collectionNumber": 56
+    },
+    {
+      "id": "gs-061",
+      "type": "gs",
+      "number": 61,
+      "name": "Ruined building wall",
+      "region": "Ganon's Castle Exterior",
+      "sublocation": "Ruined building wall",
+      "age": "Adult",
+      "time": "Night",
+      "requires": [
+        "Hookshot"
+      ],
+      "suggestedStage": "final-castle",
+      "instructions": "At night enter the former castle grounds. Take the right-hand path; face back toward the ruined building and Hookshot its spider.",
+      "sourceIds": [
+        "c-vgc-castle"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-vgc-castle"
+      ],
+      "routeNumber": 57,
+      "collectionTotal": 100,
+      "catalogueNumber": 61,
+      "collectionNumber": 57
+    },
+    {
+      "id": "hp-007",
+      "type": "hp",
+      "number": 7,
+      "name": "50-token reward",
+      "region": "Kakariko Village",
+      "sublocation": "50-token reward",
+      "age": "Either",
+      "time": "Any",
+      "requires": [
+        "50 Gold Skulltula Tokens"
+      ],
+      "suggestedStage": "token-rewards",
+      "instructions": "At 50 collected tokens, enter the House of Skulltula and speak to the last freed son for the heart piece.",
+      "sourceIds": [
+        "c-quest-hp"
+      ],
+      "verification": "remake-source",
+      "section": "r43",
+      "sources": [
+        "c-quest-hp"
+      ],
+      "routeNumber": 27,
+      "collectionTotal": 36,
+      "catalogueNumber": 7,
+      "collectionNumber": 27
+    },
+    {
       "id": "minuet-forest",
       "type": "song",
       "name": "Minuet of Forest",
@@ -9311,60 +10624,6 @@ window.GUIDE = {
       ]
     },
     {
-      "id": "gs-002",
-      "type": "gs",
-      "number": 2,
-      "name": "Twins' House branch",
-      "region": "Kokiri Forest",
-      "sublocation": "Twins' House branch",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-forest",
-      "instructions": "Aim above the southeast Twins' House at its rear branch; Hookshot the spider and token.",
-      "sourceIds": [
-        "c-vgc-kokiri"
-      ],
-      "verification": "remake-source",
-      "section": "r15",
-      "sources": [
-        "c-vgc-kokiri"
-      ],
-      "routeNumber": 44,
-      "collectionTotal": 100,
-      "catalogueNumber": 2,
-      "collectionNumber": 44
-    },
-    {
-      "id": "gs-062",
-      "type": "gs",
-      "number": 62,
-      "name": "East maze wall",
-      "region": "Sacred Forest Grove",
-      "sublocation": "East maze wall",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-forest",
-      "instructions": "Climb the ladder from the Moblin maze to its upper walkway at night; Hookshot the spider on the east wall.",
-      "sourceIds": [
-        "c-vgc-kokiri"
-      ],
-      "verification": "remake-source",
-      "section": "r15",
-      "sources": [
-        "c-vgc-kokiri"
-      ],
-      "routeNumber": 45,
-      "collectionTotal": 100,
-      "catalogueNumber": 62,
-      "collectionNumber": 45
-    },
-    {
       "id": "gs-063",
       "type": "gs",
       "number": 63,
@@ -9386,10 +10645,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-forest"
       ],
-      "routeNumber": 46,
+      "routeNumber": 58,
       "collectionTotal": 100,
       "catalogueNumber": 63,
-      "collectionNumber": 46
+      "collectionNumber": 58
     },
     {
       "id": "gs-064",
@@ -9413,10 +10672,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-forest"
       ],
-      "routeNumber": 47,
+      "routeNumber": 59,
       "collectionTotal": 100,
       "catalogueNumber": 64,
-      "collectionNumber": 47
+      "collectionNumber": 59
     },
     {
       "id": "gs-065",
@@ -9440,10 +10699,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-forest"
       ],
-      "routeNumber": 48,
+      "routeNumber": 60,
       "collectionTotal": 100,
       "catalogueNumber": 65,
-      "collectionNumber": 48
+      "collectionNumber": 60
     },
     {
       "id": "gs-066",
@@ -9468,10 +10727,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-forest"
       ],
-      "routeNumber": 49,
+      "routeNumber": 61,
       "collectionTotal": 100,
       "catalogueNumber": 66,
-      "collectionNumber": 49
+      "collectionNumber": 61
     },
     {
       "id": "gs-067",
@@ -9495,10 +10754,70 @@ window.GUIDE = {
       "sources": [
         "c-vgc-forest"
       ],
-      "routeNumber": 50,
+      "routeNumber": 62,
       "collectionTotal": 100,
       "catalogueNumber": 67,
-      "collectionNumber": 50
+      "collectionNumber": 62
+    },
+    {
+      "id": "quiver-gallery",
+      "type": "upgrade",
+      "name": "Bigger Quiver: 40 arrows",
+      "instructions": "Before entering Fire Temple, visit Kakariko's Shooting Gallery as an adult with the Fairy Bow. Hit all ten targets using the fifteen provided arrows. Claim the Bigger Quiver and check that capacity is now 40 arrows.",
+      "route": "r44",
+      "sources": [
+        "nl-fire",
+        "zc-fire",
+        "raider-fire",
+        "zc-upgrades"
+      ],
+      "core": true,
+      "sublocation": "Kakariko Village: adult Shooting Gallery",
+      "section": "r44",
+      "region": "Hyrule",
+      "age": "Adult",
+      "time": "Night for outdoor tokens; day for games",
+      "requires": []
+    },
+    {
+      "id": "bottle-poes",
+      "type": "bottle",
+      "name": "Big Poe bottle: fifth bottle",
+      "instructions": "Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.",
+      "route": "r24",
+      "sources": [
+        "qf-poes",
+        "vgc-bottles",
+        "zx-bottles"
+      ],
+      "core": true,
+      "section": "r24",
+      "region": "Hyrule Field",
+      "age": "Adult",
+      "time": "Any",
+      "requires": [],
+      "routeNumber": 5,
+      "collectionTotal": 5,
+      "catalogueNumber": 5,
+      "collectionNumber": 5
+    },
+    {
+      "id": "big-poes-ten",
+      "type": "quest",
+      "name": "All ten Big Poes sold",
+      "instructions": "Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.",
+      "route": "r24",
+      "sources": [
+        "qf-poes",
+        "vgc-bottles",
+        "zx-bottles"
+      ],
+      "core": true,
+      "section": "r24",
+      "region": "Hyrule Field",
+      "age": "Adult",
+      "time": "Any",
+      "requires": []
     },
     {
       "id": "prelude-light",
@@ -9677,10 +10996,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-well"
       ],
-      "routeNumber": 51,
+      "routeNumber": 63,
       "collectionTotal": 100,
       "catalogueNumber": 83,
-      "collectionNumber": 51
+      "collectionNumber": 63
     },
     {
       "id": "gs-084",
@@ -9707,10 +11026,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-gs"
       ],
-      "routeNumber": 52,
+      "routeNumber": 64,
       "collectionTotal": 100,
       "catalogueNumber": 84,
-      "collectionNumber": 52
+      "collectionNumber": 64
     },
     {
       "id": "gs-082",
@@ -9735,10 +11054,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-well"
       ],
-      "routeNumber": 53,
+      "routeNumber": 65,
       "collectionTotal": 100,
       "catalogueNumber": 82,
-      "collectionNumber": 53
+      "collectionNumber": 65
     },
     {
       "id": "treasure-game-complete",
@@ -9927,10 +11246,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-password"
       ],
-      "routeNumber": 20,
+      "routeNumber": 28,
       "collectionTotal": 36,
       "catalogueNumber": 36,
-      "collectionNumber": 20
+      "collectionNumber": 28
     },
     {
       "id": "hp-035",
@@ -9954,10 +11273,10 @@ window.GUIDE = {
       "sources": [
         "c-quest-hp"
       ],
-      "routeNumber": 21,
+      "routeNumber": 29,
       "collectionTotal": 36,
       "catalogueNumber": 35,
-      "collectionNumber": 21
+      "collectionNumber": 29
     },
     {
       "id": "hp-030",
@@ -9982,10 +11301,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-hp"
       ],
-      "routeNumber": 22,
+      "routeNumber": 30,
       "collectionTotal": 36,
       "catalogueNumber": 30,
-      "collectionNumber": 22
+      "collectionNumber": 30
     },
     {
       "id": "gs-013",
@@ -10010,10 +11329,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-castle"
       ],
-      "routeNumber": 54,
+      "routeNumber": 66,
       "collectionTotal": 100,
       "catalogueNumber": 13,
-      "collectionNumber": 54
+      "collectionNumber": 66
     },
     {
       "id": "hp-014",
@@ -10037,10 +11356,10 @@ window.GUIDE = {
       "sources": [
         "c-rpg-hp"
       ],
-      "routeNumber": 23,
+      "routeNumber": 31,
       "collectionTotal": 36,
       "catalogueNumber": 14,
-      "collectionNumber": 23
+      "collectionNumber": 31
     },
     {
       "id": "hp-015",
@@ -10068,68 +11387,10 @@ window.GUIDE = {
       "sources": [
         "c-rpg-hp"
       ],
-      "routeNumber": 24,
+      "routeNumber": 32,
       "collectionTotal": 36,
       "catalogueNumber": 15,
-      "collectionNumber": 24
-    },
-    {
-      "id": "quiver-gallery",
-      "type": "upgrade",
-      "name": "Bigger Quiver: 40 arrows",
-      "instructions": "Before entering Fire Temple, visit Kakariko's Shooting Gallery as an adult with the Fairy Bow. Hit all ten targets using the fifteen provided arrows. Claim the Bigger Quiver and check that capacity is now 40 arrows.",
-      "route": "r18",
-      "sources": [
-        "nl-fire",
-        "zc-fire",
-        "raider-fire",
-        "zc-upgrades"
-      ],
-      "core": true,
-      "sublocation": "Kakariko Village: adult Shooting Gallery",
-      "section": "r18",
-      "region": "Fire Temple",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "goron-tunic",
-      "type": "equipment",
-      "name": "Goron Tunic",
-      "instructions": "In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.",
-      "route": "r18",
-      "sources": [
-        "nl-fire",
-        "zc-fire",
-        "raider-fire",
-        "zc-upgrades"
-      ],
-      "core": true,
-      "section": "r18",
-      "region": "Fire Temple",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "bolero-fire",
-      "type": "song",
-      "name": "Bolero of Fire",
-      "instructions": "In Kakariko win the adult Shooting Gallery’s ten targets with its fifteen arrows for the 40-arrow quiver. In Goron City bomb the rolling Goron near the Bomb Flowers, hear both subjects and receive the Goron Tunic. Pull Darunia’s statue, Hookshot the broken bridge, learn Bolero of Fire and descend to Fire Temple.",
-      "route": "r18",
-      "sources": [
-        "nl-fire",
-        "zc-fire",
-        "raider-fire",
-        "zc-upgrades"
-      ],
-      "core": true,
-      "section": "r18",
-      "region": "Fire Temple",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
+      "collectionNumber": 32
     },
     {
       "id": "megaton-hammer",
@@ -10287,52 +11548,6 @@ window.GUIDE = {
       "note": "Source-listed location; exhaustive Thought total remains disputed."
     },
     {
-      "id": "grotto-24",
-      "type": "optional",
-      "category": "Grotto visits",
-      "number": 24,
-      "name": "Goron-side Baby Dodongo hole",
-      "region": "Death Mountain Trail",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Song of Storms"
-      ],
-      "section": "r18",
-      "instructions": "Exit Goron City onto the trail, move ahead-left toward the cliff edge and play Storms at the leafy plant. Below, avoid the dying Baby Dodongos' explosions while gathering rupees.",
-      "sourceIds": [
-        "g-nexzy-24"
-      ],
-      "verification": "reported-remake",
-      "note": "Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.",
-      "sources": [
-        "g-nexzy-24"
-      ]
-    },
-    {
-      "id": "grotto-25",
-      "type": "optional",
-      "category": "Grotto visits",
-      "number": 25,
-      "name": "Reported lava-tunnel sign challenge",
-      "region": "Goron City",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Hookshot"
-      ],
-      "section": "r18",
-      "instructions": "Check the city's side tunnel toward a lava gap; the reported route crosses with Hookshot. Read every sign before cutting any. The reported reward is a purple-rupee chest; exact sign sequence is unverified.",
-      "sourceIds": [
-        "g-quest-list"
-      ],
-      "verification": "unconfirmed-remake",
-      "note": "QuestFern explicitly marks this location as not yet confirmed in its remake research; treat the directions and contents as provisional. Do not assume an older-game location proves it.",
-      "sources": [
-        "g-quest-list"
-      ]
-    },
-    {
       "id": "gs-068",
       "type": "gs",
       "number": 68,
@@ -10355,10 +11570,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-fire"
       ],
-      "routeNumber": 55,
+      "routeNumber": 67,
       "collectionTotal": 100,
       "catalogueNumber": 68,
-      "collectionNumber": 55
+      "collectionNumber": 67
     },
     {
       "id": "gs-069",
@@ -10383,10 +11598,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-fire"
       ],
-      "routeNumber": 56,
+      "routeNumber": 68,
       "collectionTotal": 100,
       "catalogueNumber": 69,
-      "collectionNumber": 56
+      "collectionNumber": 68
     },
     {
       "id": "gs-070",
@@ -10411,10 +11626,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-fire"
       ],
-      "routeNumber": 57,
+      "routeNumber": 69,
       "collectionTotal": 100,
       "catalogueNumber": 70,
-      "collectionNumber": 57
+      "collectionNumber": 69
     },
     {
       "id": "gs-071",
@@ -10440,10 +11655,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-fire"
       ],
-      "routeNumber": 58,
+      "routeNumber": 70,
       "collectionTotal": 100,
       "catalogueNumber": 71,
-      "collectionNumber": 58
+      "collectionNumber": 70
     },
     {
       "id": "gs-072",
@@ -10468,10 +11683,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-fire"
       ],
-      "routeNumber": 59,
+      "routeNumber": 71,
       "collectionTotal": 100,
       "catalogueNumber": 72,
-      "collectionNumber": 59
+      "collectionNumber": 71
     },
     {
       "id": "double-magic",
@@ -10490,30 +11705,6 @@ window.GUIDE = {
       "age": "Adult",
       "time": "Any",
       "requires": []
-    },
-    {
-      "id": "grotto-26",
-      "type": "optional",
-      "category": "Grotto visits",
-      "number": 26,
-      "name": "Summit-side seed cave",
-      "region": "Death Mountain Crater",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Bombs",
-        "Goron Tunic"
-      ],
-      "section": "r19",
-      "instructions": "From the summit entrance go straight, then left to the rock-covered hole. Break the cracked rock, descend, inspect the Gossip Stone and open the chest reported to contain a Business Scrub Seed.",
-      "sourceIds": [
-        "g-quest-mountain"
-      ],
-      "verification": "reported-remake",
-      "note": "Source does not identify the covering rock precisely. Use Bombs on a cracked rock; if it is a dark volcanic boulder, use the Hammer already carried on this adult visit.",
-      "sources": [
-        "g-quest-mountain"
-      ]
     },
     {
       "id": "grotto-27",
@@ -10540,61 +11731,6 @@ window.GUIDE = {
       ]
     },
     {
-      "id": "hp-027",
-      "type": "hp",
-      "number": 27,
-      "name": "Climbable-net alcove",
-      "region": "Death Mountain Crater",
-      "sublocation": "Climbable-net alcove",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Goron Tunic",
-        "Hookshot"
-      ],
-      "suggestedStage": "post-fire",
-      "instructions": "Near the summit-side crater entrance, face the central lava. Climb down the hanging grating to the lower alcove and collect the piece.",
-      "sourceIds": [
-        "c-link-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r19",
-      "sources": [
-        "c-link-hp"
-      ],
-      "routeNumber": 25,
-      "collectionTotal": 36,
-      "catalogueNumber": 27,
-      "collectionNumber": 25
-    },
-    {
-      "id": "hp-024",
-      "type": "hp",
-      "number": 24,
-      "name": "Ledge above Dodongo",
-      "region": "Death Mountain Trail",
-      "sublocation": "Ledge above Dodongo",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Planted Dodongo entrance bean"
-      ],
-      "suggestedStage": "adult-mountain",
-      "instructions": "Ride the bean planted beside Dodongo's Cavern as a child. Jump from its platform to the ledge above the entrance.",
-      "sourceIds": [
-        "c-vgc-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r19",
-      "sources": [
-        "c-vgc-hp"
-      ],
-      "routeNumber": 26,
-      "collectionTotal": 36,
-      "catalogueNumber": 24,
-      "collectionNumber": 26
-    },
-    {
       "id": "gs-038",
       "type": "gs",
       "number": 38,
@@ -10616,10 +11752,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-mountain"
       ],
-      "routeNumber": 60,
+      "routeNumber": 72,
       "collectionTotal": 100,
       "catalogueNumber": 38,
-      "collectionNumber": 60
+      "collectionNumber": 72
     },
     {
       "id": "gs-039",
@@ -10643,354 +11779,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-mountain"
       ],
-      "routeNumber": 61,
+      "routeNumber": 73,
       "collectionTotal": 100,
       "catalogueNumber": 39,
-      "collectionNumber": 61
-    },
-    {
-      "id": "gs-046",
-      "type": "gs",
-      "number": 46,
-      "name": "Ceiling by entrance",
-      "region": "Goron City",
-      "sublocation": "Ceiling by entrance",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-mountain",
-      "instructions": "From the city entrance move north, turn around, and aim up. Hookshot the gold spider on the ceiling.",
-      "sourceIds": [
-        "c-vgc-mountain"
-      ],
-      "verification": "remake-source",
-      "section": "r19",
-      "sources": [
-        "c-vgc-mountain"
-      ],
-      "routeNumber": 62,
-      "collectionTotal": 100,
-      "catalogueNumber": 46,
-      "collectionNumber": 62
-    },
-    {
-      "id": "map-ice",
-      "type": "dungeon-map",
-      "name": "Ice Cavern Map",
-      "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern.",
-      "route": "r20",
-      "sources": [
-        "nl-ice",
-        "zc-ice",
-        "zsr-remake"
-      ],
-      "core": true,
-      "section": "r20",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "compass-ice",
-      "type": "compass",
-      "name": "Ice Cavern Compass",
-      "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Back at the blade room thaw the eastern passage for Compass, a token and another Blue Fire font. Melt the side red ice for jars and its Fairy Thought. Refill the bottles before taking the western passage.",
-      "route": "r20",
-      "sources": [
-        "nl-ice",
-        "zc-ice",
-        "zsr-remake"
-      ],
-      "core": true,
-      "section": "r20",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "iron-boots",
-      "type": "equipment",
-      "name": "Iron Boots",
-      "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
-      "route": "r20",
-      "sources": [
-        "nl-ice",
-        "zc-ice",
-        "zsr-remake"
-      ],
-      "core": true,
-      "section": "r20",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "serenade-water",
-      "type": "song",
-      "name": "Serenade of Water",
-      "instructions": "To reach the exit, repeat through the first right, then push back against the tall block and left beneath the exit ledge. Melt the corridor ice, refill Blue Fire, defeat White Wolfos and take Iron Boots. Learn Serenade of Water.",
-      "route": "r20",
-      "sources": [
-        "nl-ice",
-        "zc-ice",
-        "zsr-remake"
-      ],
-      "core": true,
-      "section": "r20",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "zora-tunic",
-      "type": "equipment",
-      "name": "Zora Tunic",
-      "instructions": "Use the boots’ submerged exit to Zora Fountain. Thaw King Zora with Blue Fire for Zora Tunic. Keep another Blue Fire bottle for the frozen shop or any missed ice barriers, then warp to Lake Hylia.",
-      "route": "r20",
-      "sources": [
-        "nl-ice",
-        "zc-ice",
-        "zsr-remake"
-      ],
-      "core": true,
-      "section": "r20",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "chests-ice",
-      "type": "chest",
-      "name": "Ice Cavern chest sweep",
-      "instructions": "Enter the frozen Domain and pass King Zora into Zora Fountain. Cross the ice floes for the high Heart Piece and follow the northern floes to the cavern. Defeat all Freezards, then collect the five Silver Crystals around the spinning blade: three on the floor, one behind the near-left stalagmites, one from the high exit ledge. In the raised-walkway room break the ice around the Blue Fire and bottle it; melt the Map chest’s red ice. In the block room clear Ice Keese first. Relative to entering, slide forward and take the first high rupee, then reset by pushing off the edge. From reset slide left, forward, right, forward, left, back, right, taking the high rupees as reached; thaw the final ledge rupee. For the optional Red Rupee chest, divert forward after the second left, refill at the fire font and play Song of Time beneath the high ledge.",
-      "route": "r20",
-      "sources": [
-        "nl-ice",
-        "zc-ice",
-        "zsr-remake"
-      ],
-      "core": false,
-      "section": "r20",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [],
-      "optional": true
-    },
-    {
-      "id": "thought-11",
-      "name": "Ice: thawed passage",
-      "type": "optional",
-      "category": "Fairy Thoughts",
-      "region": "Ice Cavern",
-      "age": "Adult",
-      "time": "Any",
-      "section": "r20",
-      "requires": [],
-      "instructions": "Melt red ice; inspect wall ahead.",
-      "optional": true,
-      "sources": [
-        "fairy-thoughts"
-      ],
-      "note": "Source-listed location; exhaustive Thought total remains disputed."
-    },
-    {
-      "id": "gs-051",
-      "type": "gs",
-      "number": 51,
-      "name": "Bean-route high cliff",
-      "region": "Zora River",
-      "sublocation": "Bean-route high cliff",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Planted River bean",
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-zora",
-      "instructions": "At night ride the river-entrance bean to the high island by the grotto and Gossip Stone; Hookshot the nearby cliff spider.",
-      "sourceIds": [
-        "c-rpg-gs"
-      ],
-      "verification": "source-conflict",
-      "note": "VGC requires the planted bean; Nintendo Life only lists Hookshot. This route uses the confirmed bean approach.",
-      "section": "r20",
-      "sources": [
-        "c-rpg-gs"
-      ],
-      "routeNumber": 63,
-      "collectionTotal": 100,
-      "catalogueNumber": 51,
-      "collectionNumber": 63
-    },
-    {
-      "id": "gs-052",
-      "type": "gs",
-      "number": 52,
-      "name": "Final bridge wall",
-      "region": "Zora River",
-      "sublocation": "Final bridge wall",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-zora",
-      "instructions": "Cross the last bridge before Domain at night. Look high on the rock wall and Hookshot the spider.",
-      "sourceIds": [
-        "c-vgc-zora"
-      ],
-      "verification": "remake-source",
-      "section": "r20",
-      "sources": [
-        "c-vgc-zora"
-      ],
-      "routeNumber": 64,
-      "collectionTotal": 100,
-      "catalogueNumber": 52,
-      "collectionNumber": 64
-    },
-    {
-      "id": "hp-017",
-      "type": "hp",
-      "number": 17,
-      "name": "Ice-floe piece",
-      "region": "Zora's Fountain",
-      "sublocation": "Ice-floe piece",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [],
-      "suggestedStage": "ice-cavern",
-      "instructions": "On the way to Ice Cavern, jump across the floating ice, branching onto the floe holding the heart piece.",
-      "sourceIds": [
-        "c-rpg-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r20",
-      "sources": [
-        "c-rpg-hp"
-      ],
-      "routeNumber": 27,
-      "collectionTotal": 36,
-      "catalogueNumber": 17,
-      "collectionNumber": 27
-    },
-    {
-      "id": "gs-073",
-      "type": "gs",
-      "number": 73,
-      "name": "Spinning blade wall",
-      "region": "Ice Cavern",
-      "sublocation": "Spinning blade wall",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "ice-cavern",
-      "instructions": "In the spinning-blade silver-rupee room, look high on the southwest wall; Hookshot the spider and token.",
-      "sourceIds": [
-        "c-vgc-ice"
-      ],
-      "verification": "remake-source",
-      "section": "r20",
-      "sources": [
-        "c-vgc-ice"
-      ],
-      "routeNumber": 65,
-      "collectionTotal": 100,
-      "catalogueNumber": 73,
-      "collectionNumber": 65
-    },
-    {
-      "id": "gs-074",
-      "type": "gs",
-      "number": 74,
-      "name": "Compass chamber wall",
-      "region": "Ice Cavern",
-      "sublocation": "Compass chamber wall",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Blue Fire",
-        "Hookshot"
-      ],
-      "suggestedStage": "ice-cavern",
-      "instructions": "Melt the eastern red-ice passage. In the compass chamber, aim northwest above the chest for the wall spider.",
-      "sourceIds": [
-        "c-vgc-ice"
-      ],
-      "verification": "remake-source",
-      "section": "r20",
-      "sources": [
-        "c-vgc-ice"
-      ],
-      "routeNumber": 66,
-      "collectionTotal": 100,
-      "catalogueNumber": 74,
-      "collectionNumber": 66
-    },
-    {
-      "id": "gs-075",
-      "type": "gs",
-      "number": 75,
-      "name": "Sliding block ceiling",
-      "region": "Ice Cavern",
-      "sublocation": "Sliding block ceiling",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Blue Fire",
-        "Hookshot"
-      ],
-      "suggestedStage": "ice-cavern",
-      "instructions": "In the large sliding-ice-block puzzle room, look at the ceiling near the entrance; Hookshot the gold spider.",
-      "sourceIds": [
-        "c-vgc-ice"
-      ],
-      "verification": "remake-source",
-      "section": "r20",
-      "sources": [
-        "c-vgc-ice"
-      ],
-      "routeNumber": 67,
-      "collectionTotal": 100,
-      "catalogueNumber": 75,
-      "collectionNumber": 67
-    },
-    {
-      "id": "hp-018",
-      "type": "hp",
-      "number": 18,
-      "name": "Pool bottom",
-      "region": "Zora's Fountain",
-      "sublocation": "Pool bottom",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Iron Boots"
-      ],
-      "suggestedStage": "ice-cavern",
-      "instructions": "After Ice Cavern, equip Iron Boots in the fountain pool. Sink to the piece surrounded by green rupees; remove boots to surface.",
-      "sourceIds": [
-        "c-rpg-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r20",
-      "sources": [
-        "c-rpg-hp"
-      ],
-      "routeNumber": 28,
-      "collectionTotal": 36,
-      "catalogueNumber": 18,
-      "collectionNumber": 28
+      "collectionNumber": 73
     },
     {
       "id": "longshot",
@@ -11178,10 +11970,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-water"
       ],
-      "routeNumber": 68,
+      "routeNumber": 74,
       "collectionTotal": 100,
       "catalogueNumber": 77,
-      "collectionNumber": 68
+      "collectionNumber": 74
     },
     {
       "id": "gs-079",
@@ -11207,10 +11999,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-water"
       ],
-      "routeNumber": 69,
+      "routeNumber": 75,
       "collectionTotal": 100,
       "catalogueNumber": 79,
-      "collectionNumber": 69
+      "collectionNumber": 75
     },
     {
       "id": "gs-078",
@@ -11234,10 +12026,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-water"
       ],
-      "routeNumber": 70,
+      "routeNumber": 76,
       "collectionTotal": 100,
       "catalogueNumber": 78,
-      "collectionNumber": 70
+      "collectionNumber": 76
     },
     {
       "id": "gs-080",
@@ -11262,10 +12054,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-water"
       ],
-      "routeNumber": 71,
+      "routeNumber": 77,
       "collectionTotal": 100,
       "catalogueNumber": 80,
-      "collectionNumber": 71
+      "collectionNumber": 77
     },
     {
       "id": "gs-081",
@@ -11290,10 +12082,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-water"
       ],
-      "routeNumber": 72,
+      "routeNumber": 78,
       "collectionTotal": 100,
       "catalogueNumber": 81,
-      "collectionNumber": 72
+      "collectionNumber": 78
     },
     {
       "id": "fire-arrows",
@@ -11313,127 +12105,6 @@ window.GUIDE = {
       "age": "Adult",
       "time": "Dawn for Fire Arrows",
       "requires": []
-    },
-    {
-      "id": "golden-scale",
-      "type": "upgrade",
-      "name": "Golden Scale",
-      "instructions": "Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches. At the Lakeside Laboratory dive unaided using Golden Scale to the bottom and speak to the scientist for the diving Heart Piece. Use Iron Boots separately to roll into the underwater crate for its token; boots do not count as the unaided diving feat. After a record, leave and re-enter to look for the Sinking Lure. It is not required for the Heart Piece or Golden Scale; secure both fair-lure prizes first. The Hylian Loach is a rare optional catch with a rupee reward; keeper-hat pranks can cost money and have no core upgrade value.",
-      "route": "r22",
-      "sources": [
-        "nl-fishing",
-        "nl-scale",
-        "nl-arrows",
-        "nl-loach"
-      ],
-      "core": true,
-      "section": "r22",
-      "region": "Lake Hylia",
-      "age": "Adult",
-      "time": "Dawn for Fire Arrows",
-      "requires": []
-    },
-    {
-      "id": "fishing-adult",
-      "type": "activity",
-      "name": "Adult fishing record rewarded",
-      "instructions": "Ride the laboratory bean to the roof Heart Piece. In the Fishing Hole pay the adult session fee of 30 rupees; catch a fish at least 60 cm, retain it and show the keeper for Golden Scale. Work the largest fish near the submerged log rather than repeatedly keeping small catches. Fishing method: aim and cast beyond the fish, guide the lure into view with short stick movements, then reel once it bites. Steer with the resisting fish rather than hauling constantly in the opposite direction. Keep the record fish until the keeper accepts it.",
-      "route": "r22",
-      "sources": [
-        "nl-fishing",
-        "nl-scale",
-        "nl-arrows",
-        "nl-loach"
-      ],
-      "core": false,
-      "section": "r22",
-      "region": "Lake Hylia",
-      "age": "Adult",
-      "time": "Dawn for Fire Arrows",
-      "requires": [],
-      "optional": true
-    },
-    {
-      "id": "hp-022",
-      "type": "hp",
-      "number": 22,
-      "name": "Laboratory tower roof",
-      "region": "Lake Hylia",
-      "sublocation": "Laboratory tower roof",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Planted Lake Hylia bean"
-      ],
-      "suggestedStage": "adult-lake",
-      "instructions": "Ride the bean planted beside the laboratory as a child. Jump onto the tower balcony and climb to the rooftop heart piece.",
-      "sourceIds": [
-        "c-vgc-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r22",
-      "sources": [
-        "c-vgc-hp"
-      ],
-      "routeNumber": 29,
-      "collectionTotal": 36,
-      "catalogueNumber": 22,
-      "collectionNumber": 29
-    },
-    {
-      "id": "hp-023",
-      "type": "hp",
-      "number": 23,
-      "name": "Laboratory diving test",
-      "region": "Lake Hylia",
-      "sublocation": "Laboratory diving test",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Golden Scale"
-      ],
-      "suggestedStage": "adult-lake",
-      "instructions": "With Golden Scale, dive to the bottom of the laboratory tank without Iron Boots. Surface and speak to the scientist for the piece.",
-      "sourceIds": [
-        "c-vgc-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r22",
-      "sources": [
-        "c-vgc-hp"
-      ],
-      "routeNumber": 30,
-      "collectionTotal": 36,
-      "catalogueNumber": 23,
-      "collectionNumber": 30
-    },
-    {
-      "id": "gs-076",
-      "type": "gs",
-      "number": 76,
-      "name": "Laboratory submerged crate",
-      "region": "Lake Hylia",
-      "sublocation": "Laboratory submerged crate",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Iron Boots",
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-lake",
-      "instructions": "Sink in the laboratory tank with Iron Boots. Roll through the bottom crate; Hookshot the released spider and token, then surface.",
-      "sourceIds": [
-        "c-vgc-lake"
-      ],
-      "verification": "remake-source",
-      "section": "r22",
-      "sources": [
-        "c-vgc-lake"
-      ],
-      "routeNumber": 73,
-      "collectionTotal": 100,
-      "catalogueNumber": 76,
-      "collectionNumber": 73
     },
     {
       "id": "gs-032",
@@ -11457,247 +12128,55 @@ window.GUIDE = {
       "sources": [
         "c-vgc-lake"
       ],
-      "routeNumber": 74,
+      "routeNumber": 79,
       "collectionTotal": 100,
       "catalogueNumber": 32,
-      "collectionNumber": 74
+      "collectionNumber": 79
     },
     {
-      "id": "odd-mushroom",
-      "type": "temporary",
-      "name": "Odd Mushroom",
-      "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "odd-poultice",
-      "type": "temporary",
-      "name": "Odd Poultice",
-      "instructions": "Bring Cojiro to the sleeping Master Craftsman’s Son in the Lost Woods’ first clearing. Show the bird for Odd Mushroom. Sources disagree between three and four minutes; plan a delivery under three minutes: leave the woods, call Epona, ride to Kakariko, enter the north potion shop and leave through its rear door to Granny’s shop. Trade the mushroom for Odd Poultice. Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "poacher-saw",
-      "type": "temporary",
-      "name": "Poacher’s Saw",
-      "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "broken-goron-sword",
-      "type": "temporary",
-      "name": "Broken Goron Sword",
-      "instructions": "Return to the same woods clearing and give the poultice to Fado for Poacher’s Saw. Ride to Gerudo Valley, cross with Epona or Longshot and trade the saw to the carpenter boss by his tent for Broken Goron Sword. Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "prescription",
-      "type": "temporary",
-      "name": "Prescription",
-      "instructions": "Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "eyeball-frog",
-      "type": "temporary",
-      "name": "Eyeball Frog",
-      "instructions": "Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "eye-drops",
-      "type": "temporary",
-      "name": "Speciality Eye Drops",
-      "instructions": "You have two and a half minutes for the frog. Immediately use the thawed Domain’s underwater tunnel to Lake Hylia, leave the water and enter the north laboratory. Give the frog to the scientist for Speciality Eye Drops.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "biggoron-receipt",
-      "type": "temporary",
-      "name": "Biggoron Sword Receipt",
-      "instructions": "Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": false,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": [],
-      "optional": true,
-      "category": "Temporary trade objects"
-    },
-    {
-      "id": "biggoron-sword",
-      "type": "equipment",
-      "name": "Biggoron Sword",
-      "instructions": "Use Bolero of Fire before accepting any timed object. Leave the crater through the summit exit to Biggoron; trade the broken sword for Prescription. Bring the prescription to thawed King Zora for Eyeball Frog. Wait three days, or cycle Sun’s Song six times, then show the Receipt to Biggoron for the unbreakable sword. This route uses warp songs only before timed deliveries; no unverified teleport timer shortcut is needed.",
-      "route": "r23",
-      "sources": [
-        "nl-biggoron",
-        "raider-biggoron"
-      ],
-      "core": true,
-      "section": "r23",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Day for Kakariko shops",
-      "requires": []
-    },
-    {
-      "id": "bottle-poes",
-      "type": "bottle",
-      "name": "Big Poe bottle: fifth bottle",
-      "instructions": "Second loop: jump the rock before Gerudo Valley; the fallen tree southeast of that rock between a cliff and boulder; the fallen branch in the wood south of the ranch; and the branch northeast of the Lake Hylia entrance between marsh and trees. Sell the four souls; the fifth total sale grants bottle five.",
-      "route": "r24",
-      "sources": [
-        "qf-poes",
-        "vgc-bottles",
-        "zx-bottles"
-      ],
-      "core": true,
-      "section": "r24",
-      "region": "Hyrule Field",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [],
-      "routeNumber": 5,
-      "collectionTotal": 5,
-      "catalogueNumber": 5,
-      "collectionNumber": 5
-    },
-    {
-      "id": "big-poes-ten",
+      "id": "adult-mainland-sweep",
       "type": "quest",
-      "name": "All ten Big Poes sold",
-      "instructions": "Leave wallet space before the last sale. Five Poes earn the bottle, but this route catches all ten for the full hunt and one-time reward.",
-      "route": "r24",
+      "name": "Adult mainland circuit completed",
+      "instructions": "Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern. The Scarecrow/high-ledge Dodongo token was collected before Forest Temple. Revisit only if its existing objective is unchecked; this circuit concentrates on newly reachable Longshot entries. Confirm the pre-Forest Lost Woods and Graveyard bean rewards and Kakariko roof token are checked. Use the Longshot for any remaining listed high targets; do not count an earlier reward twice. Confirm the adult Shooting Gallery and Hammer mountain rewards were completed immediately after their equipment unlocked. This visit is for the remaining Longshot-access entries. At Hyrule Field’s spinning-leaf holes use Song of Storms; in bomb-marked holes bomb the entrance. Open the listed local grotto chests and free any unique cow encounter before riding west to Gerudo Valley. The remote crater and Colossus bean flights remain intentionally scheduled after r29. The ruined-castle exterior token was collected with Hookshot before Forest Temple. Confirm it remains checked; finish all remaining Longshot tokens before entering the next main dungeon.",
+      "route": "r26",
       "sources": [
-        "qf-poes",
-        "vgc-bottles",
-        "zx-bottles"
+        "rpg-route",
+        "zc-nocturne",
+        "zc-maps"
       ],
       "core": true,
-      "section": "r24",
-      "region": "Hyrule Field",
+      "section": "r26",
+      "region": "Hyrule",
       "age": "Adult",
-      "time": "Any",
+      "time": "Night for outdoor tokens",
       "requires": []
     },
     {
-      "id": "gs-009",
+      "id": "gs-053",
       "type": "gs",
-      "number": 9,
-      "name": "Southeast marsh grotto crate",
-      "region": "Hyrule Field",
-      "sublocation": "Southeast marsh grotto crate",
+      "number": 53,
+      "name": "Frozen waterfall ledge",
+      "region": "Zora's Domain",
+      "sublocation": "Frozen waterfall ledge",
       "age": "Adult",
-      "time": "Any",
+      "time": "Night",
       "requires": [
-        "Bombs",
-        "Child grotto cleared"
+        "Hookshot"
       ],
-      "suggestedStage": "adult-field",
-      "instructions": "First bomb this marsh grotto and kill its ordinary spider as a child. Return as an adult; break the crate for the gold spider.",
+      "suggestedStage": "adult-zora",
+      "instructions": "Stand on the former diving-game ledge near King Zora; face the wall above the frozen waterfall and Hookshot its spider.",
       "sourceIds": [
-        "c-vgc-field"
+        "c-vgc-zora"
       ],
       "verification": "remake-source",
-      "section": "r24",
+      "section": "r26",
       "sources": [
-        "c-vgc-field"
+        "c-vgc-zora"
       ],
-      "routeNumber": 75,
+      "routeNumber": 80,
       "collectionTotal": 100,
-      "catalogueNumber": 9,
-      "collectionNumber": 75
+      "catalogueNumber": 53,
+      "collectionNumber": 80
     },
     {
       "id": "gerudo-pass",
@@ -11804,10 +12283,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-gerudo"
       ],
-      "routeNumber": 76,
+      "routeNumber": 81,
       "collectionTotal": 100,
       "catalogueNumber": 27,
-      "collectionNumber": 76
+      "collectionNumber": 81
     },
     {
       "id": "gs-028",
@@ -11831,10 +12310,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-gerudo"
       ],
-      "routeNumber": 77,
+      "routeNumber": 82,
       "collectionTotal": 100,
       "catalogueNumber": 28,
-      "collectionNumber": 77
+      "collectionNumber": 82
     },
     {
       "id": "hp-032",
@@ -11859,10 +12338,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-hp"
       ],
-      "routeNumber": 31,
+      "routeNumber": 33,
       "collectionTotal": 36,
       "catalogueNumber": 32,
-      "collectionNumber": 31
+      "collectionNumber": 33
     },
     {
       "id": "gs-091",
@@ -11886,10 +12365,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-gs"
       ],
-      "routeNumber": 78,
+      "routeNumber": 83,
       "collectionTotal": 100,
       "catalogueNumber": 91,
-      "collectionNumber": 78
+      "collectionNumber": 83
     },
     {
       "id": "gs-090",
@@ -11914,10 +12393,80 @@ window.GUIDE = {
       "sources": [
         "c-nl-gs"
       ],
-      "routeNumber": 79,
+      "routeNumber": 84,
       "collectionTotal": 100,
       "catalogueNumber": 90,
-      "collectionNumber": 79
+      "collectionNumber": 84
+    },
+    {
+      "id": "quiver-archery",
+      "type": "upgrade",
+      "name": "Biggest Quiver: 50 arrows",
+      "instructions": "After freeing the carpenters and gaining access, ride Epona to the horseback archery range. Aim for at least 1,500 points; claim the Heart Piece and repeat for the quiver if necessary. Verify the 50-arrow capacity in the reward dialogue. Exact remake prize thresholds are disputed; see the section warning.",
+      "route": "r32",
+      "sources": [
+        "zc-upgrades",
+        "qf-minigames",
+        "nl-epona",
+        "rpg-route"
+      ],
+      "core": true,
+      "sublocation": "Gerudo Fortress: horseback archery range",
+      "section": "r32",
+      "region": "Gerudo Fortress",
+      "age": "Adult",
+      "time": "Day",
+      "requires": []
+    },
+    {
+      "id": "archery-rewards",
+      "type": "activity",
+      "name": "Both unique horseback archery rewards",
+      "instructions": "At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver.",
+      "route": "r32",
+      "sources": [
+        "zc-upgrades",
+        "qf-minigames",
+        "nl-epona",
+        "rpg-route"
+      ],
+      "core": false,
+      "section": "r32",
+      "region": "Gerudo Fortress",
+      "age": "Adult",
+      "time": "Day",
+      "requires": [],
+      "optional": true
+    },
+    {
+      "id": "hp-033",
+      "type": "hp",
+      "number": 33,
+      "name": "Horseback archery prize",
+      "region": "Gerudo Fortress",
+      "sublocation": "Horseback archery prize",
+      "age": "Adult",
+      "time": "Day",
+      "requires": [
+        "Gerudo Token",
+        "Epona",
+        "Fairy Bow"
+      ],
+      "suggestedStage": "gerudo-archery",
+      "instructions": "Enter horseback archery with Epona after gaining Gerudo access. Shoot pots and bullseyes; target 1000 points for the heart-piece reward.",
+      "sourceIds": [
+        "c-link-hp"
+      ],
+      "verification": "source-conflict",
+      "note": "Threshold disputed (700/750/1000); 1000 clears all reported figures. Ask the attendant.",
+      "section": "r32",
+      "sources": [
+        "c-link-hp"
+      ],
+      "routeNumber": 34,
+      "collectionTotal": 36,
+      "catalogueNumber": 33,
+      "collectionNumber": 34
     },
     {
       "id": "requiem-spirit",
@@ -12023,10 +12572,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-gs"
       ],
-      "routeNumber": 80,
+      "routeNumber": 85,
       "collectionTotal": 100,
       "catalogueNumber": 92,
-      "collectionNumber": 80
+      "collectionNumber": 85
     },
     {
       "id": "gs-095",
@@ -12050,10 +12599,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-gerudo"
       ],
-      "routeNumber": 81,
+      "routeNumber": 86,
       "collectionTotal": 100,
       "catalogueNumber": 95,
-      "collectionNumber": 81
+      "collectionNumber": 86
     },
     {
       "id": "silver-gauntlets",
@@ -12118,10 +12667,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-crater"
       ],
-      "routeNumber": 82,
+      "routeNumber": 87,
       "collectionTotal": 100,
       "catalogueNumber": 48,
-      "collectionNumber": 82
+      "collectionNumber": 87
     },
     {
       "id": "gs-093",
@@ -12146,10 +12695,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-gerudo"
       ],
-      "routeNumber": 83,
+      "routeNumber": 88,
       "collectionTotal": 100,
       "catalogueNumber": 93,
-      "collectionNumber": 83
+      "collectionNumber": 88
     },
     {
       "id": "gs-096",
@@ -12173,10 +12722,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-spirit"
       ],
-      "routeNumber": 84,
+      "routeNumber": 89,
       "collectionTotal": 100,
       "catalogueNumber": 96,
-      "collectionNumber": 84
+      "collectionNumber": 89
     },
     {
       "id": "gs-097",
@@ -12200,10 +12749,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-spirit"
       ],
-      "routeNumber": 85,
+      "routeNumber": 90,
       "collectionTotal": 100,
       "catalogueNumber": 97,
-      "collectionNumber": 85
+      "collectionNumber": 90
     },
     {
       "id": "gs-098",
@@ -12227,10 +12776,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-spirit"
       ],
-      "routeNumber": 86,
+      "routeNumber": 91,
       "collectionTotal": 100,
       "catalogueNumber": 98,
-      "collectionNumber": 86
+      "collectionNumber": 91
     },
     {
       "id": "mirror-shield",
@@ -12423,10 +12972,10 @@ window.GUIDE = {
       "sources": [
         "c-nl-hp"
       ],
-      "routeNumber": 32,
+      "routeNumber": 35,
       "collectionTotal": 36,
       "catalogueNumber": 34,
-      "collectionNumber": 32
+      "collectionNumber": 35
     },
     {
       "id": "gs-094",
@@ -12450,10 +12999,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-gerudo"
       ],
-      "routeNumber": 87,
+      "routeNumber": 92,
       "collectionTotal": 100,
       "catalogueNumber": 94,
-      "collectionNumber": 87
+      "collectionNumber": 92
     },
     {
       "id": "gs-099",
@@ -12479,10 +13028,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-spirit"
       ],
-      "routeNumber": 88,
+      "routeNumber": 93,
       "collectionTotal": 100,
       "catalogueNumber": 99,
-      "collectionNumber": 88
+      "collectionNumber": 93
     },
     {
       "id": "gs-100",
@@ -12508,10 +13057,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-spirit"
       ],
-      "routeNumber": 89,
+      "routeNumber": 94,
       "collectionTotal": 100,
       "catalogueNumber": 100,
-      "collectionNumber": 89
+      "collectionNumber": 94
     },
     {
       "id": "hp-026",
@@ -12536,10 +13085,10 @@ window.GUIDE = {
       "sources": [
         "c-link-hp"
       ],
-      "routeNumber": 33,
+      "routeNumber": 36,
       "collectionTotal": 36,
       "catalogueNumber": 26,
-      "collectionNumber": 33
+      "collectionNumber": 36
     },
     {
       "id": "nocturne-shadow",
@@ -12730,10 +13279,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-shadow"
       ],
-      "routeNumber": 90,
+      "routeNumber": 95,
       "collectionTotal": 100,
       "catalogueNumber": 86,
-      "collectionNumber": 90
+      "collectionNumber": 95
     },
     {
       "id": "gs-088",
@@ -12758,10 +13307,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-shadow"
       ],
-      "routeNumber": 91,
+      "routeNumber": 96,
       "collectionTotal": 100,
       "catalogueNumber": 88,
-      "collectionNumber": 91
+      "collectionNumber": 96
     },
     {
       "id": "gs-087",
@@ -12785,10 +13334,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-shadow"
       ],
-      "routeNumber": 92,
+      "routeNumber": 97,
       "collectionTotal": 100,
       "catalogueNumber": 87,
-      "collectionNumber": 92
+      "collectionNumber": 97
     },
     {
       "id": "gs-089",
@@ -12813,10 +13362,10 @@ window.GUIDE = {
       "sources": [
         "c-vgc-shadow"
       ],
-      "routeNumber": 93,
+      "routeNumber": 98,
       "collectionTotal": 100,
       "catalogueNumber": 89,
-      "collectionNumber": 93
+      "collectionNumber": 98
     },
     {
       "id": "gs-085",
@@ -12842,214 +13391,9 @@ window.GUIDE = {
       "sources": [
         "c-vgc-shadow"
       ],
-      "routeNumber": 94,
-      "collectionTotal": 100,
-      "catalogueNumber": 85,
-      "collectionNumber": 94
-    },
-    {
-      "id": "adult-mainland-sweep",
-      "type": "quest",
-      "name": "Adult mainland circuit completed",
-      "instructions": "Use the forest and lake warp songs to sweep the adult-only forest, river, Domain and lake entries attached to this section. The Domain is now thawed; its night token and Storms grotto are reachable without repeating Ice Cavern. Return to Dodongo Cavern for the Scarecrow/high-ledge token and the adult-access remainder listed in the tracker. The Bomb Bag and story reward are already complete; do not replay the boss. Visit the ruined castle exterior while an adult: Longshot the token on the ruined building wall now. This makes the full 100-token reward claim in r34 possible before the final-castle story sequence.",
-      "route": "r26",
-      "sources": [
-        "rpg-route",
-        "zc-nocturne",
-        "zc-maps"
-      ],
-      "core": true,
-      "section": "r26",
-      "region": "Hyrule",
-      "age": "Adult",
-      "time": "Night for outdoor tokens",
-      "requires": []
-    },
-    {
-      "id": "grotto-07",
-      "type": "optional",
-      "category": "Grotto visits",
-      "number": 7,
-      "name": "West moat Tektite pool",
-      "region": "Hyrule Field",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Song of Storms",
-        "Iron Boots"
-      ],
-      "section": "r26",
-      "instructions": "West of Castle Town, cross the little river to the grass along the north moat bank. Play Storms at its leafy marker. Defeat the Blue Tektite; sink with Iron Boots to break the rupee crates.",
-      "sourceIds": [
-        "g-nexzy-07"
-      ],
-      "verification": "reported-remake",
-      "note": "Optional visit only; any heart piece, token or permanent reward here has its own core objective and is not counted twice.",
-      "sources": [
-        "g-nexzy-07"
-      ]
-    },
-    {
-      "id": "gs-053",
-      "type": "gs",
-      "number": 53,
-      "name": "Frozen waterfall ledge",
-      "region": "Zora's Domain",
-      "sublocation": "Frozen waterfall ledge",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-zora",
-      "instructions": "Stand on the former diving-game ledge near King Zora; face the wall above the frozen waterfall and Hookshot its spider.",
-      "sourceIds": [
-        "c-vgc-zora"
-      ],
-      "verification": "remake-source",
-      "section": "r26",
-      "sources": [
-        "c-vgc-zora"
-      ],
-      "routeNumber": 95,
-      "collectionTotal": 100,
-      "catalogueNumber": 53,
-      "collectionNumber": 95
-    },
-    {
-      "id": "gs-044",
-      "type": "gs",
-      "number": 44,
-      "name": "Scarecrow corridor ledge",
-      "region": "Dodongo's Cavern",
-      "sublocation": "Scarecrow corridor ledge",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Scarecrow's Song",
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-mountain",
-      "instructions": "Return to the southeast Baby Dodongo corridor. At the high balcony's summon swirl, play Scarecrow's Song and Hookshot up.",
-      "sourceIds": [
-        "c-vgc-dodongo"
-      ],
-      "verification": "remake-source",
-      "section": "r26",
-      "sources": [
-        "c-vgc-dodongo"
-      ],
-      "routeNumber": 96,
-      "collectionTotal": 100,
-      "catalogueNumber": 44,
-      "collectionNumber": 96
-    },
-    {
-      "id": "gs-035",
-      "type": "gs",
-      "number": 35,
-      "name": "Bean clearing ledge",
-      "region": "Lost Woods",
-      "sublocation": "Bean clearing ledge",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Planted Lost Woods bean"
-      ],
-      "suggestedStage": "adult-forest",
-      "instructions": "Return to the right-left-right-left-left clearing at night. Ride its previously planted bean to the high ledge spider.",
-      "sourceIds": [
-        "c-vgc-kokiri"
-      ],
-      "verification": "remake-source",
-      "section": "r26",
-      "sources": [
-        "c-vgc-kokiri"
-      ],
-      "routeNumber": 97,
-      "collectionTotal": 100,
-      "catalogueNumber": 35,
-      "collectionNumber": 97
-    },
-    {
-      "id": "hp-010",
-      "type": "hp",
-      "number": 10,
-      "name": "Bean-raised platform",
-      "region": "Graveyard",
-      "sublocation": "Bean-raised platform",
-      "age": "Adult",
-      "time": "Any",
-      "requires": [
-        "Planted Graveyard bean"
-      ],
-      "suggestedStage": "adult-kakariko",
-      "instructions": "Ride the bean planted on the graveyard's west side in childhood. Step onto the raised stone platform and collect the piece.",
-      "sourceIds": [
-        "c-quest-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r26",
-      "sources": [
-        "c-quest-hp"
-      ],
-      "routeNumber": 34,
-      "collectionTotal": 36,
-      "catalogueNumber": 10,
-      "collectionNumber": 34
-    },
-    {
-      "id": "gs-019",
-      "type": "gs",
-      "number": 19,
-      "name": "Cliff beside Impa's roof",
-      "region": "Kakariko Village",
-      "sublocation": "Cliff beside Impa's roof",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "adult-kakariko",
-      "instructions": "Hookshot the vines left of Impa's house, jump onto its roof, then Hookshot the spider on the adjoining cliff.",
-      "sourceIds": [
-        "c-nl-gs"
-      ],
-      "verification": "remake-source",
-      "section": "r26",
-      "sources": [
-        "c-nl-gs"
-      ],
-      "routeNumber": 98,
-      "collectionTotal": 100,
-      "catalogueNumber": 19,
-      "collectionNumber": 98
-    },
-    {
-      "id": "gs-061",
-      "type": "gs",
-      "number": 61,
-      "name": "Ruined building wall",
-      "region": "Ganon's Castle Exterior",
-      "sublocation": "Ruined building wall",
-      "age": "Adult",
-      "time": "Night",
-      "requires": [
-        "Hookshot"
-      ],
-      "suggestedStage": "final-castle",
-      "instructions": "At night enter the former castle grounds. Take the right-hand path; face back toward the ruined building and Hookshot its spider.",
-      "sourceIds": [
-        "c-vgc-castle"
-      ],
-      "verification": "remake-source",
-      "section": "r26",
-      "sources": [
-        "c-vgc-castle"
-      ],
       "routeNumber": 99,
       "collectionTotal": 100,
-      "catalogueNumber": 61,
+      "catalogueNumber": 85,
       "collectionNumber": 99
     },
     {
@@ -13109,95 +13453,6 @@ window.GUIDE = {
       "time": "Any",
       "requires": [],
       "optional": true
-    },
-    {
-      "id": "quiver-archery",
-      "type": "upgrade",
-      "name": "Biggest Quiver: 50 arrows",
-      "instructions": "After freeing the carpenters and gaining access, ride Epona to the horseback archery range. Aim for at least 1,500 points; claim the Heart Piece and repeat for the quiver if necessary. Verify the 50-arrow capacity in the reward dialogue. Exact remake prize thresholds are disputed; see the section warning.",
-      "route": "r32",
-      "sources": [
-        "zc-upgrades",
-        "qf-minigames",
-        "nl-epona",
-        "rpg-route"
-      ],
-      "core": true,
-      "sublocation": "Gerudo Fortress: horseback archery range",
-      "section": "r32",
-      "region": "Gerudo Fortress",
-      "age": "Adult",
-      "time": "Day",
-      "requires": []
-    },
-    {
-      "id": "cow-link-house",
-      "type": "quest",
-      "name": "Lon Lon cow in Link’s house",
-      "instructions": "At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house. Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded.",
-      "route": "r32",
-      "sources": [
-        "zc-upgrades",
-        "qf-minigames",
-        "nl-epona",
-        "rpg-route"
-      ],
-      "core": true,
-      "section": "r32",
-      "region": "Gerudo Fortress",
-      "age": "Adult",
-      "time": "Day",
-      "requires": []
-    },
-    {
-      "id": "archery-rewards",
-      "type": "activity",
-      "name": "Both unique horseback archery rewards",
-      "instructions": "At the fortress archery range approach the attendant while mounted and pay for a run. First target the pots while riding outward: they give dependable points. At the turn fire at the large end target, then concentrate on target centres during the return. Make each shot deliberate; the arrow supply is limited. Win both the Heart Piece and 50-arrow quiver. Remake sources disagree on exact threshold wording, listing roughly 1,300/1,400 or the older 1,000/1,500. Aim for at least 1,500 and check the actual reward dialogue; repeat once if the game awards the Heart Piece before the quiver. At Lon Lon Ranch speak to Malon after the ranch has been restored and accept her obstacle course on Epona. Take straight approaches to fences, spend carrots before jumps rather than at a sideways angle, and finish within the displayed time target. Her unique reward is a cow sent to Link’s house. Visit Link’s house to verify the cow and play Epona’s Song with an empty bottle for milk. Do not grind repeat races once the unique reward is recorded.",
-      "route": "r32",
-      "sources": [
-        "zc-upgrades",
-        "qf-minigames",
-        "nl-epona",
-        "rpg-route"
-      ],
-      "core": false,
-      "section": "r32",
-      "region": "Gerudo Fortress",
-      "age": "Adult",
-      "time": "Day",
-      "requires": [],
-      "optional": true
-    },
-    {
-      "id": "hp-033",
-      "type": "hp",
-      "number": 33,
-      "name": "Horseback archery prize",
-      "region": "Gerudo Fortress",
-      "sublocation": "Horseback archery prize",
-      "age": "Adult",
-      "time": "Day",
-      "requires": [
-        "Gerudo Token",
-        "Epona",
-        "Fairy Bow"
-      ],
-      "suggestedStage": "gerudo-archery",
-      "instructions": "Enter horseback archery with Epona after gaining Gerudo access. Shoot pots and bullseyes; target 1000 points for the heart-piece reward.",
-      "sourceIds": [
-        "c-link-hp"
-      ],
-      "verification": "source-conflict",
-      "note": "Threshold disputed (700/750/1000); 1000 clears all reported figures. Ask the attendant.",
-      "section": "r32",
-      "sources": [
-        "c-link-hp"
-      ],
-      "routeNumber": 35,
-      "collectionTotal": 36,
-      "catalogueNumber": 33,
-      "collectionNumber": 35
     },
     {
       "id": "dungeon-audit",
@@ -13276,59 +13531,6 @@ window.GUIDE = {
       "collectionNumber": 100
     },
     {
-      "id": "echo-gem",
-      "type": "item",
-      "name": "Echo Gem",
-      "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
-      "route": "r34",
-      "sources": [
-        "nl-skull-rewards",
-        "zc-checklist"
-      ],
-      "core": true,
-      "section": "r34",
-      "region": "Kakariko Village",
-      "age": "Either",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "giant-wallet",
-      "type": "upgrade",
-      "name": "Giant’s Wallet: 1,000 rupees",
-      "instructions": "Enter the House of Skulltula after collecting 30 different Gold Skulltula tokens. Speak to the restored family member for the Giant's Wallet, raising this remake route's capacity to 1,000 rupees. Claim immediately on any visit after reaching 30; do not wait for the final audit if needed sooner.",
-      "route": "r34",
-      "sources": [
-        "nl-skull-rewards",
-        "zc-checklist"
-      ],
-      "core": true,
-      "sublocation": "Kakariko Village: House of Skulltula",
-      "section": "r34",
-      "region": "Kakariko Village",
-      "age": "Either",
-      "time": "Any",
-      "requires": []
-    },
-    {
-      "id": "skulltula-bombchus",
-      "type": "activity",
-      "name": "40-token Bombchu reward",
-      "instructions": "Enter the House of Skulltula near Kakariko’s centre. Speak to each restored family member for every reached milestone: 10 tokens awards Adult Wallet, 20 the Echo Gem, 30 Giant’s Wallet, 40 Bombchus and 50 a Heart Piece. After all 100 distinct tokens are collected, speak to the restored father for the final rupee reward. Leave 200 rupees of wallet space before taking a Gold Rupee; spending excess money before the reward avoids wasting it. The Echo Gem is obtained even if you choose not to use vibration hints. Use the site’s actual checked token count when deciding which rewards should be available, not the expected route total.",
-      "route": "r34",
-      "sources": [
-        "nl-skull-rewards",
-        "zc-checklist"
-      ],
-      "core": false,
-      "section": "r34",
-      "region": "Kakariko Village",
-      "age": "Either",
-      "time": "Any",
-      "requires": [],
-      "optional": true
-    },
-    {
       "id": "skulltula-family",
       "type": "quest",
       "name": "100-token family restoration and final reward",
@@ -13344,33 +13546,6 @@ window.GUIDE = {
       "age": "Either",
       "time": "Any",
       "requires": []
-    },
-    {
-      "id": "hp-007",
-      "type": "hp",
-      "number": 7,
-      "name": "50-token reward",
-      "region": "Kakariko Village",
-      "sublocation": "50-token reward",
-      "age": "Either",
-      "time": "Any",
-      "requires": [
-        "50 Gold Skulltula Tokens"
-      ],
-      "suggestedStage": "token-rewards",
-      "instructions": "At 50 collected tokens, enter the House of Skulltula and speak to the last freed son for the heart piece.",
-      "sourceIds": [
-        "c-quest-hp"
-      ],
-      "verification": "remake-source",
-      "section": "r34",
-      "sources": [
-        "c-quest-hp"
-      ],
-      "routeNumber": 36,
-      "collectionTotal": 36,
-      "catalogueNumber": 7,
-      "collectionNumber": 36
     },
     {
       "id": "pre-final-audit",
@@ -14651,6 +14826,12 @@ window.GUIDE = {
       "accessed": "2026-11-23",
       "edition": "Nintendo Switch 2 remake",
       "kind": "walkthrough"
+    },
+    {
+      "id": "raider-early-trade",
+      "title": "Raider King: Biggoron trading sequence and early adult access",
+      "url": "https://raiderking.com/ocarina-of-time-remake-biggoron-sword-trading-sequence-walkthrough/",
+      "accessed": "2026-12-01"
     },
     {
       "id": "g-quest-list",

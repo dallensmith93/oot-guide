@@ -2,18 +2,20 @@
 
 Research and validation date: **November 23, 2026**. Target: native Nintendo Switch 2 Ocarina of Time remake, **version 1.1.1**, the latest update listed on Nintendo's support page at research time.
 
+Route overhaul: December 1, 2026. Sidequests now precede each next main dungeon as their item requirements allow. Pre-Forest targets are 57 Skulltulas, 27 Heart Pieces, three boss containers and 12 full hearts plus three pieces, alongside both adult tunics, Biggoron Sword, Golden Scale and Iron Boots. Ice Cavern is the deliberate early side-dungeon exception. Early Biggoron deliveries use the river/field and planted Dodongo bean; no frozen Domain shortcut is assumed. Gameplay routes and delivery timing have not been verified on a console save.
+
 ## Delivered content and integrity checks
 
 `python scripts/validate.py` regenerates the committed browser data and Markdown, then checks:
 
-- Exactly 25 chronological episodes containing all 41 original route parts once, in order, and 370 unique objective IDs. Existing route links and saved objective IDs remain valid.
+- Exactly 25 chronological episodes containing all 45 route parts (including the 41 original persistent route IDs) once, in order, and 370 unique objective IDs. Existing route links and saved objective IDs remain valid.
 - Exactly 100 distinct Gold Skulltula records, 36 distinct Heart Piece records and eight boss Heart Containers.
 - Correct running totals after every section; the final pre-boss audit reaches 100/36/8 and **20 hearts**.
 - Thirteen songs including the player-composed Scarecrow Song; five bottles; ten dungeon maps and ten compasses.
 - Presence of all six Great Fairy visits' rewards, including the initial magic meter and Din's Fire as separate inventory flags.
-- Every objective belongs to one existing route section; all source references resolve to the local registry of 150 sources.
+- Every objective belongs to one existing route section; all source references resolve to the local registry of 153 sources.
 - All shared grotto reward references resolve without adding duplicate core reward IDs.
-- 162 comparisons between named prerequisites and their scheduled acquisition sections, plus explicit child-crater, Silver Gauntlets and crater-bean ordering assertions.
+- 161 comparisons between named prerequisites and their scheduled acquisition sections, plus explicit child-crater, Silver Gauntlets and crater-bean ordering assertions.
 - Local asset paths, root Netlify configuration publishing `site`, UTF-8 source data and absence of a ZIP.
 
 These checks passed. The prerequisite assertions cover the named items in the script; they do not simulate every room, key expenditure, timer, enemy spawn or console save state. A numeric count does not prove every supplied location is correct.
@@ -26,7 +28,7 @@ The development-only `scripts/browser_test.py` uses Python Playwright with the i
 
 The interaction suite checks:
 
-- All ten main views and all 41 route sections render, including direct fragment links.
+- All ten main views and all 45 route sections render, including direct fragment links.
 - HTML, JavaScript, stylesheet and full printable guide return HTTP 200.
 - Shared checkboxes agree between route and tracker views and survive reload.
 - Search, region, age, type, completion and hide-completed controls change results.

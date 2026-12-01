@@ -1,7 +1,7 @@
 [
   {
     "id": "ep01",
-    "title": "One Sword, One Shield... Let's Save Hyrule",
+    "title": "One Sword, One Shield... Let’s Save Hyrule",
     "sections": [
       "r01",
       "r02"
@@ -10,309 +10,313 @@
       "min": 20,
       "max": 30
     },
-    "durationNote": "Includes starting equipment, the full Deku Tree sweep and Gohma."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep02",
-    "title": "Sneaking Into Hyrule Castle Changes Everything",
+    "title": "Castle Secrets and Lost Woods Rewards",
     "sections": [
       "r03",
       "r04"
     ],
     "durationMinutes": {
-      "min": 20,
-      "max": 35
-    },
-    "durationNote": "Castle stealth, story dialogue, Lost Woods games and soil tokens; memory-game retries can add time."
-  },
-  {
-    "id": "ep03",
-    "title": "Kakariko Is Hiding More Than You Think",
-    "sections": [
-      "r05",
-      "r06"
-    ],
-    "durationMinutes": {
       "min": 25,
       "max": 40
     },
-    "durationNote": "Cucco gathering, village night tokens, grave digging and the Goron City visit; digging luck varies."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep03",
+    "title": "Before Dodongo: Ranch, Fishing and Every Open Heart",
+    "sections": [
+      "r05",
+      "r06",
+      "r45"
+    ],
+    "durationMinutes": {
+      "min": 60,
+      "max": 100
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep04",
-    "title": "Bombs, Dodongos and a Trip Up Death Mountain",
+    "title": "Bombs Unlock a Mountain of Side Quests",
     "sections": [
       "r07",
       "r08"
     ],
     "durationMinutes": {
-      "min": 25,
-      "max": 40
+      "min": 30,
+      "max": 45
     },
-    "durationNote": "Full Dodongo Cavern route, boss, summit fountain and mountain pickups."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep05",
-    "title": "Hyrule Has a Minigame Problem... and I Need Every Prize",
+    "title": "Before Jabu: Games, Hearts and Fairy Magic",
     "sections": [
       "r09",
       "r10"
     ],
     "durationMinutes": {
-      "min": 30,
-      "max": 45
+      "min": 50,
+      "max": 85
     },
-    "durationNote": "Ranch games, shooting, bowling, river traversal and diving; allow extra time for perfect scores."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep06",
-    "title": "Swallowed by Jabu-Jabu, Stuck With Ruto",
+    "title": "Jabu-Jabu and the Boomerang",
     "sections": [
       "r11"
-    ],
-    "durationMinutes": {
-      "min": 20,
-      "max": 30
-    },
-    "durationNote": "Full Jabu-Jabu clear with Ruto, all four tokens and Barinade."
-  },
-  {
-    "id": "ep07",
-    "title": "One Last Childhood Adventure Before Everything Changes",
-    "sections": [
-      "r12",
-      "r13"
-    ],
-    "durationMinutes": {
-      "min": 35,
-      "max": 55
-    },
-    "durationNote": "Long child cleanup circuit, mask trades, upgrades, fishing and the Door of Time scenes."
-  },
-  {
-    "id": "ep08",
-    "title": "Seven Years Later... What Happened to Hyrule?",
-    "sections": [
-      "r14"
-    ],
-    "durationMinutes": {
-      "min": 20,
-      "max": 30
-    },
-    "durationNote": "Epona races, adult readings, Hookshot race, windmill and Scarecrow Song setup."
-  },
-  {
-    "id": "ep09",
-    "title": "The Forest Temple Is Haunted by More Than Ghosts",
-    "sections": [
-      "r15"
-    ],
-    "durationMinutes": {
-      "min": 30,
-      "max": 45
-    },
-    "durationNote": "Forest approach, all four Poes, dungeon collectibles and Phantom Ganon."
-  },
-  {
-    "id": "ep10",
-    "title": "Back to Childhood, Straight Into the Well of Nightmares",
-    "sections": [
-      "r16",
-      "r17"
-    ],
-    "durationMinutes": {
-      "min": 30,
-      "max": 45
-    },
-    "durationNote": "Bottom of the Well plus child field rewards, frogs, chest game and remaining bean planting."
-  },
-  {
-    "id": "ep11",
-    "title": "The Fire Temple Has a Dragon Problem",
-    "sections": [
-      "r18",
-      "r19"
-    ],
-    "durationMinutes": {
-      "min": 35,
-      "max": 55
-    },
-    "durationNote": "Adult shooting reward, full Fire Temple, Volvagia and mountain cleanup."
-  },
-  {
-    "id": "ep12",
-    "title": "Zora's Domain Froze. The Answer Is in the Ice Cavern.",
-    "sections": [
-      "r20"
-    ],
-    "durationMinutes": {
-      "min": 20,
-      "max": 35
-    },
-    "durationNote": "Zora region traversal, Ice Cavern sweep, Blue Fire errands and underwater rewards."
-  },
-  {
-    "id": "ep13",
-    "title": "The Water Temple Has a Reputation. Let's Find Out Why.",
-    "sections": [
-      "r21"
-    ],
-    "durationMinutes": {
-      "min": 30,
-      "max": 45
-    },
-    "durationNote": "Planned water-level route, all five tokens, Dark Link and Morpha; puzzle backtracking can extend this."
-  },
-  {
-    "id": "ep14",
-    "title": "How Far Will I Go for Biggoron's Sword?",
-    "sections": [
-      "r22",
-      "r23"
-    ],
-    "durationMinutes": {
-      "min": 30,
-      "max": 45
-    },
-    "durationNote": "Lake rewards, adult fishing and the entire Biggoron delivery chain; fishing is the main variable."
-  },
-  {
-    "id": "ep15",
-    "title": "Ten Ghosts, One Horse, a Whole Lot of Bottles",
-    "sections": [
-      "r24"
-    ],
-    "durationMinutes": {
-      "min": 20,
-      "max": 40
-    },
-    "durationNote": "Ten Big Poes, riding between spawn points, bottle turn-ins and retries."
-  },
-  {
-    "id": "ep17",
-    "title": "Breaking Into Gerudo Fortress, Then Chasing a Ghost",
-    "sections": [
-      "r27",
-      "r28"
     ],
     "durationMinutes": {
       "min": 25,
       "max": 40
     },
-    "durationNote": "Four carpenter rescues, fortress and valley collectibles, desert crossing and Colossus setup."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
-    "id": "ep18",
-    "title": "The Spirit Temple Needs a Hero Half My Size",
+    "id": "ep07",
+    "title": "Finish Childhood Before Drawing the Sword",
     "sections": [
-      "r29"
+      "r12",
+      "r13"
     ],
     "durationMinutes": {
-      "min": 20,
-      "max": 30
+      "min": 45,
+      "max": 75
     },
-    "durationNote": "Two remote child bean stops, child Spirit Temple collectibles and Silver Gauntlets."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
-    "id": "ep19",
-    "title": "Twinrova Brought Fire and Ice. I Brought a Mirror.",
+    "id": "ep08",
+    "title": "Epona, Hookshot and the Goron Tunic",
     "sections": [
-      "r30"
+      "r14",
+      "r42"
+    ],
+    "durationMinutes": {
+      "min": 45,
+      "max": 70
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep12",
+    "title": "Before Forest: Ice Cavern and the Zora Tunic",
+    "sections": [
+      "r20"
+    ],
+    "durationMinutes": {
+      "min": 25,
+      "max": 40
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep14",
+    "title": "Biggoron Sword Before Forest Temple",
+    "sections": [
+      "r23"
     ],
     "durationMinutes": {
       "min": 30,
-      "max": 45
+      "max": 50
     },
-    "durationNote": "Adult Spirit Temple, Mirror Shield, Twinrova and the delayed crater bean reward."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
-    "id": "ep16",
-    "title": "I Saved the Shadow Temple for Last... Here We Go",
+    "id": "ep21",
+    "title": "Before Forest: Fishing, Hearts and Every Open Reward",
     "sections": [
-      "r25",
+      "r43"
+    ],
+    "durationMinutes": {
+      "min": 35,
+      "max": 60
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep09",
+    "title": "Fully Equipped for the Forest Temple",
+    "sections": [
+      "r15"
+    ],
+    "durationMinutes": {
+      "min": 35,
+      "max": 50
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep15",
+    "title": "The Bow Opens Hyrule: Quivers and Ten Big Poes",
+    "sections": [
+      "r44",
+      "r24"
+    ],
+    "durationMinutes": {
+      "min": 35,
+      "max": 60
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep10",
+    "title": "Back to Childhood: Well, Frogs and Storms",
+    "sections": [
+      "r16",
+      "r17"
+    ],
+    "durationMinutes": {
+      "min": 45,
+      "max": 70
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep11",
+    "title": "Fire Temple, Then Every Hammer Reward",
+    "sections": [
+      "r18",
+      "r19"
+    ],
+    "durationMinutes": {
+      "min": 45,
+      "max": 65
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep13",
+    "title": "Water Temple, Then Fire Arrows",
+    "sections": [
+      "r21",
+      "r22"
+    ],
+    "durationMinutes": {
+      "min": 40,
+      "max": 65
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep25",
+    "title": "Longshot Sweep Before the Desert",
+    "sections": [
       "r26"
+    ],
+    "durationMinutes": {
+      "min": 25,
+      "max": 45
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep17",
+    "title": "Gerudo Rescue and Horseback Archery",
+    "sections": [
+      "r27",
+      "r32"
+    ],
+    "durationMinutes": {
+      "min": 40,
+      "max": 65
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep18",
+    "title": "Desert Magic and Child Spirit Temple",
+    "sections": [
+      "r28",
+      "r29"
+    ],
+    "durationMinutes": {
+      "min": 45,
+      "max": 70
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep19",
+    "title": "Twinrova and the Last Bean Flights",
+    "sections": [
+      "r30"
     ],
     "durationMinutes": {
       "min": 35,
       "max": 55
     },
-    "durationNote": "The final main temple, Bongo Bongo and the adult regional cleanup circuit; Spirit Temple is already complete."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
+  },
+  {
+    "id": "ep16",
+    "title": "Shadow Temple: The Last Main Temple",
+    "sections": [
+      "r25"
+    ],
+    "durationMinutes": {
+      "min": 35,
+      "max": 55
+    },
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep20",
-    "title": "Nine Keys Stand Between Me and the Ice Arrows",
+    "title": "All Nine Keys in the Proving Grounds",
     "sections": [
       "r31"
     ],
     "durationMinutes": {
-      "min": 20,
-      "max": 35
+      "min": 30,
+      "max": 50
     },
-    "durationNote": "All nine keys, Ice Arrows and the complete Proving Grounds chest sweep."
-  },
-  {
-    "id": "ep21",
-    "title": "Epona Carries This 100% Run",
-    "sections": [
-      "r32"
-    ],
-    "durationMinutes": {
-      "min": 15,
-      "max": 30
-    },
-    "durationNote": "Both horseback archery prizes, Malon race and cow verification; retries can extend this."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep22",
-    "title": "100 Skulltulas Later... What Am I Still Missing?",
+    "title": "Final Chests, Tokens and Inventory Audit",
     "sections": [
       "r33",
       "r34",
       "r35"
     ],
     "durationMinutes": {
-      "min": 15,
-      "max": 45
+      "min": 20,
+      "max": 40
     },
-    "durationNote": "Assumes earlier episode pickups are checked. Missing dungeon chests and remote rewards determine the length."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep23",
-    "title": "Light Arrows, Golden Gauntlets... Time to Storm the Castle",
+    "title": "Castle Trials and Doubled Defence",
     "sections": [
       "r36",
       "r37",
-      "r38"
+      "r38",
+      "r39"
     ],
     "durationMinutes": {
-      "min": 15,
-      "max": 25
+      "min": 45,
+      "max": 70
     },
-    "durationNote": "Story scenes, Shadow Barrier, Golden Gauntlets and the final Great Fairy detour."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   },
   {
     "id": "ep24",
-    "title": "Every Temple Led Here: The Final Fight With Ganon",
+    "title": "Ganon and the Hall of Fallen Foes",
     "sections": [
-      "r39",
-      "r40"
-    ],
-    "durationMinutes": {
-      "min": 35,
-      "max": 50
-    },
-    "durationNote": "Remaining five barriers, tower battles, both final bosses, escape and ending scenes."
-  },
-  {
-    "id": "ep25",
-    "title": "I Beat Ganon. Now Every Boss Wants a Rematch.",
-    "sections": [
+      "r40",
       "r41"
     ],
     "durationMinutes": {
       "min": 60,
-      "max": 150
+      "max": 100
     },
-    "durationNote": "Optional Hall audit, individual rematches and all three gauntlets. Assumes most statues are already earned; split across sessions if needed."
+    "durationNote": "Sidequest-first route estimate, including the listed pickups; minigame and timed-delivery retries can add time."
   }
 ]

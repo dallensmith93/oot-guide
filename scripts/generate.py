@@ -63,7 +63,7 @@ def build():
         o['section']=o.get('section',placement.get(o['suggestedStage']))
         if o['id']=='hp-026': o['section']='r30'
         if o['id']=='gs-031': o['section']='r12'
-        if o['id']=='gs-061': o['section']='r26'
+        if o['id']=='gs-061' and not o.get('section'): o['section']='r26'
         o['sources']=o.get('sources',o.get('sourceIds',[]))
         objectives.append(o)
     objectives.extend(read('extras.json'))
